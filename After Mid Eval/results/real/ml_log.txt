@@ -1,0 +1,14 @@
+===== flow60 static
+ML: IsolationForest         334.2 us/sample  (1028s)
+ML: IsolationForest + CUSUM     58.3 us/sample  (212s)
+ML: Autoencoder               2.1 us/sample  (18s)
+ML: Autoencoder + CUSUM       3.0 us/sample  (7s)
+                         method        calib  fa_per_hour  n_detected  n_episodes  mean_delay_s  median_delay_s
+2           ML: IsolationForest  oracle-test         0.54           1          20       9840.00          9840.0
+3           ML: IsolationForest       monday        11.00          11          20        774.55           120.0
+8   ML: IsolationForest + CUSUM  oracle-test         0.83           6          20       1820.00           600.0
+9   ML: IsolationForest + CUSUM       monday         6.72          12          20        340.00           120.0
+14              ML: Autoencoder  oracle-test         0.92           8          20         82.50            60.0
+15              ML: Autoencoder       monday         3.84          14          20        372.86            60.0
+20      ML: Autoencoder + CUSUM  oracle-test         0.68          11          20       1129.09           300.0
+21      ML: Autoencoder + CUSUM       monday         2.24          13          20        826.15           120.0

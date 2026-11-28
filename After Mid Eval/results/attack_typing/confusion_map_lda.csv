@@ -1,0 +1,7 @@
+true,benign-surge,brute-force,flood,scan,slow-DoS,stealthy
+benign-surge,0.25,0.04,0.0,0.0,0.04,0.67
+brute-force,0.0,0.43,0.0,0.0,0.17,0.4
+flood,0.0,0.05,0.0,0.67,0.14,0.14
+scan,0.0,0.0,0.14,0.29,0.0,0.57
+slow-DoS,0.0,0.9,0.0,0.0,0.0,0.1
+stealthy,0.26,0.52,0.0,0.0,0.03,0.18

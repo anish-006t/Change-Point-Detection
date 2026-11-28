@@ -1,0 +1,71 @@
+{
+ "label_columns_in_features": {
+  "flow60": [],
+  "pcap60": [],
+  "pcap10": [],
+  "pcap1": []
+ },
+ "flow60_lookahead_channels": {
+  "n_flows": false,
+  "uniq_src": false,
+  "uniq_dst": false,
+  "uniq_dport": false,
+  "n_packets": true,
+  "n_bytes": true,
+  "n_syn": true,
+  "n_fin": true,
+  "n_rst": true,
+  "n_small": true,
+  "syn_minus_fin": true,
+  "frac_small": true,
+  "mean_pkt_per_flow": true
+ },
+ "pcap_features": "all computed from packet arrival times within the bin -> causal",
+ "split_leakage_pcap10": {
+  "naive_random_bins": {
+   "train_nll": 0.023697782307863235,
+   "test_nll": 0.05720190331339836,
+   "n_train": 6345,
+   "n_test": 1866,
+   "share_test_windows_containing_train_targets": 0.9989281886387996
+  },
+  "day_wise": [
+   {
+    "test_day": "Monday",
+    "lstm_train_nll": 0.08603125996887684,
+    "lstm_test_nll": 0.09659252315759659,
+    "ar_test_nll": 0.4337627350417566
+   },
+   {
+    "test_day": "Tuesday",
+    "lstm_train_nll": 0.11281094513833523,
+    "lstm_test_nll": 0.07060622423887253,
+    "ar_test_nll": 0.4288275343584523
+   },
+   {
+    "test_day": "Wednesday",
+    "lstm_train_nll": 0.08176957012619823,
+    "lstm_test_nll": 0.1383058726787567,
+    "ar_test_nll": 0.5380740197986594
+   },
+   {
+    "test_day": "Thursday",
+    "lstm_train_nll": 0.10518077155575156,
+    "lstm_test_nll": 0.24240757524967194,
+    "ar_test_nll": 0.6414053194981301
+   },
+   {
+    "test_day": "Friday",
+    "lstm_train_nll": 0.09038060554303229,
+    "lstm_test_nll": 0.21426132321357727,
+    "ar_test_nll": 0.6292662870132166
+   }
+  ],
+  "day_wise_mean": {
+   "lstm_train_nll": 0.09523463046643883,
+   "lstm_test_nll": 0.15243470370769502,
+   "ar_test_nll": 0.534267179142043
+  }
+ }
+}
+{'Monday': 0, 'Tuesday': 0, 'Wednesday': 0, 'Thursday': 0, 'Friday': 0}

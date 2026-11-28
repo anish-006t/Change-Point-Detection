@@ -1,0 +1,9 @@
+start,end,true_mean,kind,alarms,detected_at,k_hat,mu_hat,delay,verdict
+1,300,0.0,baseline,0,,,,,none
+301,600,0.75,benign,13,318,294,0.8187189714285713,17,benign surge
+601,900,0.0,baseline,0,,,,,none
+901,1200,3.0,attack,132,903,900,2.5572092142857143,2,attack
+1201,1500,0.0,baseline,0,,,,,none
+1501,1800,6.0,attack,297,1501,1501,6.191361363636363,0,attack
+1801,2100,0.0,baseline,0,,,,,none
+2101,2400,2.5,attack,111,2102,2101,2.6627457499999996,1,attack

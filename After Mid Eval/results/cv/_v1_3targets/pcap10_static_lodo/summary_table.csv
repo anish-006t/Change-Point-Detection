@@ -1,0 +1,26 @@
+method,family,det@1,det@1 95% CI,FA/h (target 1),median delay s,det@0.5,det@2,oracle det@1,µs/sample
+LSTM-Shewhart,ML: LSTM forecaster,14.2 ± 0.7,"[10, 18]",0.46,146.0,12.4 ± 1.4,16.0 ± 0.0,14.4,23.1
+LSTM-Shiryaev-Roberts,ML: LSTM forecaster,13.2 ± 0.7,"[9, 17]",1.28,100.0,12.0 ± 0.6,15.0 ± 0.6,12.2,26.7
+LSTM-GLR-CUSUM,ML: LSTM forecaster,12.8 ± 0.7,"[9, 17]",0.37,98.0,9.6 ± 1.4,15.0 ± 0.0,13.8,31.9
+LSTM-CUSUM,ML: LSTM forecaster,12.6 ± 0.5,"[9, 17]",1.24,99.0,12.0 ± 0.6,15.0 ± 0.6,12.2,22.8
+Shiryaev-Roberts,classical: IID,12,"[8, 16]",2.03,430.0,6,14,9.0,0.4
+AE + CUSUM (unsup.),ML: autoencoder,11,"[7, 15]",0.7,110.0,11,13,11.0,0.9
+MV-GLR (GMF),classical: IID,11,"[7, 15]",0.98,230.0,8,13,11.0,1.8
+NP-CUSUM (adaptive),classical: non-parametric,11,"[7, 15]",1.22,520.0,5,16,12.0,0.2
+Kernel-CUSUM,classical: non-parametric,11,"[7, 15]",1.68,350.0,7,12,10.0,1.0
+CUSUM,classical: IID,11,"[6, 15]",1.92,340.0,6,14,12.0,0.2
+AR-CUSUM,classical: AR-whitened,9,"[5, 13]",0.14,100.0,8,11,9.0,0.5
+AR-Shiryaev-Roberts,classical: AR-whitened,9,"[5, 13]",0.17,100.0,8,12,9.0,0.7
+AR-GLR-CUSUM,classical: AR-whitened,9,"[5, 13]",0.21,120.0,8,10,10.0,3.9
+NUNC-Local,classical: non-parametric,9,"[5, 13]",1.15,450.0,8,17,2.0,103.7
+Binary-CUSUM,classical: non-parametric,9,"[5, 13]",2.76,320.0,4,12,10.0,0.4
+AE (unsup.),ML: autoencoder,8,"[4, 12]",0.03,185.0,6,12,11.0,0.7
+AR-Shewhart,classical: AR-whitened,8,"[4, 13]",0.63,385.0,7,15,3.0,0.5
+GLR-CUSUM,classical: IID,7,"[3, 11]",1.15,170.0,5,12,7.0,4.0
+Shewhart,classical: IID,6,"[2, 10]",0.07,55.0,6,10,6.0,0.2
+AR-MV-GLR (GMF),classical: AR-whitened,6,"[2, 10]",0.56,100.0,6,9,9.0,1.8
+EWMA,classical: IID,5,"[2, 9]",0.87,150.0,5,9,5.0,0.2
+NEWMA,classical: non-parametric,4,"[1, 8]",0.31,90.0,3,7,4.0,13.7
+CUSUM-Poisson,classical: IID,4,"[1, 8]",4.09,260.0,3,6,6.0,0.1
+AR-BOCPD,classical: AR-whitened,0,"[0, 0]",0.0,,0,0,0.0,100.2
+BOCPD,classical: Bayesian,0,"[0, 0]",0.0,,0,0,0.0,106.3

@@ -1,0 +1,62 @@
+AR-CUSUM                      1.0 us/sample  (5s)
+AR-Shiryaev-Roberts           1.9 us/sample  (5s)
+AR-GLR-CUSUM                  7.9 us/sample  (23s)
+AR-Shewhart                   0.5 us/sample  (7s)
+AR-MV-GLR (GMF)               9.0 us/sample  (20s)
+BOCPD                       198.9 us/sample  (529s)
+AR-BOCPD                    138.6 us/sample  (477s)
+  epoch   0  val NLL 0.4277
+  epoch   1  val NLL 0.3852
+  epoch   2  val NLL 0.3435
+  epoch   3  val NLL 0.2996
+  epoch   4  val NLL 0.2579
+  epoch   5  val NLL 0.2232
+  epoch   6  val NLL 0.1996
+  epoch   7  val NLL 0.1786
+  epoch   8  val NLL 0.1502
+  epoch   9  val NLL 0.1348
+  epoch  10  val NLL 0.1264
+  epoch  11  val NLL 0.1293
+  epoch  12  val NLL 0.1172
+  epoch  13  val NLL 0.1176
+  epoch  14  val NLL 0.1099
+  epoch  15  val NLL 0.1016
+  epoch  16  val NLL 0.1038
+  epoch  17  val NLL 0.1101
+  epoch  18  val NLL 0.0957
+  epoch  19  val NLL 0.0963
+  epoch  20  val NLL 0.0976
+  epoch  21  val NLL 0.0904
+  epoch  22  val NLL 0.0997
+  epoch  23  val NLL 0.0955
+  epoch  24  val NLL 0.1000
+  epoch  25  val NLL 0.0951
+  epoch  26  val NLL 0.0953
+  epoch  27  val NLL 0.0938
+  LSTM[monday] {'val_nll': 0.09043038636445999, 'epochs': 28, 'n_train': 1362, 'n_val': 241}
+LSTM-CUSUM                   21.5 us/sample  (46s)
+LSTM-Shiryaev-Roberts        23.0 us/sample  (50s)
+LSTM-GLR-CUSUM               29.2 us/sample  (69s)
+LSTM-Shewhart                22.3 us/sample  (57s)
+                   method        calib  fa_per_hour  n_detected  n_episodes  mean_delay_s  median_delay_s
+2                AR-CUSUM  oracle-test         0.83          13          20        729.23            70.0
+3                AR-CUSUM       monday         3.02          15          20        578.67            70.0
+8     AR-Shiryaev-Roberts  oracle-test         0.83          13          20        728.46            70.0
+9     AR-Shiryaev-Roberts       monday         2.98          15          20        564.67            70.0
+14           AR-GLR-CUSUM  oracle-test         0.49          11          20        532.73            70.0
+15           AR-GLR-CUSUM       monday         1.95          15          20        365.33            60.0
+20            AR-Shewhart  oracle-test         0.29           6          20        818.33            65.0
+21            AR-Shewhart       monday         2.54          17          20        817.65            70.0
+26        AR-MV-GLR (GMF)  oracle-test         0.88           9          20       1251.11            70.0
+27        AR-MV-GLR (GMF)       monday         5.71          13          20        418.46           110.0
+31                  BOCPD       monday         0.00           0          20           NaN             NaN
+34               AR-BOCPD       monday         0.00           0          20           NaN             NaN
+38             LSTM-CUSUM  oracle-test         0.93          12          20        140.00            95.0
+39             LSTM-CUSUM       monday         3.07          15          20        200.00            60.0
+44  LSTM-Shiryaev-Roberts  oracle-test         0.88          12          20        135.83            90.0
+45  LSTM-Shiryaev-Roberts       monday         3.07          16          20        216.88            65.0
+50         LSTM-GLR-CUSUM  oracle-test         0.83          14          20        143.57            70.0
+51         LSTM-GLR-CUSUM       monday         2.78          15          20        113.33            60.0
+56          LSTM-Shewhart  oracle-test         0.49          16          20        194.38            85.0
+57          LSTM-Shewhart       monday         1.12          16          20        175.62            65.0
+done in 1290s

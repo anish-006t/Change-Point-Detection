@@ -1,0 +1,11 @@
+Monday binned
+Tuesday linktype 1 tsresol 1e-06
+Tuesday packets 11551954 7.1s
+Tuesday scanned 11551954 14.9s
+Tuesday binned
+Wednesday linktype 1 tsresol 1e-06
+Wednesday packets 13788878 6.6s
+Wednesday scanned 13788878 13.5s
+Wednesday binned
+Thursday binned
+Friday binned

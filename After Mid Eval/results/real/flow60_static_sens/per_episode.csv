@@ -1,0 +1,1681 @@
+day,label,flows,detected,delay_bins,delay_s,method,target_fa,calib
+Tuesday,FTP-Patator,7937,True,11.0,660.0,CUSUM delta=0.5,0.5,oracle-test
+Tuesday,SSH-Patator,5897,False,,,CUSUM delta=0.5,0.5,oracle-test
+Wednesday,DoS GoldenEye,10293,False,,,CUSUM delta=0.5,0.5,oracle-test
+Wednesday,DoS Hulk,230928,True,4.0,240.0,CUSUM delta=0.5,0.5,oracle-test
+Wednesday,DoS Hulk,145,False,,,CUSUM delta=0.5,0.5,oracle-test
+Wednesday,DoS Slowhttptest,5499,False,,,CUSUM delta=0.5,0.5,oracle-test
+Wednesday,DoS slowloris,5790,False,,,CUSUM delta=0.5,0.5,oracle-test
+Wednesday,Heartbleed,11,False,,,CUSUM delta=0.5,0.5,oracle-test
+Thursday,Infiltration,16,False,,,CUSUM delta=0.5,0.5,oracle-test
+Thursday,Infiltration,18,True,9.0,540.0,CUSUM delta=0.5,0.5,oracle-test
+Thursday,Web-Brute Force,1507,False,,,CUSUM delta=0.5,0.5,oracle-test
+Thursday,Web-Sql Injection,21,False,,,CUSUM delta=0.5,0.5,oracle-test
+Thursday,Web-XSS,652,False,,,CUSUM delta=0.5,0.5,oracle-test
+Friday,Bot,1964,False,,,CUSUM delta=0.5,0.5,oracle-test
+Friday,DDoS,128027,True,4.0,240.0,CUSUM delta=0.5,0.5,oracle-test
+Friday,PortScan,227,False,,,CUSUM delta=0.5,0.5,oracle-test
+Friday,PortScan,138,False,,,CUSUM delta=0.5,0.5,oracle-test
+Friday,PortScan,138493,True,2.0,120.0,CUSUM delta=0.5,0.5,oracle-test
+Friday,PortScan,11038,False,,,CUSUM delta=0.5,0.5,oracle-test
+Friday,PortScan,9025,True,2.0,120.0,CUSUM delta=0.5,0.5,oracle-test
+Tuesday,FTP-Patator,7937,True,3.0,180.0,CUSUM delta=0.5,0.5,monday
+Tuesday,SSH-Patator,5897,True,53.0,3180.0,CUSUM delta=0.5,0.5,monday
+Wednesday,DoS GoldenEye,10293,True,0.0,0.0,CUSUM delta=0.5,0.5,monday
+Wednesday,DoS Hulk,230928,True,1.0,60.0,CUSUM delta=0.5,0.5,monday
+Wednesday,DoS Hulk,145,True,4.0,240.0,CUSUM delta=0.5,0.5,monday
+Wednesday,DoS Slowhttptest,5499,False,,,CUSUM delta=0.5,0.5,monday
+Wednesday,DoS slowloris,5790,True,6.0,360.0,CUSUM delta=0.5,0.5,monday
+Wednesday,Heartbleed,11,True,0.0,0.0,CUSUM delta=0.5,0.5,monday
+Thursday,Infiltration,16,False,,,CUSUM delta=0.5,0.5,monday
+Thursday,Infiltration,18,True,1.0,60.0,CUSUM delta=0.5,0.5,monday
+Thursday,Web-Brute Force,1507,True,0.0,0.0,CUSUM delta=0.5,0.5,monday
+Thursday,Web-Sql Injection,21,False,,,CUSUM delta=0.5,0.5,monday
+Thursday,Web-XSS,652,True,9.0,540.0,CUSUM delta=0.5,0.5,monday
+Friday,Bot,1964,True,12.0,720.0,CUSUM delta=0.5,0.5,monday
+Friday,DDoS,128027,True,0.0,0.0,CUSUM delta=0.5,0.5,monday
+Friday,PortScan,227,False,,,CUSUM delta=0.5,0.5,monday
+Friday,PortScan,138,False,,,CUSUM delta=0.5,0.5,monday
+Friday,PortScan,138493,True,0.0,0.0,CUSUM delta=0.5,0.5,monday
+Friday,PortScan,11038,True,0.0,0.0,CUSUM delta=0.5,0.5,monday
+Friday,PortScan,9025,True,2.0,120.0,CUSUM delta=0.5,0.5,monday
+Tuesday,FTP-Patator,7937,True,6.0,360.0,CUSUM delta=0.5,1.0,oracle-test
+Tuesday,SSH-Patator,5897,True,63.0,3780.0,CUSUM delta=0.5,1.0,oracle-test
+Wednesday,DoS GoldenEye,10293,False,,,CUSUM delta=0.5,1.0,oracle-test
+Wednesday,DoS Hulk,230928,True,2.0,120.0,CUSUM delta=0.5,1.0,oracle-test
+Wednesday,DoS Hulk,145,False,,,CUSUM delta=0.5,1.0,oracle-test
+Wednesday,DoS Slowhttptest,5499,False,,,CUSUM delta=0.5,1.0,oracle-test
+Wednesday,DoS slowloris,5790,True,19.0,1140.0,CUSUM delta=0.5,1.0,oracle-test
+Wednesday,Heartbleed,11,True,4.0,240.0,CUSUM delta=0.5,1.0,oracle-test
+Thursday,Infiltration,16,False,,,CUSUM delta=0.5,1.0,oracle-test
+Thursday,Infiltration,18,True,5.0,300.0,CUSUM delta=0.5,1.0,oracle-test
+Thursday,Web-Brute Force,1507,True,38.0,2280.0,CUSUM delta=0.5,1.0,oracle-test
+Thursday,Web-Sql Injection,21,False,,,CUSUM delta=0.5,1.0,oracle-test
+Thursday,Web-XSS,652,False,,,CUSUM delta=0.5,1.0,oracle-test
+Friday,Bot,1964,True,176.0,10560.0,CUSUM delta=0.5,1.0,oracle-test
+Friday,DDoS,128027,True,2.0,120.0,CUSUM delta=0.5,1.0,oracle-test
+Friday,PortScan,227,False,,,CUSUM delta=0.5,1.0,oracle-test
+Friday,PortScan,138,False,,,CUSUM delta=0.5,1.0,oracle-test
+Friday,PortScan,138493,True,1.0,60.0,CUSUM delta=0.5,1.0,oracle-test
+Friday,PortScan,11038,True,1.0,60.0,CUSUM delta=0.5,1.0,oracle-test
+Friday,PortScan,9025,False,,,CUSUM delta=0.5,1.0,oracle-test
+Tuesday,FTP-Patator,7937,True,3.0,180.0,CUSUM delta=0.5,1.0,monday
+Tuesday,SSH-Patator,5897,True,47.0,2820.0,CUSUM delta=0.5,1.0,monday
+Wednesday,DoS GoldenEye,10293,False,,,CUSUM delta=0.5,1.0,monday
+Wednesday,DoS Hulk,230928,True,0.0,0.0,CUSUM delta=0.5,1.0,monday
+Wednesday,DoS Hulk,145,True,2.0,120.0,CUSUM delta=0.5,1.0,monday
+Wednesday,DoS Slowhttptest,5499,False,,,CUSUM delta=0.5,1.0,monday
+Wednesday,DoS slowloris,5790,True,4.0,240.0,CUSUM delta=0.5,1.0,monday
+Wednesday,Heartbleed,11,True,0.0,0.0,CUSUM delta=0.5,1.0,monday
+Thursday,Infiltration,16,True,6.0,360.0,CUSUM delta=0.5,1.0,monday
+Thursday,Infiltration,18,True,1.0,60.0,CUSUM delta=0.5,1.0,monday
+Thursday,Web-Brute Force,1507,True,2.0,120.0,CUSUM delta=0.5,1.0,monday
+Thursday,Web-Sql Injection,21,False,,,CUSUM delta=0.5,1.0,monday
+Thursday,Web-XSS,652,True,2.0,120.0,CUSUM delta=0.5,1.0,monday
+Friday,Bot,1964,True,10.0,600.0,CUSUM delta=0.5,1.0,monday
+Friday,DDoS,128027,True,0.0,0.0,CUSUM delta=0.5,1.0,monday
+Friday,PortScan,227,False,,,CUSUM delta=0.5,1.0,monday
+Friday,PortScan,138,False,,,CUSUM delta=0.5,1.0,monday
+Friday,PortScan,138493,True,0.0,0.0,CUSUM delta=0.5,1.0,monday
+Friday,PortScan,11038,True,0.0,0.0,CUSUM delta=0.5,1.0,monday
+Friday,PortScan,9025,True,2.0,120.0,CUSUM delta=0.5,1.0,monday
+Tuesday,FTP-Patator,7937,True,4.0,240.0,CUSUM delta=0.5,2.0,oracle-test
+Tuesday,SSH-Patator,5897,True,58.0,3480.0,CUSUM delta=0.5,2.0,oracle-test
+Wednesday,DoS GoldenEye,10293,False,,,CUSUM delta=0.5,2.0,oracle-test
+Wednesday,DoS Hulk,230928,True,1.0,60.0,CUSUM delta=0.5,2.0,oracle-test
+Wednesday,DoS Hulk,145,False,,,CUSUM delta=0.5,2.0,oracle-test
+Wednesday,DoS Slowhttptest,5499,False,,,CUSUM delta=0.5,2.0,oracle-test
+Wednesday,DoS slowloris,5790,True,14.0,840.0,CUSUM delta=0.5,2.0,oracle-test
+Wednesday,Heartbleed,11,True,1.0,60.0,CUSUM delta=0.5,2.0,oracle-test
+Thursday,Infiltration,16,False,,,CUSUM delta=0.5,2.0,oracle-test
+Thursday,Infiltration,18,True,1.0,60.0,CUSUM delta=0.5,2.0,oracle-test
+Thursday,Web-Brute Force,1507,True,0.0,0.0,CUSUM delta=0.5,2.0,oracle-test
+Thursday,Web-Sql Injection,21,False,,,CUSUM delta=0.5,2.0,oracle-test
+Thursday,Web-XSS,652,True,9.0,540.0,CUSUM delta=0.5,2.0,oracle-test
+Friday,Bot,1964,True,13.0,780.0,CUSUM delta=0.5,2.0,oracle-test
+Friday,DDoS,128027,True,1.0,60.0,CUSUM delta=0.5,2.0,oracle-test
+Friday,PortScan,227,False,,,CUSUM delta=0.5,2.0,oracle-test
+Friday,PortScan,138,False,,,CUSUM delta=0.5,2.0,oracle-test
+Friday,PortScan,138493,True,1.0,60.0,CUSUM delta=0.5,2.0,oracle-test
+Friday,PortScan,11038,True,1.0,60.0,CUSUM delta=0.5,2.0,oracle-test
+Friday,PortScan,9025,True,2.0,120.0,CUSUM delta=0.5,2.0,oracle-test
+Tuesday,FTP-Patator,7937,True,1.0,60.0,CUSUM delta=0.5,2.0,monday
+Tuesday,SSH-Patator,5897,True,16.0,960.0,CUSUM delta=0.5,2.0,monday
+Wednesday,DoS GoldenEye,10293,True,1.0,60.0,CUSUM delta=0.5,2.0,monday
+Wednesday,DoS Hulk,230928,True,1.0,60.0,CUSUM delta=0.5,2.0,monday
+Wednesday,DoS Hulk,145,True,0.0,0.0,CUSUM delta=0.5,2.0,monday
+Wednesday,DoS Slowhttptest,5499,True,19.0,1140.0,CUSUM delta=0.5,2.0,monday
+Wednesday,DoS slowloris,5790,True,4.0,240.0,CUSUM delta=0.5,2.0,monday
+Wednesday,Heartbleed,11,True,0.0,0.0,CUSUM delta=0.5,2.0,monday
+Thursday,Infiltration,16,True,6.0,360.0,CUSUM delta=0.5,2.0,monday
+Thursday,Infiltration,18,True,1.0,60.0,CUSUM delta=0.5,2.0,monday
+Thursday,Web-Brute Force,1507,True,0.0,0.0,CUSUM delta=0.5,2.0,monday
+Thursday,Web-Sql Injection,21,False,,,CUSUM delta=0.5,2.0,monday
+Thursday,Web-XSS,652,True,9.0,540.0,CUSUM delta=0.5,2.0,monday
+Friday,Bot,1964,True,7.0,420.0,CUSUM delta=0.5,2.0,monday
+Friday,DDoS,128027,True,0.0,0.0,CUSUM delta=0.5,2.0,monday
+Friday,PortScan,227,True,9.0,540.0,CUSUM delta=0.5,2.0,monday
+Friday,PortScan,138,False,,,CUSUM delta=0.5,2.0,monday
+Friday,PortScan,138493,True,0.0,0.0,CUSUM delta=0.5,2.0,monday
+Friday,PortScan,11038,True,0.0,0.0,CUSUM delta=0.5,2.0,monday
+Friday,PortScan,9025,True,1.0,60.0,CUSUM delta=0.5,2.0,monday
+Tuesday,FTP-Patator,7937,True,9.0,540.0,CUSUM delta=1.0,0.5,oracle-test
+Tuesday,SSH-Patator,5897,False,,,CUSUM delta=1.0,0.5,oracle-test
+Wednesday,DoS GoldenEye,10293,False,,,CUSUM delta=1.0,0.5,oracle-test
+Wednesday,DoS Hulk,230928,True,3.0,180.0,CUSUM delta=1.0,0.5,oracle-test
+Wednesday,DoS Hulk,145,False,,,CUSUM delta=1.0,0.5,oracle-test
+Wednesday,DoS Slowhttptest,5499,False,,,CUSUM delta=1.0,0.5,oracle-test
+Wednesday,DoS slowloris,5790,False,,,CUSUM delta=1.0,0.5,oracle-test
+Wednesday,Heartbleed,11,True,9.0,540.0,CUSUM delta=1.0,0.5,oracle-test
+Thursday,Infiltration,16,False,,,CUSUM delta=1.0,0.5,oracle-test
+Thursday,Infiltration,18,True,9.0,540.0,CUSUM delta=1.0,0.5,oracle-test
+Thursday,Web-Brute Force,1507,True,2.0,120.0,CUSUM delta=1.0,0.5,oracle-test
+Thursday,Web-Sql Injection,21,False,,,CUSUM delta=1.0,0.5,oracle-test
+Thursday,Web-XSS,652,False,,,CUSUM delta=1.0,0.5,oracle-test
+Friday,Bot,1964,False,,,CUSUM delta=1.0,0.5,oracle-test
+Friday,DDoS,128027,True,3.0,180.0,CUSUM delta=1.0,0.5,oracle-test
+Friday,PortScan,227,False,,,CUSUM delta=1.0,0.5,oracle-test
+Friday,PortScan,138,False,,,CUSUM delta=1.0,0.5,oracle-test
+Friday,PortScan,138493,True,2.0,120.0,CUSUM delta=1.0,0.5,oracle-test
+Friday,PortScan,11038,False,,,CUSUM delta=1.0,0.5,oracle-test
+Friday,PortScan,9025,True,2.0,120.0,CUSUM delta=1.0,0.5,oracle-test
+Tuesday,FTP-Patator,7937,True,3.0,180.0,CUSUM delta=1.0,0.5,monday
+Tuesday,SSH-Patator,5897,True,62.0,3720.0,CUSUM delta=1.0,0.5,monday
+Wednesday,DoS GoldenEye,10293,False,,,CUSUM delta=1.0,0.5,monday
+Wednesday,DoS Hulk,230928,True,1.0,60.0,CUSUM delta=1.0,0.5,monday
+Wednesday,DoS Hulk,145,True,0.0,0.0,CUSUM delta=1.0,0.5,monday
+Wednesday,DoS Slowhttptest,5499,True,19.0,1140.0,CUSUM delta=1.0,0.5,monday
+Wednesday,DoS slowloris,5790,True,4.0,240.0,CUSUM delta=1.0,0.5,monday
+Wednesday,Heartbleed,11,True,0.0,0.0,CUSUM delta=1.0,0.5,monday
+Thursday,Infiltration,16,True,6.0,360.0,CUSUM delta=1.0,0.5,monday
+Thursday,Infiltration,18,True,1.0,60.0,CUSUM delta=1.0,0.5,monday
+Thursday,Web-Brute Force,1507,True,2.0,120.0,CUSUM delta=1.0,0.5,monday
+Thursday,Web-Sql Injection,21,False,,,CUSUM delta=1.0,0.5,monday
+Thursday,Web-XSS,652,True,9.0,540.0,CUSUM delta=1.0,0.5,monday
+Friday,Bot,1964,True,14.0,840.0,CUSUM delta=1.0,0.5,monday
+Friday,DDoS,128027,True,1.0,60.0,CUSUM delta=1.0,0.5,monday
+Friday,PortScan,227,False,,,CUSUM delta=1.0,0.5,monday
+Friday,PortScan,138,False,,,CUSUM delta=1.0,0.5,monday
+Friday,PortScan,138493,True,0.0,0.0,CUSUM delta=1.0,0.5,monday
+Friday,PortScan,11038,True,0.0,0.0,CUSUM delta=1.0,0.5,monday
+Friday,PortScan,9025,True,2.0,120.0,CUSUM delta=1.0,0.5,monday
+Tuesday,FTP-Patator,7937,True,5.0,300.0,CUSUM delta=1.0,1.0,oracle-test
+Tuesday,SSH-Patator,5897,False,,,CUSUM delta=1.0,1.0,oracle-test
+Wednesday,DoS GoldenEye,10293,False,,,CUSUM delta=1.0,1.0,oracle-test
+Wednesday,DoS Hulk,230928,True,2.0,120.0,CUSUM delta=1.0,1.0,oracle-test
+Wednesday,DoS Hulk,145,False,,,CUSUM delta=1.0,1.0,oracle-test
+Wednesday,DoS Slowhttptest,5499,False,,,CUSUM delta=1.0,1.0,oracle-test
+Wednesday,DoS slowloris,5790,True,22.0,1320.0,CUSUM delta=1.0,1.0,oracle-test
+Wednesday,Heartbleed,11,True,4.0,240.0,CUSUM delta=1.0,1.0,oracle-test
+Thursday,Infiltration,16,False,,,CUSUM delta=1.0,1.0,oracle-test
+Thursday,Infiltration,18,True,6.0,360.0,CUSUM delta=1.0,1.0,oracle-test
+Thursday,Web-Brute Force,1507,True,4.0,240.0,CUSUM delta=1.0,1.0,oracle-test
+Thursday,Web-Sql Injection,21,False,,,CUSUM delta=1.0,1.0,oracle-test
+Thursday,Web-XSS,652,False,,,CUSUM delta=1.0,1.0,oracle-test
+Friday,Bot,1964,False,,,CUSUM delta=1.0,1.0,oracle-test
+Friday,DDoS,128027,True,2.0,120.0,CUSUM delta=1.0,1.0,oracle-test
+Friday,PortScan,227,False,,,CUSUM delta=1.0,1.0,oracle-test
+Friday,PortScan,138,False,,,CUSUM delta=1.0,1.0,oracle-test
+Friday,PortScan,138493,True,1.0,60.0,CUSUM delta=1.0,1.0,oracle-test
+Friday,PortScan,11038,True,1.0,60.0,CUSUM delta=1.0,1.0,oracle-test
+Friday,PortScan,9025,True,2.0,120.0,CUSUM delta=1.0,1.0,oracle-test
+Tuesday,FTP-Patator,7937,True,2.0,120.0,CUSUM delta=1.0,1.0,monday
+Tuesday,SSH-Patator,5897,True,62.0,3720.0,CUSUM delta=1.0,1.0,monday
+Wednesday,DoS GoldenEye,10293,False,,,CUSUM delta=1.0,1.0,monday
+Wednesday,DoS Hulk,230928,True,1.0,60.0,CUSUM delta=1.0,1.0,monday
+Wednesday,DoS Hulk,145,True,0.0,0.0,CUSUM delta=1.0,1.0,monday
+Wednesday,DoS Slowhttptest,5499,True,19.0,1140.0,CUSUM delta=1.0,1.0,monday
+Wednesday,DoS slowloris,5790,True,4.0,240.0,CUSUM delta=1.0,1.0,monday
+Wednesday,Heartbleed,11,True,0.0,0.0,CUSUM delta=1.0,1.0,monday
+Thursday,Infiltration,16,True,6.0,360.0,CUSUM delta=1.0,1.0,monday
+Thursday,Infiltration,18,True,1.0,60.0,CUSUM delta=1.0,1.0,monday
+Thursday,Web-Brute Force,1507,True,2.0,120.0,CUSUM delta=1.0,1.0,monday
+Thursday,Web-Sql Injection,21,False,,,CUSUM delta=1.0,1.0,monday
+Thursday,Web-XSS,652,True,2.0,120.0,CUSUM delta=1.0,1.0,monday
+Friday,Bot,1964,True,12.0,720.0,CUSUM delta=1.0,1.0,monday
+Friday,DDoS,128027,True,0.0,0.0,CUSUM delta=1.0,1.0,monday
+Friday,PortScan,227,False,,,CUSUM delta=1.0,1.0,monday
+Friday,PortScan,138,False,,,CUSUM delta=1.0,1.0,monday
+Friday,PortScan,138493,True,0.0,0.0,CUSUM delta=1.0,1.0,monday
+Friday,PortScan,11038,True,0.0,0.0,CUSUM delta=1.0,1.0,monday
+Friday,PortScan,9025,True,1.0,60.0,CUSUM delta=1.0,1.0,monday
+Tuesday,FTP-Patator,7937,True,3.0,180.0,CUSUM delta=1.0,2.0,oracle-test
+Tuesday,SSH-Patator,5897,False,,,CUSUM delta=1.0,2.0,oracle-test
+Wednesday,DoS GoldenEye,10293,False,,,CUSUM delta=1.0,2.0,oracle-test
+Wednesday,DoS Hulk,230928,True,1.0,60.0,CUSUM delta=1.0,2.0,oracle-test
+Wednesday,DoS Hulk,145,False,,,CUSUM delta=1.0,2.0,oracle-test
+Wednesday,DoS Slowhttptest,5499,False,,,CUSUM delta=1.0,2.0,oracle-test
+Wednesday,DoS slowloris,5790,True,17.0,1020.0,CUSUM delta=1.0,2.0,oracle-test
+Wednesday,Heartbleed,11,True,1.0,60.0,CUSUM delta=1.0,2.0,oracle-test
+Thursday,Infiltration,16,False,,,CUSUM delta=1.0,2.0,oracle-test
+Thursday,Infiltration,18,True,1.0,60.0,CUSUM delta=1.0,2.0,oracle-test
+Thursday,Web-Brute Force,1507,True,0.0,0.0,CUSUM delta=1.0,2.0,oracle-test
+Thursday,Web-Sql Injection,21,False,,,CUSUM delta=1.0,2.0,oracle-test
+Thursday,Web-XSS,652,False,,,CUSUM delta=1.0,2.0,oracle-test
+Friday,Bot,1964,True,176.0,10560.0,CUSUM delta=1.0,2.0,oracle-test
+Friday,DDoS,128027,True,1.0,60.0,CUSUM delta=1.0,2.0,oracle-test
+Friday,PortScan,227,False,,,CUSUM delta=1.0,2.0,oracle-test
+Friday,PortScan,138,False,,,CUSUM delta=1.0,2.0,oracle-test
+Friday,PortScan,138493,True,0.0,0.0,CUSUM delta=1.0,2.0,oracle-test
+Friday,PortScan,11038,True,1.0,60.0,CUSUM delta=1.0,2.0,oracle-test
+Friday,PortScan,9025,True,2.0,120.0,CUSUM delta=1.0,2.0,oracle-test
+Tuesday,FTP-Patator,7937,True,1.0,60.0,CUSUM delta=1.0,2.0,monday
+Tuesday,SSH-Patator,5897,True,7.0,420.0,CUSUM delta=1.0,2.0,monday
+Wednesday,DoS GoldenEye,10293,True,1.0,60.0,CUSUM delta=1.0,2.0,monday
+Wednesday,DoS Hulk,230928,True,0.0,0.0,CUSUM delta=1.0,2.0,monday
+Wednesday,DoS Hulk,145,True,0.0,0.0,CUSUM delta=1.0,2.0,monday
+Wednesday,DoS Slowhttptest,5499,True,18.0,1080.0,CUSUM delta=1.0,2.0,monday
+Wednesday,DoS slowloris,5790,True,3.0,180.0,CUSUM delta=1.0,2.0,monday
+Wednesday,Heartbleed,11,True,0.0,0.0,CUSUM delta=1.0,2.0,monday
+Thursday,Infiltration,16,True,5.0,300.0,CUSUM delta=1.0,2.0,monday
+Thursday,Infiltration,18,True,1.0,60.0,CUSUM delta=1.0,2.0,monday
+Thursday,Web-Brute Force,1507,True,0.0,0.0,CUSUM delta=1.0,2.0,monday
+Thursday,Web-Sql Injection,21,False,,,CUSUM delta=1.0,2.0,monday
+Thursday,Web-XSS,652,True,22.0,1320.0,CUSUM delta=1.0,2.0,monday
+Friday,Bot,1964,True,12.0,720.0,CUSUM delta=1.0,2.0,monday
+Friday,DDoS,128027,True,0.0,0.0,CUSUM delta=1.0,2.0,monday
+Friday,PortScan,227,True,9.0,540.0,CUSUM delta=1.0,2.0,monday
+Friday,PortScan,138,False,,,CUSUM delta=1.0,2.0,monday
+Friday,PortScan,138493,True,0.0,0.0,CUSUM delta=1.0,2.0,monday
+Friday,PortScan,11038,True,0.0,0.0,CUSUM delta=1.0,2.0,monday
+Friday,PortScan,9025,True,1.0,60.0,CUSUM delta=1.0,2.0,monday
+Tuesday,FTP-Patator,7937,True,7.0,420.0,CUSUM delta=2.0,0.5,oracle-test
+Tuesday,SSH-Patator,5897,False,,,CUSUM delta=2.0,0.5,oracle-test
+Wednesday,DoS GoldenEye,10293,False,,,CUSUM delta=2.0,0.5,oracle-test
+Wednesday,DoS Hulk,230928,True,2.0,120.0,CUSUM delta=2.0,0.5,oracle-test
+Wednesday,DoS Hulk,145,False,,,CUSUM delta=2.0,0.5,oracle-test
+Wednesday,DoS Slowhttptest,5499,False,,,CUSUM delta=2.0,0.5,oracle-test
+Wednesday,DoS slowloris,5790,False,,,CUSUM delta=2.0,0.5,oracle-test
+Wednesday,Heartbleed,11,False,,,CUSUM delta=2.0,0.5,oracle-test
+Thursday,Infiltration,16,False,,,CUSUM delta=2.0,0.5,oracle-test
+Thursday,Infiltration,18,True,8.0,480.0,CUSUM delta=2.0,0.5,oracle-test
+Thursday,Web-Brute Force,1507,True,0.0,0.0,CUSUM delta=2.0,0.5,oracle-test
+Thursday,Web-Sql Injection,21,False,,,CUSUM delta=2.0,0.5,oracle-test
+Thursday,Web-XSS,652,False,,,CUSUM delta=2.0,0.5,oracle-test
+Friday,Bot,1964,False,,,CUSUM delta=2.0,0.5,oracle-test
+Friday,DDoS,128027,True,3.0,180.0,CUSUM delta=2.0,0.5,oracle-test
+Friday,PortScan,227,False,,,CUSUM delta=2.0,0.5,oracle-test
+Friday,PortScan,138,False,,,CUSUM delta=2.0,0.5,oracle-test
+Friday,PortScan,138493,True,1.0,60.0,CUSUM delta=2.0,0.5,oracle-test
+Friday,PortScan,11038,True,1.0,60.0,CUSUM delta=2.0,0.5,oracle-test
+Friday,PortScan,9025,False,,,CUSUM delta=2.0,0.5,oracle-test
+Tuesday,FTP-Patator,7937,True,3.0,180.0,CUSUM delta=2.0,0.5,monday
+Tuesday,SSH-Patator,5897,False,,,CUSUM delta=2.0,0.5,monday
+Wednesday,DoS GoldenEye,10293,False,,,CUSUM delta=2.0,0.5,monday
+Wednesday,DoS Hulk,230928,True,1.0,60.0,CUSUM delta=2.0,0.5,monday
+Wednesday,DoS Hulk,145,True,0.0,0.0,CUSUM delta=2.0,0.5,monday
+Wednesday,DoS Slowhttptest,5499,True,19.0,1140.0,CUSUM delta=2.0,0.5,monday
+Wednesday,DoS slowloris,5790,True,4.0,240.0,CUSUM delta=2.0,0.5,monday
+Wednesday,Heartbleed,11,True,1.0,60.0,CUSUM delta=2.0,0.5,monday
+Thursday,Infiltration,16,True,6.0,360.0,CUSUM delta=2.0,0.5,monday
+Thursday,Infiltration,18,True,1.0,60.0,CUSUM delta=2.0,0.5,monday
+Thursday,Web-Brute Force,1507,True,0.0,0.0,CUSUM delta=2.0,0.5,monday
+Thursday,Web-Sql Injection,21,False,,,CUSUM delta=2.0,0.5,monday
+Thursday,Web-XSS,652,False,,,CUSUM delta=2.0,0.5,monday
+Friday,Bot,1964,True,36.0,2160.0,CUSUM delta=2.0,0.5,monday
+Friday,DDoS,128027,True,1.0,60.0,CUSUM delta=2.0,0.5,monday
+Friday,PortScan,227,False,,,CUSUM delta=2.0,0.5,monday
+Friday,PortScan,138,False,,,CUSUM delta=2.0,0.5,monday
+Friday,PortScan,138493,True,0.0,0.0,CUSUM delta=2.0,0.5,monday
+Friday,PortScan,11038,True,0.0,0.0,CUSUM delta=2.0,0.5,monday
+Friday,PortScan,9025,True,1.0,60.0,CUSUM delta=2.0,0.5,monday
+Tuesday,FTP-Patator,7937,True,5.0,300.0,CUSUM delta=2.0,1.0,oracle-test
+Tuesday,SSH-Patator,5897,False,,,CUSUM delta=2.0,1.0,oracle-test
+Wednesday,DoS GoldenEye,10293,False,,,CUSUM delta=2.0,1.0,oracle-test
+Wednesday,DoS Hulk,230928,True,1.0,60.0,CUSUM delta=2.0,1.0,oracle-test
+Wednesday,DoS Hulk,145,False,,,CUSUM delta=2.0,1.0,oracle-test
+Wednesday,DoS Slowhttptest,5499,False,,,CUSUM delta=2.0,1.0,oracle-test
+Wednesday,DoS slowloris,5790,False,,,CUSUM delta=2.0,1.0,oracle-test
+Wednesday,Heartbleed,11,True,5.0,300.0,CUSUM delta=2.0,1.0,oracle-test
+Thursday,Infiltration,16,False,,,CUSUM delta=2.0,1.0,oracle-test
+Thursday,Infiltration,18,True,6.0,360.0,CUSUM delta=2.0,1.0,oracle-test
+Thursday,Web-Brute Force,1507,True,2.0,120.0,CUSUM delta=2.0,1.0,oracle-test
+Thursday,Web-Sql Injection,21,False,,,CUSUM delta=2.0,1.0,oracle-test
+Thursday,Web-XSS,652,False,,,CUSUM delta=2.0,1.0,oracle-test
+Friday,Bot,1964,False,,,CUSUM delta=2.0,1.0,oracle-test
+Friday,DDoS,128027,True,1.0,60.0,CUSUM delta=2.0,1.0,oracle-test
+Friday,PortScan,227,False,,,CUSUM delta=2.0,1.0,oracle-test
+Friday,PortScan,138,False,,,CUSUM delta=2.0,1.0,oracle-test
+Friday,PortScan,138493,True,0.0,0.0,CUSUM delta=2.0,1.0,oracle-test
+Friday,PortScan,11038,True,1.0,60.0,CUSUM delta=2.0,1.0,oracle-test
+Friday,PortScan,9025,True,2.0,120.0,CUSUM delta=2.0,1.0,oracle-test
+Tuesday,FTP-Patator,7937,True,3.0,180.0,CUSUM delta=2.0,1.0,monday
+Tuesday,SSH-Patator,5897,False,,,CUSUM delta=2.0,1.0,monday
+Wednesday,DoS GoldenEye,10293,False,,,CUSUM delta=2.0,1.0,monday
+Wednesday,DoS Hulk,230928,True,0.0,0.0,CUSUM delta=2.0,1.0,monday
+Wednesday,DoS Hulk,145,True,0.0,0.0,CUSUM delta=2.0,1.0,monday
+Wednesday,DoS Slowhttptest,5499,True,19.0,1140.0,CUSUM delta=2.0,1.0,monday
+Wednesday,DoS slowloris,5790,True,4.0,240.0,CUSUM delta=2.0,1.0,monday
+Wednesday,Heartbleed,11,True,0.0,0.0,CUSUM delta=2.0,1.0,monday
+Thursday,Infiltration,16,True,5.0,300.0,CUSUM delta=2.0,1.0,monday
+Thursday,Infiltration,18,True,1.0,60.0,CUSUM delta=2.0,1.0,monday
+Thursday,Web-Brute Force,1507,True,0.0,0.0,CUSUM delta=2.0,1.0,monday
+Thursday,Web-Sql Injection,21,False,,,CUSUM delta=2.0,1.0,monday
+Thursday,Web-XSS,652,True,22.0,1320.0,CUSUM delta=2.0,1.0,monday
+Friday,Bot,1964,True,36.0,2160.0,CUSUM delta=2.0,1.0,monday
+Friday,DDoS,128027,True,0.0,0.0,CUSUM delta=2.0,1.0,monday
+Friday,PortScan,227,True,9.0,540.0,CUSUM delta=2.0,1.0,monday
+Friday,PortScan,138,False,,,CUSUM delta=2.0,1.0,monday
+Friday,PortScan,138493,True,0.0,0.0,CUSUM delta=2.0,1.0,monday
+Friday,PortScan,11038,True,0.0,0.0,CUSUM delta=2.0,1.0,monday
+Friday,PortScan,9025,True,1.0,60.0,CUSUM delta=2.0,1.0,monday
+Tuesday,FTP-Patator,7937,True,3.0,180.0,CUSUM delta=2.0,2.0,oracle-test
+Tuesday,SSH-Patator,5897,False,,,CUSUM delta=2.0,2.0,oracle-test
+Wednesday,DoS GoldenEye,10293,False,,,CUSUM delta=2.0,2.0,oracle-test
+Wednesday,DoS Hulk,230928,True,1.0,60.0,CUSUM delta=2.0,2.0,oracle-test
+Wednesday,DoS Hulk,145,True,0.0,0.0,CUSUM delta=2.0,2.0,oracle-test
+Wednesday,DoS Slowhttptest,5499,True,19.0,1140.0,CUSUM delta=2.0,2.0,oracle-test
+Wednesday,DoS slowloris,5790,True,4.0,240.0,CUSUM delta=2.0,2.0,oracle-test
+Wednesday,Heartbleed,11,True,1.0,60.0,CUSUM delta=2.0,2.0,oracle-test
+Thursday,Infiltration,16,True,6.0,360.0,CUSUM delta=2.0,2.0,oracle-test
+Thursday,Infiltration,18,True,1.0,60.0,CUSUM delta=2.0,2.0,oracle-test
+Thursday,Web-Brute Force,1507,True,0.0,0.0,CUSUM delta=2.0,2.0,oracle-test
+Thursday,Web-Sql Injection,21,False,,,CUSUM delta=2.0,2.0,oracle-test
+Thursday,Web-XSS,652,False,,,CUSUM delta=2.0,2.0,oracle-test
+Friday,Bot,1964,True,36.0,2160.0,CUSUM delta=2.0,2.0,oracle-test
+Friday,DDoS,128027,True,1.0,60.0,CUSUM delta=2.0,2.0,oracle-test
+Friday,PortScan,227,False,,,CUSUM delta=2.0,2.0,oracle-test
+Friday,PortScan,138,False,,,CUSUM delta=2.0,2.0,oracle-test
+Friday,PortScan,138493,True,0.0,0.0,CUSUM delta=2.0,2.0,oracle-test
+Friday,PortScan,11038,True,0.0,0.0,CUSUM delta=2.0,2.0,oracle-test
+Friday,PortScan,9025,True,1.0,60.0,CUSUM delta=2.0,2.0,oracle-test
+Tuesday,FTP-Patator,7937,True,2.0,120.0,CUSUM delta=2.0,2.0,monday
+Tuesday,SSH-Patator,5897,True,7.0,420.0,CUSUM delta=2.0,2.0,monday
+Wednesday,DoS GoldenEye,10293,True,9.0,540.0,CUSUM delta=2.0,2.0,monday
+Wednesday,DoS Hulk,230928,True,0.0,0.0,CUSUM delta=2.0,2.0,monday
+Wednesday,DoS Hulk,145,True,0.0,0.0,CUSUM delta=2.0,2.0,monday
+Wednesday,DoS Slowhttptest,5499,True,18.0,1080.0,CUSUM delta=2.0,2.0,monday
+Wednesday,DoS slowloris,5790,True,3.0,180.0,CUSUM delta=2.0,2.0,monday
+Wednesday,Heartbleed,11,True,0.0,0.0,CUSUM delta=2.0,2.0,monday
+Thursday,Infiltration,16,True,5.0,300.0,CUSUM delta=2.0,2.0,monday
+Thursday,Infiltration,18,True,1.0,60.0,CUSUM delta=2.0,2.0,monday
+Thursday,Web-Brute Force,1507,True,0.0,0.0,CUSUM delta=2.0,2.0,monday
+Thursday,Web-Sql Injection,21,False,,,CUSUM delta=2.0,2.0,monday
+Thursday,Web-XSS,652,True,22.0,1320.0,CUSUM delta=2.0,2.0,monday
+Friday,Bot,1964,True,36.0,2160.0,CUSUM delta=2.0,2.0,monday
+Friday,DDoS,128027,True,0.0,0.0,CUSUM delta=2.0,2.0,monday
+Friday,PortScan,227,True,9.0,540.0,CUSUM delta=2.0,2.0,monday
+Friday,PortScan,138,False,,,CUSUM delta=2.0,2.0,monday
+Friday,PortScan,138493,True,0.0,0.0,CUSUM delta=2.0,2.0,monday
+Friday,PortScan,11038,True,0.0,0.0,CUSUM delta=2.0,2.0,monday
+Friday,PortScan,9025,True,1.0,60.0,CUSUM delta=2.0,2.0,monday
+Tuesday,FTP-Patator,7937,True,11.0,660.0,CUSUM delta=3.0,0.5,oracle-test
+Tuesday,SSH-Patator,5897,False,,,CUSUM delta=3.0,0.5,oracle-test
+Wednesday,DoS GoldenEye,10293,False,,,CUSUM delta=3.0,0.5,oracle-test
+Wednesday,DoS Hulk,230928,True,2.0,120.0,CUSUM delta=3.0,0.5,oracle-test
+Wednesday,DoS Hulk,145,False,,,CUSUM delta=3.0,0.5,oracle-test
+Wednesday,DoS Slowhttptest,5499,False,,,CUSUM delta=3.0,0.5,oracle-test
+Wednesday,DoS slowloris,5790,False,,,CUSUM delta=3.0,0.5,oracle-test
+Wednesday,Heartbleed,11,False,,,CUSUM delta=3.0,0.5,oracle-test
+Thursday,Infiltration,16,False,,,CUSUM delta=3.0,0.5,oracle-test
+Thursday,Infiltration,18,True,17.0,1020.0,CUSUM delta=3.0,0.5,oracle-test
+Thursday,Web-Brute Force,1507,True,2.0,120.0,CUSUM delta=3.0,0.5,oracle-test
+Thursday,Web-Sql Injection,21,False,,,CUSUM delta=3.0,0.5,oracle-test
+Thursday,Web-XSS,652,False,,,CUSUM delta=3.0,0.5,oracle-test
+Friday,Bot,1964,False,,,CUSUM delta=3.0,0.5,oracle-test
+Friday,DDoS,128027,True,3.0,180.0,CUSUM delta=3.0,0.5,oracle-test
+Friday,PortScan,227,False,,,CUSUM delta=3.0,0.5,oracle-test
+Friday,PortScan,138,False,,,CUSUM delta=3.0,0.5,oracle-test
+Friday,PortScan,138493,True,1.0,60.0,CUSUM delta=3.0,0.5,oracle-test
+Friday,PortScan,11038,True,1.0,60.0,CUSUM delta=3.0,0.5,oracle-test
+Friday,PortScan,9025,False,,,CUSUM delta=3.0,0.5,oracle-test
+Tuesday,FTP-Patator,7937,True,5.0,300.0,CUSUM delta=3.0,0.5,monday
+Tuesday,SSH-Patator,5897,False,,,CUSUM delta=3.0,0.5,monday
+Wednesday,DoS GoldenEye,10293,False,,,CUSUM delta=3.0,0.5,monday
+Wednesday,DoS Hulk,230928,True,1.0,60.0,CUSUM delta=3.0,0.5,monday
+Wednesday,DoS Hulk,145,True,0.0,0.0,CUSUM delta=3.0,0.5,monday
+Wednesday,DoS Slowhttptest,5499,True,19.0,1140.0,CUSUM delta=3.0,0.5,monday
+Wednesday,DoS slowloris,5790,True,4.0,240.0,CUSUM delta=3.0,0.5,monday
+Wednesday,Heartbleed,11,True,7.0,420.0,CUSUM delta=3.0,0.5,monday
+Thursday,Infiltration,16,False,,,CUSUM delta=3.0,0.5,monday
+Thursday,Infiltration,18,True,1.0,60.0,CUSUM delta=3.0,0.5,monday
+Thursday,Web-Brute Force,1507,True,2.0,120.0,CUSUM delta=3.0,0.5,monday
+Thursday,Web-Sql Injection,21,False,,,CUSUM delta=3.0,0.5,monday
+Thursday,Web-XSS,652,True,22.0,1320.0,CUSUM delta=3.0,0.5,monday
+Friday,Bot,1964,False,,,CUSUM delta=3.0,0.5,monday
+Friday,DDoS,128027,True,1.0,60.0,CUSUM delta=3.0,0.5,monday
+Friday,PortScan,227,False,,,CUSUM delta=3.0,0.5,monday
+Friday,PortScan,138,False,,,CUSUM delta=3.0,0.5,monday
+Friday,PortScan,138493,True,0.0,0.0,CUSUM delta=3.0,0.5,monday
+Friday,PortScan,11038,True,0.0,0.0,CUSUM delta=3.0,0.5,monday
+Friday,PortScan,9025,True,1.0,60.0,CUSUM delta=3.0,0.5,monday
+Tuesday,FTP-Patator,7937,True,7.0,420.0,CUSUM delta=3.0,1.0,oracle-test
+Tuesday,SSH-Patator,5897,False,,,CUSUM delta=3.0,1.0,oracle-test
+Wednesday,DoS GoldenEye,10293,False,,,CUSUM delta=3.0,1.0,oracle-test
+Wednesday,DoS Hulk,230928,True,1.0,60.0,CUSUM delta=3.0,1.0,oracle-test
+Wednesday,DoS Hulk,145,False,,,CUSUM delta=3.0,1.0,oracle-test
+Wednesday,DoS Slowhttptest,5499,False,,,CUSUM delta=3.0,1.0,oracle-test
+Wednesday,DoS slowloris,5790,False,,,CUSUM delta=3.0,1.0,oracle-test
+Wednesday,Heartbleed,11,False,,,CUSUM delta=3.0,1.0,oracle-test
+Thursday,Infiltration,16,False,,,CUSUM delta=3.0,1.0,oracle-test
+Thursday,Infiltration,18,True,6.0,360.0,CUSUM delta=3.0,1.0,oracle-test
+Thursday,Web-Brute Force,1507,True,4.0,240.0,CUSUM delta=3.0,1.0,oracle-test
+Thursday,Web-Sql Injection,21,False,,,CUSUM delta=3.0,1.0,oracle-test
+Thursday,Web-XSS,652,False,,,CUSUM delta=3.0,1.0,oracle-test
+Friday,Bot,1964,False,,,CUSUM delta=3.0,1.0,oracle-test
+Friday,DDoS,128027,True,1.0,60.0,CUSUM delta=3.0,1.0,oracle-test
+Friday,PortScan,227,False,,,CUSUM delta=3.0,1.0,oracle-test
+Friday,PortScan,138,False,,,CUSUM delta=3.0,1.0,oracle-test
+Friday,PortScan,138493,True,0.0,0.0,CUSUM delta=3.0,1.0,oracle-test
+Friday,PortScan,11038,True,1.0,60.0,CUSUM delta=3.0,1.0,oracle-test
+Friday,PortScan,9025,True,2.0,120.0,CUSUM delta=3.0,1.0,oracle-test
+Tuesday,FTP-Patator,7937,True,3.0,180.0,CUSUM delta=3.0,1.0,monday
+Tuesday,SSH-Patator,5897,True,7.0,420.0,CUSUM delta=3.0,1.0,monday
+Wednesday,DoS GoldenEye,10293,False,,,CUSUM delta=3.0,1.0,monday
+Wednesday,DoS Hulk,230928,True,0.0,0.0,CUSUM delta=3.0,1.0,monday
+Wednesday,DoS Hulk,145,True,0.0,0.0,CUSUM delta=3.0,1.0,monday
+Wednesday,DoS Slowhttptest,5499,True,18.0,1080.0,CUSUM delta=3.0,1.0,monday
+Wednesday,DoS slowloris,5790,True,3.0,180.0,CUSUM delta=3.0,1.0,monday
+Wednesday,Heartbleed,11,True,0.0,0.0,CUSUM delta=3.0,1.0,monday
+Thursday,Infiltration,16,True,6.0,360.0,CUSUM delta=3.0,1.0,monday
+Thursday,Infiltration,18,True,1.0,60.0,CUSUM delta=3.0,1.0,monday
+Thursday,Web-Brute Force,1507,True,0.0,0.0,CUSUM delta=3.0,1.0,monday
+Thursday,Web-Sql Injection,21,False,,,CUSUM delta=3.0,1.0,monday
+Thursday,Web-XSS,652,True,22.0,1320.0,CUSUM delta=3.0,1.0,monday
+Friday,Bot,1964,True,36.0,2160.0,CUSUM delta=3.0,1.0,monday
+Friday,DDoS,128027,True,0.0,0.0,CUSUM delta=3.0,1.0,monday
+Friday,PortScan,227,False,,,CUSUM delta=3.0,1.0,monday
+Friday,PortScan,138,False,,,CUSUM delta=3.0,1.0,monday
+Friday,PortScan,138493,True,0.0,0.0,CUSUM delta=3.0,1.0,monday
+Friday,PortScan,11038,True,0.0,0.0,CUSUM delta=3.0,1.0,monday
+Friday,PortScan,9025,True,1.0,60.0,CUSUM delta=3.0,1.0,monday
+Tuesday,FTP-Patator,7937,True,5.0,300.0,CUSUM delta=3.0,2.0,oracle-test
+Tuesday,SSH-Patator,5897,False,,,CUSUM delta=3.0,2.0,oracle-test
+Wednesday,DoS GoldenEye,10293,False,,,CUSUM delta=3.0,2.0,oracle-test
+Wednesday,DoS Hulk,230928,True,1.0,60.0,CUSUM delta=3.0,2.0,oracle-test
+Wednesday,DoS Hulk,145,True,0.0,0.0,CUSUM delta=3.0,2.0,oracle-test
+Wednesday,DoS Slowhttptest,5499,False,,,CUSUM delta=3.0,2.0,oracle-test
+Wednesday,DoS slowloris,5790,False,,,CUSUM delta=3.0,2.0,oracle-test
+Wednesday,Heartbleed,11,True,8.0,480.0,CUSUM delta=3.0,2.0,oracle-test
+Thursday,Infiltration,16,False,,,CUSUM delta=3.0,2.0,oracle-test
+Thursday,Infiltration,18,True,1.0,60.0,CUSUM delta=3.0,2.0,oracle-test
+Thursday,Web-Brute Force,1507,True,2.0,120.0,CUSUM delta=3.0,2.0,oracle-test
+Thursday,Web-Sql Injection,21,False,,,CUSUM delta=3.0,2.0,oracle-test
+Thursday,Web-XSS,652,True,22.0,1320.0,CUSUM delta=3.0,2.0,oracle-test
+Friday,Bot,1964,False,,,CUSUM delta=3.0,2.0,oracle-test
+Friday,DDoS,128027,True,1.0,60.0,CUSUM delta=3.0,2.0,oracle-test
+Friday,PortScan,227,False,,,CUSUM delta=3.0,2.0,oracle-test
+Friday,PortScan,138,False,,,CUSUM delta=3.0,2.0,oracle-test
+Friday,PortScan,138493,True,0.0,0.0,CUSUM delta=3.0,2.0,oracle-test
+Friday,PortScan,11038,True,0.0,0.0,CUSUM delta=3.0,2.0,oracle-test
+Friday,PortScan,9025,True,1.0,60.0,CUSUM delta=3.0,2.0,oracle-test
+Tuesday,FTP-Patator,7937,True,3.0,180.0,CUSUM delta=3.0,2.0,monday
+Tuesday,SSH-Patator,5897,True,7.0,420.0,CUSUM delta=3.0,2.0,monday
+Wednesday,DoS GoldenEye,10293,True,6.0,360.0,CUSUM delta=3.0,2.0,monday
+Wednesday,DoS Hulk,230928,True,0.0,0.0,CUSUM delta=3.0,2.0,monday
+Wednesday,DoS Hulk,145,True,0.0,0.0,CUSUM delta=3.0,2.0,monday
+Wednesday,DoS Slowhttptest,5499,True,18.0,1080.0,CUSUM delta=3.0,2.0,monday
+Wednesday,DoS slowloris,5790,True,3.0,180.0,CUSUM delta=3.0,2.0,monday
+Wednesday,Heartbleed,11,True,0.0,0.0,CUSUM delta=3.0,2.0,monday
+Thursday,Infiltration,16,True,5.0,300.0,CUSUM delta=3.0,2.0,monday
+Thursday,Infiltration,18,True,1.0,60.0,CUSUM delta=3.0,2.0,monday
+Thursday,Web-Brute Force,1507,True,0.0,0.0,CUSUM delta=3.0,2.0,monday
+Thursday,Web-Sql Injection,21,False,,,CUSUM delta=3.0,2.0,monday
+Thursday,Web-XSS,652,True,22.0,1320.0,CUSUM delta=3.0,2.0,monday
+Friday,Bot,1964,True,36.0,2160.0,CUSUM delta=3.0,2.0,monday
+Friday,DDoS,128027,True,0.0,0.0,CUSUM delta=3.0,2.0,monday
+Friday,PortScan,227,True,9.0,540.0,CUSUM delta=3.0,2.0,monday
+Friday,PortScan,138,False,,,CUSUM delta=3.0,2.0,monday
+Friday,PortScan,138493,True,0.0,0.0,CUSUM delta=3.0,2.0,monday
+Friday,PortScan,11038,True,0.0,0.0,CUSUM delta=3.0,2.0,monday
+Friday,PortScan,9025,True,1.0,60.0,CUSUM delta=3.0,2.0,monday
+Tuesday,FTP-Patator,7937,False,,,GLR w=5,0.5,oracle-test
+Tuesday,SSH-Patator,5897,False,,,GLR w=5,0.5,oracle-test
+Wednesday,DoS GoldenEye,10293,False,,,GLR w=5,0.5,oracle-test
+Wednesday,DoS Hulk,230928,True,2.0,120.0,GLR w=5,0.5,oracle-test
+Wednesday,DoS Hulk,145,False,,,GLR w=5,0.5,oracle-test
+Wednesday,DoS Slowhttptest,5499,False,,,GLR w=5,0.5,oracle-test
+Wednesday,DoS slowloris,5790,False,,,GLR w=5,0.5,oracle-test
+Wednesday,Heartbleed,11,False,,,GLR w=5,0.5,oracle-test
+Thursday,Infiltration,16,False,,,GLR w=5,0.5,oracle-test
+Thursday,Infiltration,18,False,,,GLR w=5,0.5,oracle-test
+Thursday,Web-Brute Force,1507,True,36.0,2160.0,GLR w=5,0.5,oracle-test
+Thursday,Web-Sql Injection,21,False,,,GLR w=5,0.5,oracle-test
+Thursday,Web-XSS,652,False,,,GLR w=5,0.5,oracle-test
+Friday,Bot,1964,False,,,GLR w=5,0.5,oracle-test
+Friday,DDoS,128027,True,3.0,180.0,GLR w=5,0.5,oracle-test
+Friday,PortScan,227,False,,,GLR w=5,0.5,oracle-test
+Friday,PortScan,138,False,,,GLR w=5,0.5,oracle-test
+Friday,PortScan,138493,True,0.0,0.0,GLR w=5,0.5,oracle-test
+Friday,PortScan,11038,True,1.0,60.0,GLR w=5,0.5,oracle-test
+Friday,PortScan,9025,True,2.0,120.0,GLR w=5,0.5,oracle-test
+Tuesday,FTP-Patator,7937,True,5.0,300.0,GLR w=5,0.5,monday
+Tuesday,SSH-Patator,5897,False,,,GLR w=5,0.5,monday
+Wednesday,DoS GoldenEye,10293,False,,,GLR w=5,0.5,monday
+Wednesday,DoS Hulk,230928,True,1.0,60.0,GLR w=5,0.5,monday
+Wednesday,DoS Hulk,145,True,0.0,0.0,GLR w=5,0.5,monday
+Wednesday,DoS Slowhttptest,5499,False,,,GLR w=5,0.5,monday
+Wednesday,DoS slowloris,5790,False,,,GLR w=5,0.5,monday
+Wednesday,Heartbleed,11,True,6.0,360.0,GLR w=5,0.5,monday
+Thursday,Infiltration,16,False,,,GLR w=5,0.5,monday
+Thursday,Infiltration,18,True,1.0,60.0,GLR w=5,0.5,monday
+Thursday,Web-Brute Force,1507,True,2.0,120.0,GLR w=5,0.5,monday
+Thursday,Web-Sql Injection,21,False,,,GLR w=5,0.5,monday
+Thursday,Web-XSS,652,True,22.0,1320.0,GLR w=5,0.5,monday
+Friday,Bot,1964,False,,,GLR w=5,0.5,monday
+Friday,DDoS,128027,True,1.0,60.0,GLR w=5,0.5,monday
+Friday,PortScan,227,False,,,GLR w=5,0.5,monday
+Friday,PortScan,138,False,,,GLR w=5,0.5,monday
+Friday,PortScan,138493,True,0.0,0.0,GLR w=5,0.5,monday
+Friday,PortScan,11038,True,0.0,0.0,GLR w=5,0.5,monday
+Friday,PortScan,9025,True,1.0,60.0,GLR w=5,0.5,monday
+Tuesday,FTP-Patator,7937,False,,,GLR w=5,1.0,oracle-test
+Tuesday,SSH-Patator,5897,False,,,GLR w=5,1.0,oracle-test
+Wednesday,DoS GoldenEye,10293,False,,,GLR w=5,1.0,oracle-test
+Wednesday,DoS Hulk,230928,True,1.0,60.0,GLR w=5,1.0,oracle-test
+Wednesday,DoS Hulk,145,False,,,GLR w=5,1.0,oracle-test
+Wednesday,DoS Slowhttptest,5499,False,,,GLR w=5,1.0,oracle-test
+Wednesday,DoS slowloris,5790,False,,,GLR w=5,1.0,oracle-test
+Wednesday,Heartbleed,11,False,,,GLR w=5,1.0,oracle-test
+Thursday,Infiltration,16,False,,,GLR w=5,1.0,oracle-test
+Thursday,Infiltration,18,True,5.0,300.0,GLR w=5,1.0,oracle-test
+Thursday,Web-Brute Force,1507,True,36.0,2160.0,GLR w=5,1.0,oracle-test
+Thursday,Web-Sql Injection,21,False,,,GLR w=5,1.0,oracle-test
+Thursday,Web-XSS,652,False,,,GLR w=5,1.0,oracle-test
+Friday,Bot,1964,False,,,GLR w=5,1.0,oracle-test
+Friday,DDoS,128027,True,2.0,120.0,GLR w=5,1.0,oracle-test
+Friday,PortScan,227,False,,,GLR w=5,1.0,oracle-test
+Friday,PortScan,138,False,,,GLR w=5,1.0,oracle-test
+Friday,PortScan,138493,True,0.0,0.0,GLR w=5,1.0,oracle-test
+Friday,PortScan,11038,True,1.0,60.0,GLR w=5,1.0,oracle-test
+Friday,PortScan,9025,True,2.0,120.0,GLR w=5,1.0,oracle-test
+Tuesday,FTP-Patator,7937,True,3.0,180.0,GLR w=5,1.0,monday
+Tuesday,SSH-Patator,5897,True,7.0,420.0,GLR w=5,1.0,monday
+Wednesday,DoS GoldenEye,10293,False,,,GLR w=5,1.0,monday
+Wednesday,DoS Hulk,230928,True,0.0,0.0,GLR w=5,1.0,monday
+Wednesday,DoS Hulk,145,True,0.0,0.0,GLR w=5,1.0,monday
+Wednesday,DoS Slowhttptest,5499,True,18.0,1080.0,GLR w=5,1.0,monday
+Wednesday,DoS slowloris,5790,True,3.0,180.0,GLR w=5,1.0,monday
+Wednesday,Heartbleed,11,True,0.0,0.0,GLR w=5,1.0,monday
+Thursday,Infiltration,16,True,6.0,360.0,GLR w=5,1.0,monday
+Thursday,Infiltration,18,True,1.0,60.0,GLR w=5,1.0,monday
+Thursday,Web-Brute Force,1507,True,0.0,0.0,GLR w=5,1.0,monday
+Thursday,Web-Sql Injection,21,False,,,GLR w=5,1.0,monday
+Thursday,Web-XSS,652,True,22.0,1320.0,GLR w=5,1.0,monday
+Friday,Bot,1964,True,36.0,2160.0,GLR w=5,1.0,monday
+Friday,DDoS,128027,True,0.0,0.0,GLR w=5,1.0,monday
+Friday,PortScan,227,False,,,GLR w=5,1.0,monday
+Friday,PortScan,138,False,,,GLR w=5,1.0,monday
+Friday,PortScan,138493,True,0.0,0.0,GLR w=5,1.0,monday
+Friday,PortScan,11038,True,0.0,0.0,GLR w=5,1.0,monday
+Friday,PortScan,9025,True,1.0,60.0,GLR w=5,1.0,monday
+Tuesday,FTP-Patator,7937,True,5.0,300.0,GLR w=5,2.0,oracle-test
+Tuesday,SSH-Patator,5897,False,,,GLR w=5,2.0,oracle-test
+Wednesday,DoS GoldenEye,10293,False,,,GLR w=5,2.0,oracle-test
+Wednesday,DoS Hulk,230928,True,1.0,60.0,GLR w=5,2.0,oracle-test
+Wednesday,DoS Hulk,145,True,0.0,0.0,GLR w=5,2.0,oracle-test
+Wednesday,DoS Slowhttptest,5499,False,,,GLR w=5,2.0,oracle-test
+Wednesday,DoS slowloris,5790,False,,,GLR w=5,2.0,oracle-test
+Wednesday,Heartbleed,11,False,,,GLR w=5,2.0,oracle-test
+Thursday,Infiltration,16,False,,,GLR w=5,2.0,oracle-test
+Thursday,Infiltration,18,True,1.0,60.0,GLR w=5,2.0,oracle-test
+Thursday,Web-Brute Force,1507,True,4.0,240.0,GLR w=5,2.0,oracle-test
+Thursday,Web-Sql Injection,21,False,,,GLR w=5,2.0,oracle-test
+Thursday,Web-XSS,652,True,22.0,1320.0,GLR w=5,2.0,oracle-test
+Friday,Bot,1964,False,,,GLR w=5,2.0,oracle-test
+Friday,DDoS,128027,True,1.0,60.0,GLR w=5,2.0,oracle-test
+Friday,PortScan,227,False,,,GLR w=5,2.0,oracle-test
+Friday,PortScan,138,False,,,GLR w=5,2.0,oracle-test
+Friday,PortScan,138493,True,0.0,0.0,GLR w=5,2.0,oracle-test
+Friday,PortScan,11038,True,0.0,0.0,GLR w=5,2.0,oracle-test
+Friday,PortScan,9025,True,1.0,60.0,GLR w=5,2.0,oracle-test
+Tuesday,FTP-Patator,7937,True,3.0,180.0,GLR w=5,2.0,monday
+Tuesday,SSH-Patator,5897,True,7.0,420.0,GLR w=5,2.0,monday
+Wednesday,DoS GoldenEye,10293,True,6.0,360.0,GLR w=5,2.0,monday
+Wednesday,DoS Hulk,230928,True,0.0,0.0,GLR w=5,2.0,monday
+Wednesday,DoS Hulk,145,True,0.0,0.0,GLR w=5,2.0,monday
+Wednesday,DoS Slowhttptest,5499,True,18.0,1080.0,GLR w=5,2.0,monday
+Wednesday,DoS slowloris,5790,True,3.0,180.0,GLR w=5,2.0,monday
+Wednesday,Heartbleed,11,True,0.0,0.0,GLR w=5,2.0,monday
+Thursday,Infiltration,16,True,5.0,300.0,GLR w=5,2.0,monday
+Thursday,Infiltration,18,True,1.0,60.0,GLR w=5,2.0,monday
+Thursday,Web-Brute Force,1507,True,0.0,0.0,GLR w=5,2.0,monday
+Thursday,Web-Sql Injection,21,False,,,GLR w=5,2.0,monday
+Thursday,Web-XSS,652,True,22.0,1320.0,GLR w=5,2.0,monday
+Friday,Bot,1964,True,36.0,2160.0,GLR w=5,2.0,monday
+Friday,DDoS,128027,True,0.0,0.0,GLR w=5,2.0,monday
+Friday,PortScan,227,True,9.0,540.0,GLR w=5,2.0,monday
+Friday,PortScan,138,False,,,GLR w=5,2.0,monday
+Friday,PortScan,138493,True,0.0,0.0,GLR w=5,2.0,monday
+Friday,PortScan,11038,True,0.0,0.0,GLR w=5,2.0,monday
+Friday,PortScan,9025,True,1.0,60.0,GLR w=5,2.0,monday
+Tuesday,FTP-Patator,7937,True,11.0,660.0,GLR w=15,0.5,oracle-test
+Tuesday,SSH-Patator,5897,False,,,GLR w=15,0.5,oracle-test
+Wednesday,DoS GoldenEye,10293,False,,,GLR w=15,0.5,oracle-test
+Wednesday,DoS Hulk,230928,True,2.0,120.0,GLR w=15,0.5,oracle-test
+Wednesday,DoS Hulk,145,False,,,GLR w=15,0.5,oracle-test
+Wednesday,DoS Slowhttptest,5499,False,,,GLR w=15,0.5,oracle-test
+Wednesday,DoS slowloris,5790,False,,,GLR w=15,0.5,oracle-test
+Wednesday,Heartbleed,11,False,,,GLR w=15,0.5,oracle-test
+Thursday,Infiltration,16,False,,,GLR w=15,0.5,oracle-test
+Thursday,Infiltration,18,True,18.0,1080.0,GLR w=15,0.5,oracle-test
+Thursday,Web-Brute Force,1507,True,4.0,240.0,GLR w=15,0.5,oracle-test
+Thursday,Web-Sql Injection,21,False,,,GLR w=15,0.5,oracle-test
+Thursday,Web-XSS,652,False,,,GLR w=15,0.5,oracle-test
+Friday,Bot,1964,False,,,GLR w=15,0.5,oracle-test
+Friday,DDoS,128027,True,3.0,180.0,GLR w=15,0.5,oracle-test
+Friday,PortScan,227,False,,,GLR w=15,0.5,oracle-test
+Friday,PortScan,138,False,,,GLR w=15,0.5,oracle-test
+Friday,PortScan,138493,True,0.0,0.0,GLR w=15,0.5,oracle-test
+Friday,PortScan,11038,True,1.0,60.0,GLR w=15,0.5,oracle-test
+Friday,PortScan,9025,True,2.0,120.0,GLR w=15,0.5,oracle-test
+Tuesday,FTP-Patator,7937,True,5.0,300.0,GLR w=15,0.5,monday
+Tuesday,SSH-Patator,5897,False,,,GLR w=15,0.5,monday
+Wednesday,DoS GoldenEye,10293,False,,,GLR w=15,0.5,monday
+Wednesday,DoS Hulk,230928,True,0.0,0.0,GLR w=15,0.5,monday
+Wednesday,DoS Hulk,145,True,0.0,0.0,GLR w=15,0.5,monday
+Wednesday,DoS Slowhttptest,5499,False,,,GLR w=15,0.5,monday
+Wednesday,DoS slowloris,5790,False,,,GLR w=15,0.5,monday
+Wednesday,Heartbleed,11,True,2.0,120.0,GLR w=15,0.5,monday
+Thursday,Infiltration,16,False,,,GLR w=15,0.5,monday
+Thursday,Infiltration,18,True,1.0,60.0,GLR w=15,0.5,monday
+Thursday,Web-Brute Force,1507,True,2.0,120.0,GLR w=15,0.5,monday
+Thursday,Web-Sql Injection,21,False,,,GLR w=15,0.5,monday
+Thursday,Web-XSS,652,True,22.0,1320.0,GLR w=15,0.5,monday
+Friday,Bot,1964,False,,,GLR w=15,0.5,monday
+Friday,DDoS,128027,True,1.0,60.0,GLR w=15,0.5,monday
+Friday,PortScan,227,False,,,GLR w=15,0.5,monday
+Friday,PortScan,138,False,,,GLR w=15,0.5,monday
+Friday,PortScan,138493,True,0.0,0.0,GLR w=15,0.5,monday
+Friday,PortScan,11038,True,0.0,0.0,GLR w=15,0.5,monday
+Friday,PortScan,9025,True,1.0,60.0,GLR w=15,0.5,monday
+Tuesday,FTP-Patator,7937,True,7.0,420.0,GLR w=15,1.0,oracle-test
+Tuesday,SSH-Patator,5897,False,,,GLR w=15,1.0,oracle-test
+Wednesday,DoS GoldenEye,10293,False,,,GLR w=15,1.0,oracle-test
+Wednesday,DoS Hulk,230928,True,1.0,60.0,GLR w=15,1.0,oracle-test
+Wednesday,DoS Hulk,145,False,,,GLR w=15,1.0,oracle-test
+Wednesday,DoS Slowhttptest,5499,False,,,GLR w=15,1.0,oracle-test
+Wednesday,DoS slowloris,5790,False,,,GLR w=15,1.0,oracle-test
+Wednesday,Heartbleed,11,True,9.0,540.0,GLR w=15,1.0,oracle-test
+Thursday,Infiltration,16,False,,,GLR w=15,1.0,oracle-test
+Thursday,Infiltration,18,True,5.0,300.0,GLR w=15,1.0,oracle-test
+Thursday,Web-Brute Force,1507,True,36.0,2160.0,GLR w=15,1.0,oracle-test
+Thursday,Web-Sql Injection,21,False,,,GLR w=15,1.0,oracle-test
+Thursday,Web-XSS,652,False,,,GLR w=15,1.0,oracle-test
+Friday,Bot,1964,False,,,GLR w=15,1.0,oracle-test
+Friday,DDoS,128027,True,2.0,120.0,GLR w=15,1.0,oracle-test
+Friday,PortScan,227,False,,,GLR w=15,1.0,oracle-test
+Friday,PortScan,138,False,,,GLR w=15,1.0,oracle-test
+Friday,PortScan,138493,True,0.0,0.0,GLR w=15,1.0,oracle-test
+Friday,PortScan,11038,True,0.0,0.0,GLR w=15,1.0,oracle-test
+Friday,PortScan,9025,True,2.0,120.0,GLR w=15,1.0,oracle-test
+Tuesday,FTP-Patator,7937,True,3.0,180.0,GLR w=15,1.0,monday
+Tuesday,SSH-Patator,5897,True,7.0,420.0,GLR w=15,1.0,monday
+Wednesday,DoS GoldenEye,10293,False,,,GLR w=15,1.0,monday
+Wednesday,DoS Hulk,230928,True,0.0,0.0,GLR w=15,1.0,monday
+Wednesday,DoS Hulk,145,True,0.0,0.0,GLR w=15,1.0,monday
+Wednesday,DoS Slowhttptest,5499,True,18.0,1080.0,GLR w=15,1.0,monday
+Wednesday,DoS slowloris,5790,True,3.0,180.0,GLR w=15,1.0,monday
+Wednesday,Heartbleed,11,True,0.0,0.0,GLR w=15,1.0,monday
+Thursday,Infiltration,16,True,6.0,360.0,GLR w=15,1.0,monday
+Thursday,Infiltration,18,True,1.0,60.0,GLR w=15,1.0,monday
+Thursday,Web-Brute Force,1507,True,0.0,0.0,GLR w=15,1.0,monday
+Thursday,Web-Sql Injection,21,False,,,GLR w=15,1.0,monday
+Thursday,Web-XSS,652,True,22.0,1320.0,GLR w=15,1.0,monday
+Friday,Bot,1964,True,36.0,2160.0,GLR w=15,1.0,monday
+Friday,DDoS,128027,True,0.0,0.0,GLR w=15,1.0,monday
+Friday,PortScan,227,False,,,GLR w=15,1.0,monday
+Friday,PortScan,138,False,,,GLR w=15,1.0,monday
+Friday,PortScan,138493,True,0.0,0.0,GLR w=15,1.0,monday
+Friday,PortScan,11038,True,0.0,0.0,GLR w=15,1.0,monday
+Friday,PortScan,9025,True,1.0,60.0,GLR w=15,1.0,monday
+Tuesday,FTP-Patator,7937,True,5.0,300.0,GLR w=15,2.0,oracle-test
+Tuesday,SSH-Patator,5897,False,,,GLR w=15,2.0,oracle-test
+Wednesday,DoS GoldenEye,10293,False,,,GLR w=15,2.0,oracle-test
+Wednesday,DoS Hulk,230928,True,1.0,60.0,GLR w=15,2.0,oracle-test
+Wednesday,DoS Hulk,145,True,0.0,0.0,GLR w=15,2.0,oracle-test
+Wednesday,DoS Slowhttptest,5499,False,,,GLR w=15,2.0,oracle-test
+Wednesday,DoS slowloris,5790,False,,,GLR w=15,2.0,oracle-test
+Wednesday,Heartbleed,11,True,3.0,180.0,GLR w=15,2.0,oracle-test
+Thursday,Infiltration,16,False,,,GLR w=15,2.0,oracle-test
+Thursday,Infiltration,18,True,1.0,60.0,GLR w=15,2.0,oracle-test
+Thursday,Web-Brute Force,1507,True,3.0,180.0,GLR w=15,2.0,oracle-test
+Thursday,Web-Sql Injection,21,False,,,GLR w=15,2.0,oracle-test
+Thursday,Web-XSS,652,True,22.0,1320.0,GLR w=15,2.0,oracle-test
+Friday,Bot,1964,False,,,GLR w=15,2.0,oracle-test
+Friday,DDoS,128027,True,1.0,60.0,GLR w=15,2.0,oracle-test
+Friday,PortScan,227,False,,,GLR w=15,2.0,oracle-test
+Friday,PortScan,138,False,,,GLR w=15,2.0,oracle-test
+Friday,PortScan,138493,True,0.0,0.0,GLR w=15,2.0,oracle-test
+Friday,PortScan,11038,True,0.0,0.0,GLR w=15,2.0,oracle-test
+Friday,PortScan,9025,True,1.0,60.0,GLR w=15,2.0,oracle-test
+Tuesday,FTP-Patator,7937,True,3.0,180.0,GLR w=15,2.0,monday
+Tuesday,SSH-Patator,5897,True,7.0,420.0,GLR w=15,2.0,monday
+Wednesday,DoS GoldenEye,10293,True,6.0,360.0,GLR w=15,2.0,monday
+Wednesday,DoS Hulk,230928,True,0.0,0.0,GLR w=15,2.0,monday
+Wednesday,DoS Hulk,145,True,0.0,0.0,GLR w=15,2.0,monday
+Wednesday,DoS Slowhttptest,5499,True,18.0,1080.0,GLR w=15,2.0,monday
+Wednesday,DoS slowloris,5790,True,3.0,180.0,GLR w=15,2.0,monday
+Wednesday,Heartbleed,11,True,0.0,0.0,GLR w=15,2.0,monday
+Thursday,Infiltration,16,True,5.0,300.0,GLR w=15,2.0,monday
+Thursday,Infiltration,18,True,1.0,60.0,GLR w=15,2.0,monday
+Thursday,Web-Brute Force,1507,True,0.0,0.0,GLR w=15,2.0,monday
+Thursday,Web-Sql Injection,21,False,,,GLR w=15,2.0,monday
+Thursday,Web-XSS,652,True,9.0,540.0,GLR w=15,2.0,monday
+Friday,Bot,1964,True,36.0,2160.0,GLR w=15,2.0,monday
+Friday,DDoS,128027,True,0.0,0.0,GLR w=15,2.0,monday
+Friday,PortScan,227,True,9.0,540.0,GLR w=15,2.0,monday
+Friday,PortScan,138,False,,,GLR w=15,2.0,monday
+Friday,PortScan,138493,True,0.0,0.0,GLR w=15,2.0,monday
+Friday,PortScan,11038,True,0.0,0.0,GLR w=15,2.0,monday
+Friday,PortScan,9025,True,1.0,60.0,GLR w=15,2.0,monday
+Tuesday,FTP-Patator,7937,True,13.0,780.0,GLR w=30,0.5,oracle-test
+Tuesday,SSH-Patator,5897,False,,,GLR w=30,0.5,oracle-test
+Wednesday,DoS GoldenEye,10293,False,,,GLR w=30,0.5,oracle-test
+Wednesday,DoS Hulk,230928,True,3.0,180.0,GLR w=30,0.5,oracle-test
+Wednesday,DoS Hulk,145,False,,,GLR w=30,0.5,oracle-test
+Wednesday,DoS Slowhttptest,5499,False,,,GLR w=30,0.5,oracle-test
+Wednesday,DoS slowloris,5790,False,,,GLR w=30,0.5,oracle-test
+Wednesday,Heartbleed,11,False,,,GLR w=30,0.5,oracle-test
+Thursday,Infiltration,16,False,,,GLR w=30,0.5,oracle-test
+Thursday,Infiltration,18,True,17.0,1020.0,GLR w=30,0.5,oracle-test
+Thursday,Web-Brute Force,1507,True,4.0,240.0,GLR w=30,0.5,oracle-test
+Thursday,Web-Sql Injection,21,False,,,GLR w=30,0.5,oracle-test
+Thursday,Web-XSS,652,False,,,GLR w=30,0.5,oracle-test
+Friday,Bot,1964,False,,,GLR w=30,0.5,oracle-test
+Friday,DDoS,128027,True,3.0,180.0,GLR w=30,0.5,oracle-test
+Friday,PortScan,227,False,,,GLR w=30,0.5,oracle-test
+Friday,PortScan,138,False,,,GLR w=30,0.5,oracle-test
+Friday,PortScan,138493,True,1.0,60.0,GLR w=30,0.5,oracle-test
+Friday,PortScan,11038,True,1.0,60.0,GLR w=30,0.5,oracle-test
+Friday,PortScan,9025,True,2.0,120.0,GLR w=30,0.5,oracle-test
+Tuesday,FTP-Patator,7937,True,5.0,300.0,GLR w=30,0.5,monday
+Tuesday,SSH-Patator,5897,False,,,GLR w=30,0.5,monday
+Wednesday,DoS GoldenEye,10293,False,,,GLR w=30,0.5,monday
+Wednesday,DoS Hulk,230928,True,0.0,0.0,GLR w=30,0.5,monday
+Wednesday,DoS Hulk,145,True,0.0,0.0,GLR w=30,0.5,monday
+Wednesday,DoS Slowhttptest,5499,False,,,GLR w=30,0.5,monday
+Wednesday,DoS slowloris,5790,True,22.0,1320.0,GLR w=30,0.5,monday
+Wednesday,Heartbleed,11,True,2.0,120.0,GLR w=30,0.5,monday
+Thursday,Infiltration,16,False,,,GLR w=30,0.5,monday
+Thursday,Infiltration,18,True,1.0,60.0,GLR w=30,0.5,monday
+Thursday,Web-Brute Force,1507,True,2.0,120.0,GLR w=30,0.5,monday
+Thursday,Web-Sql Injection,21,False,,,GLR w=30,0.5,monday
+Thursday,Web-XSS,652,True,22.0,1320.0,GLR w=30,0.5,monday
+Friday,Bot,1964,False,,,GLR w=30,0.5,monday
+Friday,DDoS,128027,True,1.0,60.0,GLR w=30,0.5,monday
+Friday,PortScan,227,False,,,GLR w=30,0.5,monday
+Friday,PortScan,138,False,,,GLR w=30,0.5,monday
+Friday,PortScan,138493,True,0.0,0.0,GLR w=30,0.5,monday
+Friday,PortScan,11038,True,0.0,0.0,GLR w=30,0.5,monday
+Friday,PortScan,9025,True,1.0,60.0,GLR w=30,0.5,monday
+Tuesday,FTP-Patator,7937,True,7.0,420.0,GLR w=30,1.0,oracle-test
+Tuesday,SSH-Patator,5897,False,,,GLR w=30,1.0,oracle-test
+Wednesday,DoS GoldenEye,10293,False,,,GLR w=30,1.0,oracle-test
+Wednesday,DoS Hulk,230928,True,1.0,60.0,GLR w=30,1.0,oracle-test
+Wednesday,DoS Hulk,145,False,,,GLR w=30,1.0,oracle-test
+Wednesday,DoS Slowhttptest,5499,False,,,GLR w=30,1.0,oracle-test
+Wednesday,DoS slowloris,5790,False,,,GLR w=30,1.0,oracle-test
+Wednesday,Heartbleed,11,False,,,GLR w=30,1.0,oracle-test
+Thursday,Infiltration,16,False,,,GLR w=30,1.0,oracle-test
+Thursday,Infiltration,18,True,5.0,300.0,GLR w=30,1.0,oracle-test
+Thursday,Web-Brute Force,1507,True,36.0,2160.0,GLR w=30,1.0,oracle-test
+Thursday,Web-Sql Injection,21,False,,,GLR w=30,1.0,oracle-test
+Thursday,Web-XSS,652,False,,,GLR w=30,1.0,oracle-test
+Friday,Bot,1964,False,,,GLR w=30,1.0,oracle-test
+Friday,DDoS,128027,True,2.0,120.0,GLR w=30,1.0,oracle-test
+Friday,PortScan,227,False,,,GLR w=30,1.0,oracle-test
+Friday,PortScan,138,False,,,GLR w=30,1.0,oracle-test
+Friday,PortScan,138493,True,0.0,0.0,GLR w=30,1.0,oracle-test
+Friday,PortScan,11038,True,1.0,60.0,GLR w=30,1.0,oracle-test
+Friday,PortScan,9025,True,2.0,120.0,GLR w=30,1.0,oracle-test
+Tuesday,FTP-Patator,7937,True,3.0,180.0,GLR w=30,1.0,monday
+Tuesday,SSH-Patator,5897,True,7.0,420.0,GLR w=30,1.0,monday
+Wednesday,DoS GoldenEye,10293,False,,,GLR w=30,1.0,monday
+Wednesday,DoS Hulk,230928,True,0.0,0.0,GLR w=30,1.0,monday
+Wednesday,DoS Hulk,145,True,0.0,0.0,GLR w=30,1.0,monday
+Wednesday,DoS Slowhttptest,5499,True,18.0,1080.0,GLR w=30,1.0,monday
+Wednesday,DoS slowloris,5790,True,3.0,180.0,GLR w=30,1.0,monday
+Wednesday,Heartbleed,11,True,0.0,0.0,GLR w=30,1.0,monday
+Thursday,Infiltration,16,True,6.0,360.0,GLR w=30,1.0,monday
+Thursday,Infiltration,18,True,1.0,60.0,GLR w=30,1.0,monday
+Thursday,Web-Brute Force,1507,True,0.0,0.0,GLR w=30,1.0,monday
+Thursday,Web-Sql Injection,21,False,,,GLR w=30,1.0,monday
+Thursday,Web-XSS,652,True,22.0,1320.0,GLR w=30,1.0,monday
+Friday,Bot,1964,True,36.0,2160.0,GLR w=30,1.0,monday
+Friday,DDoS,128027,True,0.0,0.0,GLR w=30,1.0,monday
+Friday,PortScan,227,False,,,GLR w=30,1.0,monday
+Friday,PortScan,138,False,,,GLR w=30,1.0,monday
+Friday,PortScan,138493,True,0.0,0.0,GLR w=30,1.0,monday
+Friday,PortScan,11038,True,0.0,0.0,GLR w=30,1.0,monday
+Friday,PortScan,9025,True,1.0,60.0,GLR w=30,1.0,monday
+Tuesday,FTP-Patator,7937,True,3.0,180.0,GLR w=30,2.0,oracle-test
+Tuesday,SSH-Patator,5897,False,,,GLR w=30,2.0,oracle-test
+Wednesday,DoS GoldenEye,10293,False,,,GLR w=30,2.0,oracle-test
+Wednesday,DoS Hulk,230928,True,0.0,0.0,GLR w=30,2.0,oracle-test
+Wednesday,DoS Hulk,145,True,0.0,0.0,GLR w=30,2.0,oracle-test
+Wednesday,DoS Slowhttptest,5499,True,19.0,1140.0,GLR w=30,2.0,oracle-test
+Wednesday,DoS slowloris,5790,True,4.0,240.0,GLR w=30,2.0,oracle-test
+Wednesday,Heartbleed,11,True,2.0,120.0,GLR w=30,2.0,oracle-test
+Thursday,Infiltration,16,False,,,GLR w=30,2.0,oracle-test
+Thursday,Infiltration,18,True,1.0,60.0,GLR w=30,2.0,oracle-test
+Thursday,Web-Brute Force,1507,True,0.0,0.0,GLR w=30,2.0,oracle-test
+Thursday,Web-Sql Injection,21,False,,,GLR w=30,2.0,oracle-test
+Thursday,Web-XSS,652,True,22.0,1320.0,GLR w=30,2.0,oracle-test
+Friday,Bot,1964,False,,,GLR w=30,2.0,oracle-test
+Friday,DDoS,128027,True,1.0,60.0,GLR w=30,2.0,oracle-test
+Friday,PortScan,227,False,,,GLR w=30,2.0,oracle-test
+Friday,PortScan,138,False,,,GLR w=30,2.0,oracle-test
+Friday,PortScan,138493,True,0.0,0.0,GLR w=30,2.0,oracle-test
+Friday,PortScan,11038,True,0.0,0.0,GLR w=30,2.0,oracle-test
+Friday,PortScan,9025,True,1.0,60.0,GLR w=30,2.0,oracle-test
+Tuesday,FTP-Patator,7937,True,3.0,180.0,GLR w=30,2.0,monday
+Tuesday,SSH-Patator,5897,True,7.0,420.0,GLR w=30,2.0,monday
+Wednesday,DoS GoldenEye,10293,True,6.0,360.0,GLR w=30,2.0,monday
+Wednesday,DoS Hulk,230928,True,0.0,0.0,GLR w=30,2.0,monday
+Wednesday,DoS Hulk,145,True,0.0,0.0,GLR w=30,2.0,monday
+Wednesday,DoS Slowhttptest,5499,True,18.0,1080.0,GLR w=30,2.0,monday
+Wednesday,DoS slowloris,5790,True,3.0,180.0,GLR w=30,2.0,monday
+Wednesday,Heartbleed,11,True,0.0,0.0,GLR w=30,2.0,monday
+Thursday,Infiltration,16,True,5.0,300.0,GLR w=30,2.0,monday
+Thursday,Infiltration,18,True,1.0,60.0,GLR w=30,2.0,monday
+Thursday,Web-Brute Force,1507,True,0.0,0.0,GLR w=30,2.0,monday
+Thursday,Web-Sql Injection,21,False,,,GLR w=30,2.0,monday
+Thursday,Web-XSS,652,True,9.0,540.0,GLR w=30,2.0,monday
+Friday,Bot,1964,True,14.0,840.0,GLR w=30,2.0,monday
+Friday,DDoS,128027,True,0.0,0.0,GLR w=30,2.0,monday
+Friday,PortScan,227,True,9.0,540.0,GLR w=30,2.0,monday
+Friday,PortScan,138,False,,,GLR w=30,2.0,monday
+Friday,PortScan,138493,True,0.0,0.0,GLR w=30,2.0,monday
+Friday,PortScan,11038,True,0.0,0.0,GLR w=30,2.0,monday
+Friday,PortScan,9025,True,1.0,60.0,GLR w=30,2.0,monday
+Tuesday,FTP-Patator,7937,True,11.0,660.0,GLR w=60,0.5,oracle-test
+Tuesday,SSH-Patator,5897,False,,,GLR w=60,0.5,oracle-test
+Wednesday,DoS GoldenEye,10293,False,,,GLR w=60,0.5,oracle-test
+Wednesday,DoS Hulk,230928,True,2.0,120.0,GLR w=60,0.5,oracle-test
+Wednesday,DoS Hulk,145,False,,,GLR w=60,0.5,oracle-test
+Wednesday,DoS Slowhttptest,5499,False,,,GLR w=60,0.5,oracle-test
+Wednesday,DoS slowloris,5790,False,,,GLR w=60,0.5,oracle-test
+Wednesday,Heartbleed,11,False,,,GLR w=60,0.5,oracle-test
+Thursday,Infiltration,16,False,,,GLR w=60,0.5,oracle-test
+Thursday,Infiltration,18,True,15.0,900.0,GLR w=60,0.5,oracle-test
+Thursday,Web-Brute Force,1507,True,4.0,240.0,GLR w=60,0.5,oracle-test
+Thursday,Web-Sql Injection,21,False,,,GLR w=60,0.5,oracle-test
+Thursday,Web-XSS,652,False,,,GLR w=60,0.5,oracle-test
+Friday,Bot,1964,False,,,GLR w=60,0.5,oracle-test
+Friday,DDoS,128027,True,3.0,180.0,GLR w=60,0.5,oracle-test
+Friday,PortScan,227,False,,,GLR w=60,0.5,oracle-test
+Friday,PortScan,138,False,,,GLR w=60,0.5,oracle-test
+Friday,PortScan,138493,True,0.0,0.0,GLR w=60,0.5,oracle-test
+Friday,PortScan,11038,True,1.0,60.0,GLR w=60,0.5,oracle-test
+Friday,PortScan,9025,True,2.0,120.0,GLR w=60,0.5,oracle-test
+Tuesday,FTP-Patator,7937,True,5.0,300.0,GLR w=60,0.5,monday
+Tuesday,SSH-Patator,5897,False,,,GLR w=60,0.5,monday
+Wednesday,DoS GoldenEye,10293,False,,,GLR w=60,0.5,monday
+Wednesday,DoS Hulk,230928,True,0.0,0.0,GLR w=60,0.5,monday
+Wednesday,DoS Hulk,145,True,0.0,0.0,GLR w=60,0.5,monday
+Wednesday,DoS Slowhttptest,5499,False,,,GLR w=60,0.5,monday
+Wednesday,DoS slowloris,5790,True,22.0,1320.0,GLR w=60,0.5,monday
+Wednesday,Heartbleed,11,True,2.0,120.0,GLR w=60,0.5,monday
+Thursday,Infiltration,16,False,,,GLR w=60,0.5,monday
+Thursday,Infiltration,18,True,1.0,60.0,GLR w=60,0.5,monday
+Thursday,Web-Brute Force,1507,True,2.0,120.0,GLR w=60,0.5,monday
+Thursday,Web-Sql Injection,21,False,,,GLR w=60,0.5,monday
+Thursday,Web-XSS,652,True,22.0,1320.0,GLR w=60,0.5,monday
+Friday,Bot,1964,False,,,GLR w=60,0.5,monday
+Friday,DDoS,128027,True,1.0,60.0,GLR w=60,0.5,monday
+Friday,PortScan,227,False,,,GLR w=60,0.5,monday
+Friday,PortScan,138,False,,,GLR w=60,0.5,monday
+Friday,PortScan,138493,True,0.0,0.0,GLR w=60,0.5,monday
+Friday,PortScan,11038,True,0.0,0.0,GLR w=60,0.5,monday
+Friday,PortScan,9025,True,1.0,60.0,GLR w=60,0.5,monday
+Tuesday,FTP-Patator,7937,True,9.0,540.0,GLR w=60,1.0,oracle-test
+Tuesday,SSH-Patator,5897,False,,,GLR w=60,1.0,oracle-test
+Wednesday,DoS GoldenEye,10293,False,,,GLR w=60,1.0,oracle-test
+Wednesday,DoS Hulk,230928,True,2.0,120.0,GLR w=60,1.0,oracle-test
+Wednesday,DoS Hulk,145,False,,,GLR w=60,1.0,oracle-test
+Wednesday,DoS Slowhttptest,5499,False,,,GLR w=60,1.0,oracle-test
+Wednesday,DoS slowloris,5790,False,,,GLR w=60,1.0,oracle-test
+Wednesday,Heartbleed,11,False,,,GLR w=60,1.0,oracle-test
+Thursday,Infiltration,16,False,,,GLR w=60,1.0,oracle-test
+Thursday,Infiltration,18,True,8.0,480.0,GLR w=60,1.0,oracle-test
+Thursday,Web-Brute Force,1507,True,0.0,0.0,GLR w=60,1.0,oracle-test
+Thursday,Web-Sql Injection,21,False,,,GLR w=60,1.0,oracle-test
+Thursday,Web-XSS,652,False,,,GLR w=60,1.0,oracle-test
+Friday,Bot,1964,False,,,GLR w=60,1.0,oracle-test
+Friday,DDoS,128027,True,2.0,120.0,GLR w=60,1.0,oracle-test
+Friday,PortScan,227,False,,,GLR w=60,1.0,oracle-test
+Friday,PortScan,138,False,,,GLR w=60,1.0,oracle-test
+Friday,PortScan,138493,True,0.0,0.0,GLR w=60,1.0,oracle-test
+Friday,PortScan,11038,True,1.0,60.0,GLR w=60,1.0,oracle-test
+Friday,PortScan,9025,True,2.0,120.0,GLR w=60,1.0,oracle-test
+Tuesday,FTP-Patator,7937,True,3.0,180.0,GLR w=60,1.0,monday
+Tuesday,SSH-Patator,5897,True,7.0,420.0,GLR w=60,1.0,monday
+Wednesday,DoS GoldenEye,10293,False,,,GLR w=60,1.0,monday
+Wednesday,DoS Hulk,230928,True,0.0,0.0,GLR w=60,1.0,monday
+Wednesday,DoS Hulk,145,True,0.0,0.0,GLR w=60,1.0,monday
+Wednesday,DoS Slowhttptest,5499,True,18.0,1080.0,GLR w=60,1.0,monday
+Wednesday,DoS slowloris,5790,True,3.0,180.0,GLR w=60,1.0,monday
+Wednesday,Heartbleed,11,True,0.0,0.0,GLR w=60,1.0,monday
+Thursday,Infiltration,16,True,6.0,360.0,GLR w=60,1.0,monday
+Thursday,Infiltration,18,True,1.0,60.0,GLR w=60,1.0,monday
+Thursday,Web-Brute Force,1507,True,0.0,0.0,GLR w=60,1.0,monday
+Thursday,Web-Sql Injection,21,False,,,GLR w=60,1.0,monday
+Thursday,Web-XSS,652,True,22.0,1320.0,GLR w=60,1.0,monday
+Friday,Bot,1964,True,36.0,2160.0,GLR w=60,1.0,monday
+Friday,DDoS,128027,True,0.0,0.0,GLR w=60,1.0,monday
+Friday,PortScan,227,False,,,GLR w=60,1.0,monday
+Friday,PortScan,138,False,,,GLR w=60,1.0,monday
+Friday,PortScan,138493,True,0.0,0.0,GLR w=60,1.0,monday
+Friday,PortScan,11038,True,0.0,0.0,GLR w=60,1.0,monday
+Friday,PortScan,9025,True,1.0,60.0,GLR w=60,1.0,monday
+Tuesday,FTP-Patator,7937,True,5.0,300.0,GLR w=60,2.0,oracle-test
+Tuesday,SSH-Patator,5897,False,,,GLR w=60,2.0,oracle-test
+Wednesday,DoS GoldenEye,10293,False,,,GLR w=60,2.0,oracle-test
+Wednesday,DoS Hulk,230928,True,1.0,60.0,GLR w=60,2.0,oracle-test
+Wednesday,DoS Hulk,145,True,0.0,0.0,GLR w=60,2.0,oracle-test
+Wednesday,DoS Slowhttptest,5499,False,,,GLR w=60,2.0,oracle-test
+Wednesday,DoS slowloris,5790,False,,,GLR w=60,2.0,oracle-test
+Wednesday,Heartbleed,11,True,3.0,180.0,GLR w=60,2.0,oracle-test
+Thursday,Infiltration,16,False,,,GLR w=60,2.0,oracle-test
+Thursday,Infiltration,18,True,1.0,60.0,GLR w=60,2.0,oracle-test
+Thursday,Web-Brute Force,1507,True,3.0,180.0,GLR w=60,2.0,oracle-test
+Thursday,Web-Sql Injection,21,False,,,GLR w=60,2.0,oracle-test
+Thursday,Web-XSS,652,True,22.0,1320.0,GLR w=60,2.0,oracle-test
+Friday,Bot,1964,False,,,GLR w=60,2.0,oracle-test
+Friday,DDoS,128027,True,1.0,60.0,GLR w=60,2.0,oracle-test
+Friday,PortScan,227,False,,,GLR w=60,2.0,oracle-test
+Friday,PortScan,138,False,,,GLR w=60,2.0,oracle-test
+Friday,PortScan,138493,True,0.0,0.0,GLR w=60,2.0,oracle-test
+Friday,PortScan,11038,True,0.0,0.0,GLR w=60,2.0,oracle-test
+Friday,PortScan,9025,True,1.0,60.0,GLR w=60,2.0,oracle-test
+Tuesday,FTP-Patator,7937,True,3.0,180.0,GLR w=60,2.0,monday
+Tuesday,SSH-Patator,5897,True,7.0,420.0,GLR w=60,2.0,monday
+Wednesday,DoS GoldenEye,10293,False,,,GLR w=60,2.0,monday
+Wednesday,DoS Hulk,230928,True,0.0,0.0,GLR w=60,2.0,monday
+Wednesday,DoS Hulk,145,True,0.0,0.0,GLR w=60,2.0,monday
+Wednesday,DoS Slowhttptest,5499,True,18.0,1080.0,GLR w=60,2.0,monday
+Wednesday,DoS slowloris,5790,True,3.0,180.0,GLR w=60,2.0,monday
+Wednesday,Heartbleed,11,True,0.0,0.0,GLR w=60,2.0,monday
+Thursday,Infiltration,16,True,5.0,300.0,GLR w=60,2.0,monday
+Thursday,Infiltration,18,True,1.0,60.0,GLR w=60,2.0,monday
+Thursday,Web-Brute Force,1507,True,0.0,0.0,GLR w=60,2.0,monday
+Thursday,Web-Sql Injection,21,False,,,GLR w=60,2.0,monday
+Thursday,Web-XSS,652,True,9.0,540.0,GLR w=60,2.0,monday
+Friday,Bot,1964,True,14.0,840.0,GLR w=60,2.0,monday
+Friday,DDoS,128027,True,0.0,0.0,GLR w=60,2.0,monday
+Friday,PortScan,227,True,9.0,540.0,GLR w=60,2.0,monday
+Friday,PortScan,138,False,,,GLR w=60,2.0,monday
+Friday,PortScan,138493,True,0.0,0.0,GLR w=60,2.0,monday
+Friday,PortScan,11038,True,0.0,0.0,GLR w=60,2.0,monday
+Friday,PortScan,9025,True,1.0,60.0,GLR w=60,2.0,monday
+Tuesday,FTP-Patator,7937,False,,,NUNC W=10,0.5,oracle-test
+Tuesday,SSH-Patator,5897,False,,,NUNC W=10,0.5,oracle-test
+Wednesday,DoS GoldenEye,10293,False,,,NUNC W=10,0.5,oracle-test
+Wednesday,DoS Hulk,230928,True,23.0,1380.0,NUNC W=10,0.5,oracle-test
+Wednesday,DoS Hulk,145,True,0.0,0.0,NUNC W=10,0.5,oracle-test
+Wednesday,DoS Slowhttptest,5499,False,,,NUNC W=10,0.5,oracle-test
+Wednesday,DoS slowloris,5790,False,,,NUNC W=10,0.5,oracle-test
+Wednesday,Heartbleed,11,True,12.0,720.0,NUNC W=10,0.5,oracle-test
+Thursday,Infiltration,16,True,6.0,360.0,NUNC W=10,0.5,oracle-test
+Thursday,Infiltration,18,False,,,NUNC W=10,0.5,oracle-test
+Thursday,Web-Brute Force,1507,True,29.0,1740.0,NUNC W=10,0.5,oracle-test
+Thursday,Web-Sql Injection,21,False,,,NUNC W=10,0.5,oracle-test
+Thursday,Web-XSS,652,False,,,NUNC W=10,0.5,oracle-test
+Friday,Bot,1964,False,,,NUNC W=10,0.5,oracle-test
+Friday,DDoS,128027,True,3.0,180.0,NUNC W=10,0.5,oracle-test
+Friday,PortScan,227,False,,,NUNC W=10,0.5,oracle-test
+Friday,PortScan,138,False,,,NUNC W=10,0.5,oracle-test
+Friday,PortScan,138493,False,,,NUNC W=10,0.5,oracle-test
+Friday,PortScan,11038,False,,,NUNC W=10,0.5,oracle-test
+Friday,PortScan,9025,False,,,NUNC W=10,0.5,oracle-test
+Tuesday,FTP-Patator,7937,False,,,NUNC W=10,0.5,monday
+Tuesday,SSH-Patator,5897,False,,,NUNC W=10,0.5,monday
+Wednesday,DoS GoldenEye,10293,False,,,NUNC W=10,0.5,monday
+Wednesday,DoS Hulk,230928,True,23.0,1380.0,NUNC W=10,0.5,monday
+Wednesday,DoS Hulk,145,True,0.0,0.0,NUNC W=10,0.5,monday
+Wednesday,DoS Slowhttptest,5499,True,0.0,0.0,NUNC W=10,0.5,monday
+Wednesday,DoS slowloris,5790,True,27.0,1620.0,NUNC W=10,0.5,monday
+Wednesday,Heartbleed,11,True,12.0,720.0,NUNC W=10,0.5,monday
+Thursday,Infiltration,16,True,6.0,360.0,NUNC W=10,0.5,monday
+Thursday,Infiltration,18,False,,,NUNC W=10,0.5,monday
+Thursday,Web-Brute Force,1507,True,29.0,1740.0,NUNC W=10,0.5,monday
+Thursday,Web-Sql Injection,21,False,,,NUNC W=10,0.5,monday
+Thursday,Web-XSS,652,False,,,NUNC W=10,0.5,monday
+Friday,Bot,1964,False,,,NUNC W=10,0.5,monday
+Friday,DDoS,128027,True,3.0,180.0,NUNC W=10,0.5,monday
+Friday,PortScan,227,False,,,NUNC W=10,0.5,monday
+Friday,PortScan,138,False,,,NUNC W=10,0.5,monday
+Friday,PortScan,138493,False,,,NUNC W=10,0.5,monday
+Friday,PortScan,11038,False,,,NUNC W=10,0.5,monday
+Friday,PortScan,9025,False,,,NUNC W=10,0.5,monday
+Tuesday,FTP-Patator,7937,True,6.0,360.0,NUNC W=10,1.0,oracle-test
+Tuesday,SSH-Patator,5897,False,,,NUNC W=10,1.0,oracle-test
+Wednesday,DoS GoldenEye,10293,False,,,NUNC W=10,1.0,oracle-test
+Wednesday,DoS Hulk,230928,True,5.0,300.0,NUNC W=10,1.0,oracle-test
+Wednesday,DoS Hulk,145,False,,,NUNC W=10,1.0,oracle-test
+Wednesday,DoS Slowhttptest,5499,True,19.0,1140.0,NUNC W=10,1.0,oracle-test
+Wednesday,DoS slowloris,5790,True,25.0,1500.0,NUNC W=10,1.0,oracle-test
+Wednesday,Heartbleed,11,True,11.0,660.0,NUNC W=10,1.0,oracle-test
+Thursday,Infiltration,16,True,5.0,300.0,NUNC W=10,1.0,oracle-test
+Thursday,Infiltration,18,True,2.0,120.0,NUNC W=10,1.0,oracle-test
+Thursday,Web-Brute Force,1507,True,11.0,660.0,NUNC W=10,1.0,oracle-test
+Thursday,Web-Sql Injection,21,False,,,NUNC W=10,1.0,oracle-test
+Thursday,Web-XSS,652,False,,,NUNC W=10,1.0,oracle-test
+Friday,Bot,1964,True,170.0,10200.0,NUNC W=10,1.0,oracle-test
+Friday,DDoS,128027,True,1.0,60.0,NUNC W=10,1.0,oracle-test
+Friday,PortScan,227,False,,,NUNC W=10,1.0,oracle-test
+Friday,PortScan,138,False,,,NUNC W=10,1.0,oracle-test
+Friday,PortScan,138493,True,2.0,120.0,NUNC W=10,1.0,oracle-test
+Friday,PortScan,11038,False,,,NUNC W=10,1.0,oracle-test
+Friday,PortScan,9025,False,,,NUNC W=10,1.0,oracle-test
+Tuesday,FTP-Patator,7937,True,5.0,300.0,NUNC W=10,1.0,monday
+Tuesday,SSH-Patator,5897,False,,,NUNC W=10,1.0,monday
+Wednesday,DoS GoldenEye,10293,True,3.0,180.0,NUNC W=10,1.0,monday
+Wednesday,DoS Hulk,230928,True,4.0,240.0,NUNC W=10,1.0,monday
+Wednesday,DoS Hulk,145,False,,,NUNC W=10,1.0,monday
+Wednesday,DoS Slowhttptest,5499,True,19.0,1140.0,NUNC W=10,1.0,monday
+Wednesday,DoS slowloris,5790,True,24.0,1440.0,NUNC W=10,1.0,monday
+Wednesday,Heartbleed,11,True,11.0,660.0,NUNC W=10,1.0,monday
+Thursday,Infiltration,16,True,3.0,180.0,NUNC W=10,1.0,monday
+Thursday,Infiltration,18,True,2.0,120.0,NUNC W=10,1.0,monday
+Thursday,Web-Brute Force,1507,True,11.0,660.0,NUNC W=10,1.0,monday
+Thursday,Web-Sql Injection,21,False,,,NUNC W=10,1.0,monday
+Thursday,Web-XSS,652,False,,,NUNC W=10,1.0,monday
+Friday,Bot,1964,True,132.0,7920.0,NUNC W=10,1.0,monday
+Friday,DDoS,128027,True,1.0,60.0,NUNC W=10,1.0,monday
+Friday,PortScan,227,False,,,NUNC W=10,1.0,monday
+Friday,PortScan,138,False,,,NUNC W=10,1.0,monday
+Friday,PortScan,138493,True,1.0,60.0,NUNC W=10,1.0,monday
+Friday,PortScan,11038,True,9.0,540.0,NUNC W=10,1.0,monday
+Friday,PortScan,9025,False,,,NUNC W=10,1.0,monday
+Tuesday,FTP-Patator,7937,True,5.0,300.0,NUNC W=10,2.0,oracle-test
+Tuesday,SSH-Patator,5897,False,,,NUNC W=10,2.0,oracle-test
+Wednesday,DoS GoldenEye,10293,True,4.0,240.0,NUNC W=10,2.0,oracle-test
+Wednesday,DoS Hulk,230928,True,4.0,240.0,NUNC W=10,2.0,oracle-test
+Wednesday,DoS Hulk,145,False,,,NUNC W=10,2.0,oracle-test
+Wednesday,DoS Slowhttptest,5499,True,19.0,1140.0,NUNC W=10,2.0,oracle-test
+Wednesday,DoS slowloris,5790,True,24.0,1440.0,NUNC W=10,2.0,oracle-test
+Wednesday,Heartbleed,11,True,11.0,660.0,NUNC W=10,2.0,oracle-test
+Thursday,Infiltration,16,True,3.0,180.0,NUNC W=10,2.0,oracle-test
+Thursday,Infiltration,18,True,2.0,120.0,NUNC W=10,2.0,oracle-test
+Thursday,Web-Brute Force,1507,True,11.0,660.0,NUNC W=10,2.0,oracle-test
+Thursday,Web-Sql Injection,21,False,,,NUNC W=10,2.0,oracle-test
+Thursday,Web-XSS,652,False,,,NUNC W=10,2.0,oracle-test
+Friday,Bot,1964,True,170.0,10200.0,NUNC W=10,2.0,oracle-test
+Friday,DDoS,128027,True,1.0,60.0,NUNC W=10,2.0,oracle-test
+Friday,PortScan,227,False,,,NUNC W=10,2.0,oracle-test
+Friday,PortScan,138,False,,,NUNC W=10,2.0,oracle-test
+Friday,PortScan,138493,True,2.0,120.0,NUNC W=10,2.0,oracle-test
+Friday,PortScan,11038,True,9.0,540.0,NUNC W=10,2.0,oracle-test
+Friday,PortScan,9025,False,,,NUNC W=10,2.0,oracle-test
+Tuesday,FTP-Patator,7937,True,5.0,300.0,NUNC W=10,2.0,monday
+Tuesday,SSH-Patator,5897,True,7.0,420.0,NUNC W=10,2.0,monday
+Wednesday,DoS GoldenEye,10293,True,3.0,180.0,NUNC W=10,2.0,monday
+Wednesday,DoS Hulk,230928,True,3.0,180.0,NUNC W=10,2.0,monday
+Wednesday,DoS Hulk,145,False,,,NUNC W=10,2.0,monday
+Wednesday,DoS Slowhttptest,5499,True,4.0,240.0,NUNC W=10,2.0,monday
+Wednesday,DoS slowloris,5790,True,21.0,1260.0,NUNC W=10,2.0,monday
+Wednesday,Heartbleed,11,True,11.0,660.0,NUNC W=10,2.0,monday
+Thursday,Infiltration,16,True,3.0,180.0,NUNC W=10,2.0,monday
+Thursday,Infiltration,18,True,2.0,120.0,NUNC W=10,2.0,monday
+Thursday,Web-Brute Force,1507,True,11.0,660.0,NUNC W=10,2.0,monday
+Thursday,Web-Sql Injection,21,False,,,NUNC W=10,2.0,monday
+Thursday,Web-XSS,652,True,22.0,1320.0,NUNC W=10,2.0,monday
+Friday,Bot,1964,True,34.0,2040.0,NUNC W=10,2.0,monday
+Friday,DDoS,128027,True,5.0,300.0,NUNC W=10,2.0,monday
+Friday,PortScan,227,False,,,NUNC W=10,2.0,monday
+Friday,PortScan,138,False,,,NUNC W=10,2.0,monday
+Friday,PortScan,138493,True,1.0,60.0,NUNC W=10,2.0,monday
+Friday,PortScan,11038,True,9.0,540.0,NUNC W=10,2.0,monday
+Friday,PortScan,9025,False,,,NUNC W=10,2.0,monday
+Tuesday,FTP-Patator,7937,True,5.0,300.0,NUNC W=30,0.5,oracle-test
+Tuesday,SSH-Patator,5897,False,,,NUNC W=30,0.5,oracle-test
+Wednesday,DoS GoldenEye,10293,True,10.0,600.0,NUNC W=30,0.5,oracle-test
+Wednesday,DoS Hulk,230928,True,7.0,420.0,NUNC W=30,0.5,oracle-test
+Wednesday,DoS Hulk,145,False,,,NUNC W=30,0.5,oracle-test
+Wednesday,DoS Slowhttptest,5499,False,,,NUNC W=30,0.5,oracle-test
+Wednesday,DoS slowloris,5790,True,7.0,420.0,NUNC W=30,0.5,oracle-test
+Wednesday,Heartbleed,11,False,,,NUNC W=30,0.5,oracle-test
+Thursday,Infiltration,16,False,,,NUNC W=30,0.5,oracle-test
+Thursday,Infiltration,18,True,1.0,60.0,NUNC W=30,0.5,oracle-test
+Thursday,Web-Brute Force,1507,False,,,NUNC W=30,0.5,oracle-test
+Thursday,Web-Sql Injection,21,False,,,NUNC W=30,0.5,oracle-test
+Thursday,Web-XSS,652,False,,,NUNC W=30,0.5,oracle-test
+Friday,Bot,1964,True,42.0,2520.0,NUNC W=30,0.5,oracle-test
+Friday,DDoS,128027,True,0.0,0.0,NUNC W=30,0.5,oracle-test
+Friday,PortScan,227,False,,,NUNC W=30,0.5,oracle-test
+Friday,PortScan,138,False,,,NUNC W=30,0.5,oracle-test
+Friday,PortScan,138493,True,3.0,180.0,NUNC W=30,0.5,oracle-test
+Friday,PortScan,11038,False,,,NUNC W=30,0.5,oracle-test
+Friday,PortScan,9025,False,,,NUNC W=30,0.5,oracle-test
+Tuesday,FTP-Patator,7937,True,5.0,300.0,NUNC W=30,0.5,monday
+Tuesday,SSH-Patator,5897,True,9.0,540.0,NUNC W=30,0.5,monday
+Wednesday,DoS GoldenEye,10293,True,13.0,780.0,NUNC W=30,0.5,monday
+Wednesday,DoS Hulk,230928,True,10.0,600.0,NUNC W=30,0.5,monday
+Wednesday,DoS Hulk,145,False,,,NUNC W=30,0.5,monday
+Wednesday,DoS Slowhttptest,5499,True,8.0,480.0,NUNC W=30,0.5,monday
+Wednesday,DoS slowloris,5790,True,5.0,300.0,NUNC W=30,0.5,monday
+Wednesday,Heartbleed,11,True,17.0,1020.0,NUNC W=30,0.5,monday
+Thursday,Infiltration,16,True,6.0,360.0,NUNC W=30,0.5,monday
+Thursday,Infiltration,18,True,0.0,0.0,NUNC W=30,0.5,monday
+Thursday,Web-Brute Force,1507,True,13.0,780.0,NUNC W=30,0.5,monday
+Thursday,Web-Sql Injection,21,False,,,NUNC W=30,0.5,monday
+Thursday,Web-XSS,652,True,5.0,300.0,NUNC W=30,0.5,monday
+Friday,Bot,1964,True,12.0,720.0,NUNC W=30,0.5,monday
+Friday,DDoS,128027,True,23.0,1380.0,NUNC W=30,0.5,monday
+Friday,PortScan,227,False,,,NUNC W=30,0.5,monday
+Friday,PortScan,138,False,,,NUNC W=30,0.5,monday
+Friday,PortScan,138493,True,2.0,120.0,NUNC W=30,0.5,monday
+Friday,PortScan,11038,False,,,NUNC W=30,0.5,monday
+Friday,PortScan,9025,False,,,NUNC W=30,0.5,monday
+Tuesday,FTP-Patator,7937,True,5.0,300.0,NUNC W=30,1.0,oracle-test
+Tuesday,SSH-Patator,5897,True,9.0,540.0,NUNC W=30,1.0,oracle-test
+Wednesday,DoS GoldenEye,10293,True,12.0,720.0,NUNC W=30,1.0,oracle-test
+Wednesday,DoS Hulk,230928,True,9.0,540.0,NUNC W=30,1.0,oracle-test
+Wednesday,DoS Hulk,145,False,,,NUNC W=30,1.0,oracle-test
+Wednesday,DoS Slowhttptest,5499,True,7.0,420.0,NUNC W=30,1.0,oracle-test
+Wednesday,DoS slowloris,5790,True,4.0,240.0,NUNC W=30,1.0,oracle-test
+Wednesday,Heartbleed,11,True,16.0,960.0,NUNC W=30,1.0,oracle-test
+Thursday,Infiltration,16,True,0.0,0.0,NUNC W=30,1.0,oracle-test
+Thursday,Infiltration,18,True,44.0,2640.0,NUNC W=30,1.0,oracle-test
+Thursday,Web-Brute Force,1507,True,13.0,780.0,NUNC W=30,1.0,oracle-test
+Thursday,Web-Sql Injection,21,False,,,NUNC W=30,1.0,oracle-test
+Thursday,Web-XSS,652,True,5.0,300.0,NUNC W=30,1.0,oracle-test
+Friday,Bot,1964,True,35.0,2100.0,NUNC W=30,1.0,oracle-test
+Friday,DDoS,128027,True,23.0,1380.0,NUNC W=30,1.0,oracle-test
+Friday,PortScan,227,True,10.0,600.0,NUNC W=30,1.0,oracle-test
+Friday,PortScan,138,False,,,NUNC W=30,1.0,oracle-test
+Friday,PortScan,138493,True,2.0,120.0,NUNC W=30,1.0,oracle-test
+Friday,PortScan,11038,False,,,NUNC W=30,1.0,oracle-test
+Friday,PortScan,9025,False,,,NUNC W=30,1.0,oracle-test
+Tuesday,FTP-Patator,7937,True,5.0,300.0,NUNC W=30,1.0,monday
+Tuesday,SSH-Patator,5897,True,9.0,540.0,NUNC W=30,1.0,monday
+Wednesday,DoS GoldenEye,10293,True,12.0,720.0,NUNC W=30,1.0,monday
+Wednesday,DoS Hulk,230928,True,9.0,540.0,NUNC W=30,1.0,monday
+Wednesday,DoS Hulk,145,False,,,NUNC W=30,1.0,monday
+Wednesday,DoS Slowhttptest,5499,True,7.0,420.0,NUNC W=30,1.0,monday
+Wednesday,DoS slowloris,5790,True,4.0,240.0,NUNC W=30,1.0,monday
+Wednesday,Heartbleed,11,True,16.0,960.0,NUNC W=30,1.0,monday
+Thursday,Infiltration,16,False,,,NUNC W=30,1.0,monday
+Thursday,Infiltration,18,True,27.0,1620.0,NUNC W=30,1.0,monday
+Thursday,Web-Brute Force,1507,True,13.0,780.0,NUNC W=30,1.0,monday
+Thursday,Web-Sql Injection,21,False,,,NUNC W=30,1.0,monday
+Thursday,Web-XSS,652,False,,,NUNC W=30,1.0,monday
+Friday,Bot,1964,True,34.0,2040.0,NUNC W=30,1.0,monday
+Friday,DDoS,128027,True,22.0,1320.0,NUNC W=30,1.0,monday
+Friday,PortScan,227,True,10.0,600.0,NUNC W=30,1.0,monday
+Friday,PortScan,138,False,,,NUNC W=30,1.0,monday
+Friday,PortScan,138493,True,2.0,120.0,NUNC W=30,1.0,monday
+Friday,PortScan,11038,False,,,NUNC W=30,1.0,monday
+Friday,PortScan,9025,False,,,NUNC W=30,1.0,monday
+Tuesday,FTP-Patator,7937,True,5.0,300.0,NUNC W=30,2.0,oracle-test
+Tuesday,SSH-Patator,5897,True,13.0,780.0,NUNC W=30,2.0,oracle-test
+Wednesday,DoS GoldenEye,10293,True,1.0,60.0,NUNC W=30,2.0,oracle-test
+Wednesday,DoS Hulk,230928,False,,,NUNC W=30,2.0,oracle-test
+Wednesday,DoS Hulk,145,True,5.0,300.0,NUNC W=30,2.0,oracle-test
+Wednesday,DoS Slowhttptest,5499,True,26.0,1560.0,NUNC W=30,2.0,oracle-test
+Wednesday,DoS slowloris,5790,True,23.0,1380.0,NUNC W=30,2.0,oracle-test
+Wednesday,Heartbleed,11,True,0.0,0.0,NUNC W=30,2.0,oracle-test
+Thursday,Infiltration,16,True,0.0,0.0,NUNC W=30,2.0,oracle-test
+Thursday,Infiltration,18,True,24.0,1440.0,NUNC W=30,2.0,oracle-test
+Thursday,Web-Brute Force,1507,True,13.0,780.0,NUNC W=30,2.0,oracle-test
+Thursday,Web-Sql Injection,21,False,,,NUNC W=30,2.0,oracle-test
+Thursday,Web-XSS,652,True,13.0,780.0,NUNC W=30,2.0,oracle-test
+Friday,Bot,1964,True,24.0,1440.0,NUNC W=30,2.0,oracle-test
+Friday,DDoS,128027,True,2.0,120.0,NUNC W=30,2.0,oracle-test
+Friday,PortScan,227,True,6.0,360.0,NUNC W=30,2.0,oracle-test
+Friday,PortScan,138,False,,,NUNC W=30,2.0,oracle-test
+Friday,PortScan,138493,True,7.0,420.0,NUNC W=30,2.0,oracle-test
+Friday,PortScan,11038,False,,,NUNC W=30,2.0,oracle-test
+Friday,PortScan,9025,True,7.0,420.0,NUNC W=30,2.0,oracle-test
+Tuesday,FTP-Patator,7937,True,5.0,300.0,NUNC W=30,2.0,monday
+Tuesday,SSH-Patator,5897,True,0.0,0.0,NUNC W=30,2.0,monday
+Wednesday,DoS GoldenEye,10293,True,5.0,300.0,NUNC W=30,2.0,monday
+Wednesday,DoS Hulk,230928,True,2.0,120.0,NUNC W=30,2.0,monday
+Wednesday,DoS Hulk,145,False,,,NUNC W=30,2.0,monday
+Wednesday,DoS Slowhttptest,5499,False,,,NUNC W=30,2.0,monday
+Wednesday,DoS slowloris,5790,True,25.0,1500.0,NUNC W=30,2.0,monday
+Wednesday,Heartbleed,11,True,8.0,480.0,NUNC W=30,2.0,monday
+Thursday,Infiltration,16,False,,,NUNC W=30,2.0,monday
+Thursday,Infiltration,18,True,18.0,1080.0,NUNC W=30,2.0,monday
+Thursday,Web-Brute Force,1507,True,13.0,780.0,NUNC W=30,2.0,monday
+Thursday,Web-Sql Injection,21,False,,,NUNC W=30,2.0,monday
+Thursday,Web-XSS,652,True,22.0,1320.0,NUNC W=30,2.0,monday
+Friday,Bot,1964,True,0.0,0.0,NUNC W=30,2.0,monday
+Friday,DDoS,128027,True,12.0,720.0,NUNC W=30,2.0,monday
+Friday,PortScan,227,False,,,NUNC W=30,2.0,monday
+Friday,PortScan,138,False,,,NUNC W=30,2.0,monday
+Friday,PortScan,138493,False,,,NUNC W=30,2.0,monday
+Friday,PortScan,11038,True,0.0,0.0,NUNC W=30,2.0,monday
+Friday,PortScan,9025,False,,,NUNC W=30,2.0,monday
+Tuesday,FTP-Patator,7937,True,35.0,2100.0,NUNC W=60,0.5,oracle-test
+Tuesday,SSH-Patator,5897,True,19.0,1140.0,NUNC W=60,0.5,oracle-test
+Wednesday,DoS GoldenEye,10293,False,,,NUNC W=60,0.5,oracle-test
+Wednesday,DoS Hulk,230928,True,12.0,720.0,NUNC W=60,0.5,oracle-test
+Wednesday,DoS Hulk,145,False,,,NUNC W=60,0.5,oracle-test
+Wednesday,DoS Slowhttptest,5499,False,,,NUNC W=60,0.5,oracle-test
+Wednesday,DoS slowloris,5790,True,7.0,420.0,NUNC W=60,0.5,oracle-test
+Wednesday,Heartbleed,11,True,0.0,0.0,NUNC W=60,0.5,oracle-test
+Thursday,Infiltration,16,False,,,NUNC W=60,0.5,oracle-test
+Thursday,Infiltration,18,True,3.0,180.0,NUNC W=60,0.5,oracle-test
+Thursday,Web-Brute Force,1507,False,,,NUNC W=60,0.5,oracle-test
+Thursday,Web-Sql Injection,21,False,,,NUNC W=60,0.5,oracle-test
+Thursday,Web-XSS,652,False,,,NUNC W=60,0.5,oracle-test
+Friday,Bot,1964,True,52.0,3120.0,NUNC W=60,0.5,oracle-test
+Friday,DDoS,128027,True,6.0,360.0,NUNC W=60,0.5,oracle-test
+Friday,PortScan,227,False,,,NUNC W=60,0.5,oracle-test
+Friday,PortScan,138,False,,,NUNC W=60,0.5,oracle-test
+Friday,PortScan,138493,True,4.0,240.0,NUNC W=60,0.5,oracle-test
+Friday,PortScan,11038,False,,,NUNC W=60,0.5,oracle-test
+Friday,PortScan,9025,False,,,NUNC W=60,0.5,oracle-test
+Tuesday,FTP-Patator,7937,True,35.0,2100.0,NUNC W=60,0.5,monday
+Tuesday,SSH-Patator,5897,True,15.0,900.0,NUNC W=60,0.5,monday
+Wednesday,DoS GoldenEye,10293,False,,,NUNC W=60,0.5,monday
+Wednesday,DoS Hulk,230928,True,10.0,600.0,NUNC W=60,0.5,monday
+Wednesday,DoS Hulk,145,False,,,NUNC W=60,0.5,monday
+Wednesday,DoS Slowhttptest,5499,False,,,NUNC W=60,0.5,monday
+Wednesday,DoS slowloris,5790,True,5.0,300.0,NUNC W=60,0.5,monday
+Wednesday,Heartbleed,11,True,2.0,120.0,NUNC W=60,0.5,monday
+Thursday,Infiltration,16,False,,,NUNC W=60,0.5,monday
+Thursday,Infiltration,18,True,0.0,0.0,NUNC W=60,0.5,monday
+Thursday,Web-Brute Force,1507,False,,,NUNC W=60,0.5,monday
+Thursday,Web-Sql Injection,21,False,,,NUNC W=60,0.5,monday
+Thursday,Web-XSS,652,False,,,NUNC W=60,0.5,monday
+Friday,Bot,1964,True,44.0,2640.0,NUNC W=60,0.5,monday
+Friday,DDoS,128027,False,,,NUNC W=60,0.5,monday
+Friday,PortScan,227,False,,,NUNC W=60,0.5,monday
+Friday,PortScan,138,False,,,NUNC W=60,0.5,monday
+Friday,PortScan,138493,True,3.0,180.0,NUNC W=60,0.5,monday
+Friday,PortScan,11038,False,,,NUNC W=60,0.5,monday
+Friday,PortScan,9025,False,,,NUNC W=60,0.5,monday
+Tuesday,FTP-Patator,7937,True,35.0,2100.0,NUNC W=60,1.0,oracle-test
+Tuesday,SSH-Patator,5897,True,43.0,2580.0,NUNC W=60,1.0,oracle-test
+Wednesday,DoS GoldenEye,10293,False,,,NUNC W=60,1.0,oracle-test
+Wednesday,DoS Hulk,230928,False,,,NUNC W=60,1.0,oracle-test
+Wednesday,DoS Hulk,145,False,,,NUNC W=60,1.0,oracle-test
+Wednesday,DoS Slowhttptest,5499,True,26.0,1560.0,NUNC W=60,1.0,oracle-test
+Wednesday,DoS slowloris,5790,False,,,NUNC W=60,1.0,oracle-test
+Wednesday,Heartbleed,11,False,,,NUNC W=60,1.0,oracle-test
+Thursday,Infiltration,16,False,,,NUNC W=60,1.0,oracle-test
+Thursday,Infiltration,18,True,20.0,1200.0,NUNC W=60,1.0,oracle-test
+Thursday,Web-Brute Force,1507,True,43.0,2580.0,NUNC W=60,1.0,oracle-test
+Thursday,Web-Sql Injection,21,False,,,NUNC W=60,1.0,oracle-test
+Thursday,Web-XSS,652,False,,,NUNC W=60,1.0,oracle-test
+Friday,Bot,1964,True,54.0,3240.0,NUNC W=60,1.0,oracle-test
+Friday,DDoS,128027,True,10.0,600.0,NUNC W=60,1.0,oracle-test
+Friday,PortScan,227,False,,,NUNC W=60,1.0,oracle-test
+Friday,PortScan,138,False,,,NUNC W=60,1.0,oracle-test
+Friday,PortScan,138493,False,,,NUNC W=60,1.0,oracle-test
+Friday,PortScan,11038,False,,,NUNC W=60,1.0,oracle-test
+Friday,PortScan,9025,False,,,NUNC W=60,1.0,oracle-test
+Tuesday,FTP-Patator,7937,True,35.0,2100.0,NUNC W=60,1.0,monday
+Tuesday,SSH-Patator,5897,True,0.0,0.0,NUNC W=60,1.0,monday
+Wednesday,DoS GoldenEye,10293,False,,,NUNC W=60,1.0,monday
+Wednesday,DoS Hulk,230928,False,,,NUNC W=60,1.0,monday
+Wednesday,DoS Hulk,145,False,,,NUNC W=60,1.0,monday
+Wednesday,DoS Slowhttptest,5499,True,26.0,1560.0,NUNC W=60,1.0,monday
+Wednesday,DoS slowloris,5790,False,,,NUNC W=60,1.0,monday
+Wednesday,Heartbleed,11,False,,,NUNC W=60,1.0,monday
+Thursday,Infiltration,16,True,5.0,300.0,NUNC W=60,1.0,monday
+Thursday,Infiltration,18,True,29.0,1740.0,NUNC W=60,1.0,monday
+Thursday,Web-Brute Force,1507,True,43.0,2580.0,NUNC W=60,1.0,monday
+Thursday,Web-Sql Injection,21,False,,,NUNC W=60,1.0,monday
+Thursday,Web-XSS,652,False,,,NUNC W=60,1.0,monday
+Friday,Bot,1964,True,54.0,3240.0,NUNC W=60,1.0,monday
+Friday,DDoS,128027,True,11.0,660.0,NUNC W=60,1.0,monday
+Friday,PortScan,227,False,,,NUNC W=60,1.0,monday
+Friday,PortScan,138,False,,,NUNC W=60,1.0,monday
+Friday,PortScan,138493,False,,,NUNC W=60,1.0,monday
+Friday,PortScan,11038,True,0.0,0.0,NUNC W=60,1.0,monday
+Friday,PortScan,9025,False,,,NUNC W=60,1.0,monday
+Tuesday,FTP-Patator,7937,True,35.0,2100.0,NUNC W=60,2.0,oracle-test
+Tuesday,SSH-Patator,5897,True,43.0,2580.0,NUNC W=60,2.0,oracle-test
+Wednesday,DoS GoldenEye,10293,False,,,NUNC W=60,2.0,oracle-test
+Wednesday,DoS Hulk,230928,False,,,NUNC W=60,2.0,oracle-test
+Wednesday,DoS Hulk,145,False,,,NUNC W=60,2.0,oracle-test
+Wednesday,DoS Slowhttptest,5499,True,26.0,1560.0,NUNC W=60,2.0,oracle-test
+Wednesday,DoS slowloris,5790,False,,,NUNC W=60,2.0,oracle-test
+Wednesday,Heartbleed,11,False,,,NUNC W=60,2.0,oracle-test
+Thursday,Infiltration,16,False,,,NUNC W=60,2.0,oracle-test
+Thursday,Infiltration,18,False,,,NUNC W=60,2.0,oracle-test
+Thursday,Web-Brute Force,1507,True,43.0,2580.0,NUNC W=60,2.0,oracle-test
+Thursday,Web-Sql Injection,21,False,,,NUNC W=60,2.0,oracle-test
+Thursday,Web-XSS,652,False,,,NUNC W=60,2.0,oracle-test
+Friday,Bot,1964,True,54.0,3240.0,NUNC W=60,2.0,oracle-test
+Friday,DDoS,128027,True,2.0,120.0,NUNC W=60,2.0,oracle-test
+Friday,PortScan,227,True,6.0,360.0,NUNC W=60,2.0,oracle-test
+Friday,PortScan,138,False,,,NUNC W=60,2.0,oracle-test
+Friday,PortScan,138493,True,7.0,420.0,NUNC W=60,2.0,oracle-test
+Friday,PortScan,11038,False,,,NUNC W=60,2.0,oracle-test
+Friday,PortScan,9025,False,,,NUNC W=60,2.0,oracle-test
+Tuesday,FTP-Patator,7937,True,35.0,2100.0,NUNC W=60,2.0,monday
+Tuesday,SSH-Patator,5897,True,0.0,0.0,NUNC W=60,2.0,monday
+Wednesday,DoS GoldenEye,10293,False,,,NUNC W=60,2.0,monday
+Wednesday,DoS Hulk,230928,False,,,NUNC W=60,2.0,monday
+Wednesday,DoS Hulk,145,False,,,NUNC W=60,2.0,monday
+Wednesday,DoS Slowhttptest,5499,True,26.0,1560.0,NUNC W=60,2.0,monday
+Wednesday,DoS slowloris,5790,False,,,NUNC W=60,2.0,monday
+Wednesday,Heartbleed,11,False,,,NUNC W=60,2.0,monday
+Thursday,Infiltration,16,True,5.0,300.0,NUNC W=60,2.0,monday
+Thursday,Infiltration,18,True,29.0,1740.0,NUNC W=60,2.0,monday
+Thursday,Web-Brute Force,1507,True,43.0,2580.0,NUNC W=60,2.0,monday
+Thursday,Web-Sql Injection,21,False,,,NUNC W=60,2.0,monday
+Thursday,Web-XSS,652,False,,,NUNC W=60,2.0,monday
+Friday,Bot,1964,True,54.0,3240.0,NUNC W=60,2.0,monday
+Friday,DDoS,128027,True,11.0,660.0,NUNC W=60,2.0,monday
+Friday,PortScan,227,False,,,NUNC W=60,2.0,monday
+Friday,PortScan,138,False,,,NUNC W=60,2.0,monday
+Friday,PortScan,138493,False,,,NUNC W=60,2.0,monday
+Friday,PortScan,11038,True,0.0,0.0,NUNC W=60,2.0,monday
+Friday,PortScan,9025,False,,,NUNC W=60,2.0,monday
+Tuesday,FTP-Patator,7937,False,,,NEWMA 0.5/0.1,0.5,oracle-test
+Tuesday,SSH-Patator,5897,False,,,NEWMA 0.5/0.1,0.5,oracle-test
+Wednesday,DoS GoldenEye,10293,False,,,NEWMA 0.5/0.1,0.5,oracle-test
+Wednesday,DoS Hulk,230928,True,1.0,60.0,NEWMA 0.5/0.1,0.5,oracle-test
+Wednesday,DoS Hulk,145,False,,,NEWMA 0.5/0.1,0.5,oracle-test
+Wednesday,DoS Slowhttptest,5499,False,,,NEWMA 0.5/0.1,0.5,oracle-test
+Wednesday,DoS slowloris,5790,False,,,NEWMA 0.5/0.1,0.5,oracle-test
+Wednesday,Heartbleed,11,False,,,NEWMA 0.5/0.1,0.5,oracle-test
+Thursday,Infiltration,16,False,,,NEWMA 0.5/0.1,0.5,oracle-test
+Thursday,Infiltration,18,True,4.0,240.0,NEWMA 0.5/0.1,0.5,oracle-test
+Thursday,Web-Brute Force,1507,False,,,NEWMA 0.5/0.1,0.5,oracle-test
+Thursday,Web-Sql Injection,21,False,,,NEWMA 0.5/0.1,0.5,oracle-test
+Thursday,Web-XSS,652,False,,,NEWMA 0.5/0.1,0.5,oracle-test
+Friday,Bot,1964,False,,,NEWMA 0.5/0.1,0.5,oracle-test
+Friday,DDoS,128027,False,,,NEWMA 0.5/0.1,0.5,oracle-test
+Friday,PortScan,227,False,,,NEWMA 0.5/0.1,0.5,oracle-test
+Friday,PortScan,138,False,,,NEWMA 0.5/0.1,0.5,oracle-test
+Friday,PortScan,138493,True,2.0,120.0,NEWMA 0.5/0.1,0.5,oracle-test
+Friday,PortScan,11038,True,1.0,60.0,NEWMA 0.5/0.1,0.5,oracle-test
+Friday,PortScan,9025,True,2.0,120.0,NEWMA 0.5/0.1,0.5,oracle-test
+Tuesday,FTP-Patator,7937,False,,,NEWMA 0.5/0.1,0.5,monday
+Tuesday,SSH-Patator,5897,False,,,NEWMA 0.5/0.1,0.5,monday
+Wednesday,DoS GoldenEye,10293,True,3.0,180.0,NEWMA 0.5/0.1,0.5,monday
+Wednesday,DoS Hulk,230928,True,1.0,60.0,NEWMA 0.5/0.1,0.5,monday
+Wednesday,DoS Hulk,145,True,0.0,0.0,NEWMA 0.5/0.1,0.5,monday
+Wednesday,DoS Slowhttptest,5499,False,,,NEWMA 0.5/0.1,0.5,monday
+Wednesday,DoS slowloris,5790,True,11.0,660.0,NEWMA 0.5/0.1,0.5,monday
+Wednesday,Heartbleed,11,True,1.0,60.0,NEWMA 0.5/0.1,0.5,monday
+Thursday,Infiltration,16,True,5.0,300.0,NEWMA 0.5/0.1,0.5,monday
+Thursday,Infiltration,18,True,1.0,60.0,NEWMA 0.5/0.1,0.5,monday
+Thursday,Web-Brute Force,1507,True,38.0,2280.0,NEWMA 0.5/0.1,0.5,monday
+Thursday,Web-Sql Injection,21,True,7.0,420.0,NEWMA 0.5/0.1,0.5,monday
+Thursday,Web-XSS,652,False,,,NEWMA 0.5/0.1,0.5,monday
+Friday,Bot,1964,True,123.0,7380.0,NEWMA 0.5/0.1,0.5,monday
+Friday,DDoS,128027,True,0.0,0.0,NEWMA 0.5/0.1,0.5,monday
+Friday,PortScan,227,False,,,NEWMA 0.5/0.1,0.5,monday
+Friday,PortScan,138,False,,,NEWMA 0.5/0.1,0.5,monday
+Friday,PortScan,138493,True,0.0,0.0,NEWMA 0.5/0.1,0.5,monday
+Friday,PortScan,11038,True,0.0,0.0,NEWMA 0.5/0.1,0.5,monday
+Friday,PortScan,9025,True,1.0,60.0,NEWMA 0.5/0.1,0.5,monday
+Tuesday,FTP-Patator,7937,False,,,NEWMA 0.5/0.1,1.0,oracle-test
+Tuesday,SSH-Patator,5897,False,,,NEWMA 0.5/0.1,1.0,oracle-test
+Wednesday,DoS GoldenEye,10293,False,,,NEWMA 0.5/0.1,1.0,oracle-test
+Wednesday,DoS Hulk,230928,True,1.0,60.0,NEWMA 0.5/0.1,1.0,oracle-test
+Wednesday,DoS Hulk,145,False,,,NEWMA 0.5/0.1,1.0,oracle-test
+Wednesday,DoS Slowhttptest,5499,False,,,NEWMA 0.5/0.1,1.0,oracle-test
+Wednesday,DoS slowloris,5790,False,,,NEWMA 0.5/0.1,1.0,oracle-test
+Wednesday,Heartbleed,11,False,,,NEWMA 0.5/0.1,1.0,oracle-test
+Thursday,Infiltration,16,False,,,NEWMA 0.5/0.1,1.0,oracle-test
+Thursday,Infiltration,18,True,4.0,240.0,NEWMA 0.5/0.1,1.0,oracle-test
+Thursday,Web-Brute Force,1507,False,,,NEWMA 0.5/0.1,1.0,oracle-test
+Thursday,Web-Sql Injection,21,False,,,NEWMA 0.5/0.1,1.0,oracle-test
+Thursday,Web-XSS,652,False,,,NEWMA 0.5/0.1,1.0,oracle-test
+Friday,Bot,1964,False,,,NEWMA 0.5/0.1,1.0,oracle-test
+Friday,DDoS,128027,False,,,NEWMA 0.5/0.1,1.0,oracle-test
+Friday,PortScan,227,False,,,NEWMA 0.5/0.1,1.0,oracle-test
+Friday,PortScan,138,False,,,NEWMA 0.5/0.1,1.0,oracle-test
+Friday,PortScan,138493,True,2.0,120.0,NEWMA 0.5/0.1,1.0,oracle-test
+Friday,PortScan,11038,True,1.0,60.0,NEWMA 0.5/0.1,1.0,oracle-test
+Friday,PortScan,9025,True,2.0,120.0,NEWMA 0.5/0.1,1.0,oracle-test
+Tuesday,FTP-Patator,7937,True,34.0,2040.0,NEWMA 0.5/0.1,1.0,monday
+Tuesday,SSH-Patator,5897,False,,,NEWMA 0.5/0.1,1.0,monday
+Wednesday,DoS GoldenEye,10293,True,2.0,120.0,NEWMA 0.5/0.1,1.0,monday
+Wednesday,DoS Hulk,230928,True,0.0,0.0,NEWMA 0.5/0.1,1.0,monday
+Wednesday,DoS Hulk,145,True,0.0,0.0,NEWMA 0.5/0.1,1.0,monday
+Wednesday,DoS Slowhttptest,5499,False,,,NEWMA 0.5/0.1,1.0,monday
+Wednesday,DoS slowloris,5790,True,4.0,240.0,NEWMA 0.5/0.1,1.0,monday
+Wednesday,Heartbleed,11,True,0.0,0.0,NEWMA 0.5/0.1,1.0,monday
+Thursday,Infiltration,16,True,5.0,300.0,NEWMA 0.5/0.1,1.0,monday
+Thursday,Infiltration,18,True,1.0,60.0,NEWMA 0.5/0.1,1.0,monday
+Thursday,Web-Brute Force,1507,True,38.0,2280.0,NEWMA 0.5/0.1,1.0,monday
+Thursday,Web-Sql Injection,21,True,7.0,420.0,NEWMA 0.5/0.1,1.0,monday
+Thursday,Web-XSS,652,False,,,NEWMA 0.5/0.1,1.0,monday
+Friday,Bot,1964,True,120.0,7200.0,NEWMA 0.5/0.1,1.0,monday
+Friday,DDoS,128027,True,0.0,0.0,NEWMA 0.5/0.1,1.0,monday
+Friday,PortScan,227,False,,,NEWMA 0.5/0.1,1.0,monday
+Friday,PortScan,138,False,,,NEWMA 0.5/0.1,1.0,monday
+Friday,PortScan,138493,True,0.0,0.0,NEWMA 0.5/0.1,1.0,monday
+Friday,PortScan,11038,True,0.0,0.0,NEWMA 0.5/0.1,1.0,monday
+Friday,PortScan,9025,True,1.0,60.0,NEWMA 0.5/0.1,1.0,monday
+Tuesday,FTP-Patator,7937,False,,,NEWMA 0.5/0.1,2.0,oracle-test
+Tuesday,SSH-Patator,5897,False,,,NEWMA 0.5/0.1,2.0,oracle-test
+Wednesday,DoS GoldenEye,10293,True,3.0,180.0,NEWMA 0.5/0.1,2.0,oracle-test
+Wednesday,DoS Hulk,230928,True,1.0,60.0,NEWMA 0.5/0.1,2.0,oracle-test
+Wednesday,DoS Hulk,145,True,0.0,0.0,NEWMA 0.5/0.1,2.0,oracle-test
+Wednesday,DoS Slowhttptest,5499,False,,,NEWMA 0.5/0.1,2.0,oracle-test
+Wednesday,DoS slowloris,5790,False,,,NEWMA 0.5/0.1,2.0,oracle-test
+Wednesday,Heartbleed,11,True,2.0,120.0,NEWMA 0.5/0.1,2.0,oracle-test
+Thursday,Infiltration,16,True,5.0,300.0,NEWMA 0.5/0.1,2.0,oracle-test
+Thursday,Infiltration,18,True,1.0,60.0,NEWMA 0.5/0.1,2.0,oracle-test
+Thursday,Web-Brute Force,1507,True,38.0,2280.0,NEWMA 0.5/0.1,2.0,oracle-test
+Thursday,Web-Sql Injection,21,False,,,NEWMA 0.5/0.1,2.0,oracle-test
+Thursday,Web-XSS,652,False,,,NEWMA 0.5/0.1,2.0,oracle-test
+Friday,Bot,1964,True,125.0,7500.0,NEWMA 0.5/0.1,2.0,oracle-test
+Friday,DDoS,128027,True,0.0,0.0,NEWMA 0.5/0.1,2.0,oracle-test
+Friday,PortScan,227,False,,,NEWMA 0.5/0.1,2.0,oracle-test
+Friday,PortScan,138,False,,,NEWMA 0.5/0.1,2.0,oracle-test
+Friday,PortScan,138493,True,1.0,60.0,NEWMA 0.5/0.1,2.0,oracle-test
+Friday,PortScan,11038,True,1.0,60.0,NEWMA 0.5/0.1,2.0,oracle-test
+Friday,PortScan,9025,True,2.0,120.0,NEWMA 0.5/0.1,2.0,oracle-test
+Tuesday,FTP-Patator,7937,True,5.0,300.0,NEWMA 0.5/0.1,2.0,monday
+Tuesday,SSH-Patator,5897,False,,,NEWMA 0.5/0.1,2.0,monday
+Wednesday,DoS GoldenEye,10293,True,2.0,120.0,NEWMA 0.5/0.1,2.0,monday
+Wednesday,DoS Hulk,230928,True,0.0,0.0,NEWMA 0.5/0.1,2.0,monday
+Wednesday,DoS Hulk,145,True,0.0,0.0,NEWMA 0.5/0.1,2.0,monday
+Wednesday,DoS Slowhttptest,5499,False,,,NEWMA 0.5/0.1,2.0,monday
+Wednesday,DoS slowloris,5790,True,4.0,240.0,NEWMA 0.5/0.1,2.0,monday
+Wednesday,Heartbleed,11,True,0.0,0.0,NEWMA 0.5/0.1,2.0,monday
+Thursday,Infiltration,16,True,5.0,300.0,NEWMA 0.5/0.1,2.0,monday
+Thursday,Infiltration,18,True,1.0,60.0,NEWMA 0.5/0.1,2.0,monday
+Thursday,Web-Brute Force,1507,True,38.0,2280.0,NEWMA 0.5/0.1,2.0,monday
+Thursday,Web-Sql Injection,21,True,7.0,420.0,NEWMA 0.5/0.1,2.0,monday
+Thursday,Web-XSS,652,True,22.0,1320.0,NEWMA 0.5/0.1,2.0,monday
+Friday,Bot,1964,True,120.0,7200.0,NEWMA 0.5/0.1,2.0,monday
+Friday,DDoS,128027,True,0.0,0.0,NEWMA 0.5/0.1,2.0,monday
+Friday,PortScan,227,False,,,NEWMA 0.5/0.1,2.0,monday
+Friday,PortScan,138,False,,,NEWMA 0.5/0.1,2.0,monday
+Friday,PortScan,138493,True,0.0,0.0,NEWMA 0.5/0.1,2.0,monday
+Friday,PortScan,11038,True,0.0,0.0,NEWMA 0.5/0.1,2.0,monday
+Friday,PortScan,9025,True,1.0,60.0,NEWMA 0.5/0.1,2.0,monday
+Tuesday,FTP-Patator,7937,False,,,NEWMA 0.2/0.05,0.5,oracle-test
+Tuesday,SSH-Patator,5897,False,,,NEWMA 0.2/0.05,0.5,oracle-test
+Wednesday,DoS GoldenEye,10293,False,,,NEWMA 0.2/0.05,0.5,oracle-test
+Wednesday,DoS Hulk,230928,True,3.0,180.0,NEWMA 0.2/0.05,0.5,oracle-test
+Wednesday,DoS Hulk,145,False,,,NEWMA 0.2/0.05,0.5,oracle-test
+Wednesday,DoS Slowhttptest,5499,False,,,NEWMA 0.2/0.05,0.5,oracle-test
+Wednesday,DoS slowloris,5790,False,,,NEWMA 0.2/0.05,0.5,oracle-test
+Wednesday,Heartbleed,11,True,1.0,60.0,NEWMA 0.2/0.05,0.5,oracle-test
+Thursday,Infiltration,16,False,,,NEWMA 0.2/0.05,0.5,oracle-test
+Thursday,Infiltration,18,True,6.0,360.0,NEWMA 0.2/0.05,0.5,oracle-test
+Thursday,Web-Brute Force,1507,False,,,NEWMA 0.2/0.05,0.5,oracle-test
+Thursday,Web-Sql Injection,21,False,,,NEWMA 0.2/0.05,0.5,oracle-test
+Thursday,Web-XSS,652,False,,,NEWMA 0.2/0.05,0.5,oracle-test
+Friday,Bot,1964,True,125.0,7500.0,NEWMA 0.2/0.05,0.5,oracle-test
+Friday,DDoS,128027,True,4.0,240.0,NEWMA 0.2/0.05,0.5,oracle-test
+Friday,PortScan,227,False,,,NEWMA 0.2/0.05,0.5,oracle-test
+Friday,PortScan,138,False,,,NEWMA 0.2/0.05,0.5,oracle-test
+Friday,PortScan,138493,True,4.0,240.0,NEWMA 0.2/0.05,0.5,oracle-test
+Friday,PortScan,11038,False,,,NEWMA 0.2/0.05,0.5,oracle-test
+Friday,PortScan,9025,False,,,NEWMA 0.2/0.05,0.5,oracle-test
+Tuesday,FTP-Patator,7937,True,7.0,420.0,NEWMA 0.2/0.05,0.5,monday
+Tuesday,SSH-Patator,5897,False,,,NEWMA 0.2/0.05,0.5,monday
+Wednesday,DoS GoldenEye,10293,True,2.0,120.0,NEWMA 0.2/0.05,0.5,monday
+Wednesday,DoS Hulk,230928,True,1.0,60.0,NEWMA 0.2/0.05,0.5,monday
+Wednesday,DoS Hulk,145,True,0.0,0.0,NEWMA 0.2/0.05,0.5,monday
+Wednesday,DoS Slowhttptest,5499,False,,,NEWMA 0.2/0.05,0.5,monday
+Wednesday,DoS slowloris,5790,True,4.0,240.0,NEWMA 0.2/0.05,0.5,monday
+Wednesday,Heartbleed,11,True,1.0,60.0,NEWMA 0.2/0.05,0.5,monday
+Thursday,Infiltration,16,True,5.0,300.0,NEWMA 0.2/0.05,0.5,monday
+Thursday,Infiltration,18,True,1.0,60.0,NEWMA 0.2/0.05,0.5,monday
+Thursday,Web-Brute Force,1507,True,2.0,120.0,NEWMA 0.2/0.05,0.5,monday
+Thursday,Web-Sql Injection,21,False,,,NEWMA 0.2/0.05,0.5,monday
+Thursday,Web-XSS,652,False,,,NEWMA 0.2/0.05,0.5,monday
+Friday,Bot,1964,True,14.0,840.0,NEWMA 0.2/0.05,0.5,monday
+Friday,DDoS,128027,True,0.0,0.0,NEWMA 0.2/0.05,0.5,monday
+Friday,PortScan,227,True,0.0,0.0,NEWMA 0.2/0.05,0.5,monday
+Friday,PortScan,138,False,,,NEWMA 0.2/0.05,0.5,monday
+Friday,PortScan,138493,True,1.0,60.0,NEWMA 0.2/0.05,0.5,monday
+Friday,PortScan,11038,True,1.0,60.0,NEWMA 0.2/0.05,0.5,monday
+Friday,PortScan,9025,True,2.0,120.0,NEWMA 0.2/0.05,0.5,monday
+Tuesday,FTP-Patator,7937,False,,,NEWMA 0.2/0.05,1.0,oracle-test
+Tuesday,SSH-Patator,5897,False,,,NEWMA 0.2/0.05,1.0,oracle-test
+Wednesday,DoS GoldenEye,10293,True,3.0,180.0,NEWMA 0.2/0.05,1.0,oracle-test
+Wednesday,DoS Hulk,230928,True,2.0,120.0,NEWMA 0.2/0.05,1.0,oracle-test
+Wednesday,DoS Hulk,145,False,,,NEWMA 0.2/0.05,1.0,oracle-test
+Wednesday,DoS Slowhttptest,5499,False,,,NEWMA 0.2/0.05,1.0,oracle-test
+Wednesday,DoS slowloris,5790,True,11.0,660.0,NEWMA 0.2/0.05,1.0,oracle-test
+Wednesday,Heartbleed,11,True,1.0,60.0,NEWMA 0.2/0.05,1.0,oracle-test
+Thursday,Infiltration,16,False,,,NEWMA 0.2/0.05,1.0,oracle-test
+Thursday,Infiltration,18,True,4.0,240.0,NEWMA 0.2/0.05,1.0,oracle-test
+Thursday,Web-Brute Force,1507,False,,,NEWMA 0.2/0.05,1.0,oracle-test
+Thursday,Web-Sql Injection,21,False,,,NEWMA 0.2/0.05,1.0,oracle-test
+Thursday,Web-XSS,652,False,,,NEWMA 0.2/0.05,1.0,oracle-test
+Friday,Bot,1964,True,124.0,7440.0,NEWMA 0.2/0.05,1.0,oracle-test
+Friday,DDoS,128027,True,1.0,60.0,NEWMA 0.2/0.05,1.0,oracle-test
+Friday,PortScan,227,False,,,NEWMA 0.2/0.05,1.0,oracle-test
+Friday,PortScan,138,False,,,NEWMA 0.2/0.05,1.0,oracle-test
+Friday,PortScan,138493,True,2.0,120.0,NEWMA 0.2/0.05,1.0,oracle-test
+Friday,PortScan,11038,True,2.0,120.0,NEWMA 0.2/0.05,1.0,oracle-test
+Friday,PortScan,9025,True,2.0,120.0,NEWMA 0.2/0.05,1.0,oracle-test
+Tuesday,FTP-Patator,7937,True,7.0,420.0,NEWMA 0.2/0.05,1.0,monday
+Tuesday,SSH-Patator,5897,False,,,NEWMA 0.2/0.05,1.0,monday
+Wednesday,DoS GoldenEye,10293,True,2.0,120.0,NEWMA 0.2/0.05,1.0,monday
+Wednesday,DoS Hulk,230928,True,1.0,60.0,NEWMA 0.2/0.05,1.0,monday
+Wednesday,DoS Hulk,145,True,0.0,0.0,NEWMA 0.2/0.05,1.0,monday
+Wednesday,DoS Slowhttptest,5499,False,,,NEWMA 0.2/0.05,1.0,monday
+Wednesday,DoS slowloris,5790,True,4.0,240.0,NEWMA 0.2/0.05,1.0,monday
+Wednesday,Heartbleed,11,True,1.0,60.0,NEWMA 0.2/0.05,1.0,monday
+Thursday,Infiltration,16,True,5.0,300.0,NEWMA 0.2/0.05,1.0,monday
+Thursday,Infiltration,18,True,1.0,60.0,NEWMA 0.2/0.05,1.0,monday
+Thursday,Web-Brute Force,1507,True,2.0,120.0,NEWMA 0.2/0.05,1.0,monday
+Thursday,Web-Sql Injection,21,False,,,NEWMA 0.2/0.05,1.0,monday
+Thursday,Web-XSS,652,False,,,NEWMA 0.2/0.05,1.0,monday
+Friday,Bot,1964,True,14.0,840.0,NEWMA 0.2/0.05,1.0,monday
+Friday,DDoS,128027,True,0.0,0.0,NEWMA 0.2/0.05,1.0,monday
+Friday,PortScan,227,True,0.0,0.0,NEWMA 0.2/0.05,1.0,monday
+Friday,PortScan,138,False,,,NEWMA 0.2/0.05,1.0,monday
+Friday,PortScan,138493,True,1.0,60.0,NEWMA 0.2/0.05,1.0,monday
+Friday,PortScan,11038,True,1.0,60.0,NEWMA 0.2/0.05,1.0,monday
+Friday,PortScan,9025,True,2.0,120.0,NEWMA 0.2/0.05,1.0,monday
+Tuesday,FTP-Patator,7937,False,,,NEWMA 0.2/0.05,2.0,oracle-test
+Tuesday,SSH-Patator,5897,False,,,NEWMA 0.2/0.05,2.0,oracle-test
+Wednesday,DoS GoldenEye,10293,True,3.0,180.0,NEWMA 0.2/0.05,2.0,oracle-test
+Wednesday,DoS Hulk,230928,True,2.0,120.0,NEWMA 0.2/0.05,2.0,oracle-test
+Wednesday,DoS Hulk,145,False,,,NEWMA 0.2/0.05,2.0,oracle-test
+Wednesday,DoS Slowhttptest,5499,False,,,NEWMA 0.2/0.05,2.0,oracle-test
+Wednesday,DoS slowloris,5790,True,11.0,660.0,NEWMA 0.2/0.05,2.0,oracle-test
+Wednesday,Heartbleed,11,True,1.0,60.0,NEWMA 0.2/0.05,2.0,oracle-test
+Thursday,Infiltration,16,False,,,NEWMA 0.2/0.05,2.0,oracle-test
+Thursday,Infiltration,18,True,4.0,240.0,NEWMA 0.2/0.05,2.0,oracle-test
+Thursday,Web-Brute Force,1507,False,,,NEWMA 0.2/0.05,2.0,oracle-test
+Thursday,Web-Sql Injection,21,False,,,NEWMA 0.2/0.05,2.0,oracle-test
+Thursday,Web-XSS,652,False,,,NEWMA 0.2/0.05,2.0,oracle-test
+Friday,Bot,1964,True,124.0,7440.0,NEWMA 0.2/0.05,2.0,oracle-test
+Friday,DDoS,128027,True,1.0,60.0,NEWMA 0.2/0.05,2.0,oracle-test
+Friday,PortScan,227,False,,,NEWMA 0.2/0.05,2.0,oracle-test
+Friday,PortScan,138,False,,,NEWMA 0.2/0.05,2.0,oracle-test
+Friday,PortScan,138493,True,2.0,120.0,NEWMA 0.2/0.05,2.0,oracle-test
+Friday,PortScan,11038,True,2.0,120.0,NEWMA 0.2/0.05,2.0,oracle-test
+Friday,PortScan,9025,True,2.0,120.0,NEWMA 0.2/0.05,2.0,oracle-test
+Tuesday,FTP-Patator,7937,True,7.0,420.0,NEWMA 0.2/0.05,2.0,monday
+Tuesday,SSH-Patator,5897,False,,,NEWMA 0.2/0.05,2.0,monday
+Wednesday,DoS GoldenEye,10293,True,2.0,120.0,NEWMA 0.2/0.05,2.0,monday
+Wednesday,DoS Hulk,230928,True,1.0,60.0,NEWMA 0.2/0.05,2.0,monday
+Wednesday,DoS Hulk,145,True,0.0,0.0,NEWMA 0.2/0.05,2.0,monday
+Wednesday,DoS Slowhttptest,5499,False,,,NEWMA 0.2/0.05,2.0,monday
+Wednesday,DoS slowloris,5790,True,4.0,240.0,NEWMA 0.2/0.05,2.0,monday
+Wednesday,Heartbleed,11,True,1.0,60.0,NEWMA 0.2/0.05,2.0,monday
+Thursday,Infiltration,16,True,5.0,300.0,NEWMA 0.2/0.05,2.0,monday
+Thursday,Infiltration,18,True,1.0,60.0,NEWMA 0.2/0.05,2.0,monday
+Thursday,Web-Brute Force,1507,True,2.0,120.0,NEWMA 0.2/0.05,2.0,monday
+Thursday,Web-Sql Injection,21,False,,,NEWMA 0.2/0.05,2.0,monday
+Thursday,Web-XSS,652,False,,,NEWMA 0.2/0.05,2.0,monday
+Friday,Bot,1964,True,14.0,840.0,NEWMA 0.2/0.05,2.0,monday
+Friday,DDoS,128027,True,0.0,0.0,NEWMA 0.2/0.05,2.0,monday
+Friday,PortScan,227,True,0.0,0.0,NEWMA 0.2/0.05,2.0,monday
+Friday,PortScan,138,False,,,NEWMA 0.2/0.05,2.0,monday
+Friday,PortScan,138493,True,1.0,60.0,NEWMA 0.2/0.05,2.0,monday
+Friday,PortScan,11038,True,1.0,60.0,NEWMA 0.2/0.05,2.0,monday
+Friday,PortScan,9025,True,2.0,120.0,NEWMA 0.2/0.05,2.0,monday
+Tuesday,FTP-Patator,7937,False,,,NEWMA 0.1/0.02,0.5,oracle-test
+Tuesday,SSH-Patator,5897,False,,,NEWMA 0.1/0.02,0.5,oracle-test
+Wednesday,DoS GoldenEye,10293,True,9.0,540.0,NEWMA 0.1/0.02,0.5,oracle-test
+Wednesday,DoS Hulk,230928,True,6.0,360.0,NEWMA 0.1/0.02,0.5,oracle-test
+Wednesday,DoS Hulk,145,False,,,NEWMA 0.1/0.02,0.5,oracle-test
+Wednesday,DoS Slowhttptest,5499,False,,,NEWMA 0.1/0.02,0.5,oracle-test
+Wednesday,DoS slowloris,5790,False,,,NEWMA 0.1/0.02,0.5,oracle-test
+Wednesday,Heartbleed,11,True,2.0,120.0,NEWMA 0.1/0.02,0.5,oracle-test
+Thursday,Infiltration,16,False,,,NEWMA 0.1/0.02,0.5,oracle-test
+Thursday,Infiltration,18,True,6.0,360.0,NEWMA 0.1/0.02,0.5,oracle-test
+Thursday,Web-Brute Force,1507,False,,,NEWMA 0.1/0.02,0.5,oracle-test
+Thursday,Web-Sql Injection,21,False,,,NEWMA 0.1/0.02,0.5,oracle-test
+Thursday,Web-XSS,652,False,,,NEWMA 0.1/0.02,0.5,oracle-test
+Friday,Bot,1964,True,163.0,9780.0,NEWMA 0.1/0.02,0.5,oracle-test
+Friday,DDoS,128027,True,5.0,300.0,NEWMA 0.1/0.02,0.5,oracle-test
+Friday,PortScan,227,False,,,NEWMA 0.1/0.02,0.5,oracle-test
+Friday,PortScan,138,False,,,NEWMA 0.1/0.02,0.5,oracle-test
+Friday,PortScan,138493,False,,,NEWMA 0.1/0.02,0.5,oracle-test
+Friday,PortScan,11038,False,,,NEWMA 0.1/0.02,0.5,oracle-test
+Friday,PortScan,9025,False,,,NEWMA 0.1/0.02,0.5,oracle-test
+Tuesday,FTP-Patator,7937,True,9.0,540.0,NEWMA 0.1/0.02,0.5,monday
+Tuesday,SSH-Patator,5897,False,,,NEWMA 0.1/0.02,0.5,monday
+Wednesday,DoS GoldenEye,10293,True,3.0,180.0,NEWMA 0.1/0.02,0.5,monday
+Wednesday,DoS Hulk,230928,True,3.0,180.0,NEWMA 0.1/0.02,0.5,monday
+Wednesday,DoS Hulk,145,False,,,NEWMA 0.1/0.02,0.5,monday
+Wednesday,DoS Slowhttptest,5499,False,,,NEWMA 0.1/0.02,0.5,monday
+Wednesday,DoS slowloris,5790,True,11.0,660.0,NEWMA 0.1/0.02,0.5,monday
+Wednesday,Heartbleed,11,True,3.0,180.0,NEWMA 0.1/0.02,0.5,monday
+Thursday,Infiltration,16,False,,,NEWMA 0.1/0.02,0.5,monday
+Thursday,Infiltration,18,True,1.0,60.0,NEWMA 0.1/0.02,0.5,monday
+Thursday,Web-Brute Force,1507,False,,,NEWMA 0.1/0.02,0.5,monday
+Thursday,Web-Sql Injection,21,False,,,NEWMA 0.1/0.02,0.5,monday
+Thursday,Web-XSS,652,False,,,NEWMA 0.1/0.02,0.5,monday
+Friday,Bot,1964,True,45.0,2700.0,NEWMA 0.1/0.02,0.5,monday
+Friday,DDoS,128027,True,0.0,0.0,NEWMA 0.1/0.02,0.5,monday
+Friday,PortScan,227,True,1.0,60.0,NEWMA 0.1/0.02,0.5,monday
+Friday,PortScan,138,False,,,NEWMA 0.1/0.02,0.5,monday
+Friday,PortScan,138493,True,3.0,180.0,NEWMA 0.1/0.02,0.5,monday
+Friday,PortScan,11038,False,,,NEWMA 0.1/0.02,0.5,monday
+Friday,PortScan,9025,False,,,NEWMA 0.1/0.02,0.5,monday
+Tuesday,FTP-Patator,7937,True,13.0,780.0,NEWMA 0.1/0.02,1.0,oracle-test
+Tuesday,SSH-Patator,5897,False,,,NEWMA 0.1/0.02,1.0,oracle-test
+Wednesday,DoS GoldenEye,10293,True,3.0,180.0,NEWMA 0.1/0.02,1.0,oracle-test
+Wednesday,DoS Hulk,230928,True,4.0,240.0,NEWMA 0.1/0.02,1.0,oracle-test
+Wednesday,DoS Hulk,145,False,,,NEWMA 0.1/0.02,1.0,oracle-test
+Wednesday,DoS Slowhttptest,5499,False,,,NEWMA 0.1/0.02,1.0,oracle-test
+Wednesday,DoS slowloris,5790,True,12.0,720.0,NEWMA 0.1/0.02,1.0,oracle-test
+Wednesday,Heartbleed,11,True,0.0,0.0,NEWMA 0.1/0.02,1.0,oracle-test
+Thursday,Infiltration,16,False,,,NEWMA 0.1/0.02,1.0,oracle-test
+Thursday,Infiltration,18,True,4.0,240.0,NEWMA 0.1/0.02,1.0,oracle-test
+Thursday,Web-Brute Force,1507,True,2.0,120.0,NEWMA 0.1/0.02,1.0,oracle-test
+Thursday,Web-Sql Injection,21,False,,,NEWMA 0.1/0.02,1.0,oracle-test
+Thursday,Web-XSS,652,False,,,NEWMA 0.1/0.02,1.0,oracle-test
+Friday,Bot,1964,True,125.0,7500.0,NEWMA 0.1/0.02,1.0,oracle-test
+Friday,DDoS,128027,True,1.0,60.0,NEWMA 0.1/0.02,1.0,oracle-test
+Friday,PortScan,227,False,,,NEWMA 0.1/0.02,1.0,oracle-test
+Friday,PortScan,138,False,,,NEWMA 0.1/0.02,1.0,oracle-test
+Friday,PortScan,138493,True,4.0,240.0,NEWMA 0.1/0.02,1.0,oracle-test
+Friday,PortScan,11038,False,,,NEWMA 0.1/0.02,1.0,oracle-test
+Friday,PortScan,9025,False,,,NEWMA 0.1/0.02,1.0,oracle-test
+Tuesday,FTP-Patator,7937,True,9.0,540.0,NEWMA 0.1/0.02,1.0,monday
+Tuesday,SSH-Patator,5897,False,,,NEWMA 0.1/0.02,1.0,monday
+Wednesday,DoS GoldenEye,10293,True,3.0,180.0,NEWMA 0.1/0.02,1.0,monday
+Wednesday,DoS Hulk,230928,True,3.0,180.0,NEWMA 0.1/0.02,1.0,monday
+Wednesday,DoS Hulk,145,False,,,NEWMA 0.1/0.02,1.0,monday
+Wednesday,DoS Slowhttptest,5499,False,,,NEWMA 0.1/0.02,1.0,monday
+Wednesday,DoS slowloris,5790,True,11.0,660.0,NEWMA 0.1/0.02,1.0,monday
+Wednesday,Heartbleed,11,True,3.0,180.0,NEWMA 0.1/0.02,1.0,monday
+Thursday,Infiltration,16,False,,,NEWMA 0.1/0.02,1.0,monday
+Thursday,Infiltration,18,True,1.0,60.0,NEWMA 0.1/0.02,1.0,monday
+Thursday,Web-Brute Force,1507,False,,,NEWMA 0.1/0.02,1.0,monday
+Thursday,Web-Sql Injection,21,False,,,NEWMA 0.1/0.02,1.0,monday
+Thursday,Web-XSS,652,False,,,NEWMA 0.1/0.02,1.0,monday
+Friday,Bot,1964,True,45.0,2700.0,NEWMA 0.1/0.02,1.0,monday
+Friday,DDoS,128027,True,0.0,0.0,NEWMA 0.1/0.02,1.0,monday
+Friday,PortScan,227,True,1.0,60.0,NEWMA 0.1/0.02,1.0,monday
+Friday,PortScan,138,False,,,NEWMA 0.1/0.02,1.0,monday
+Friday,PortScan,138493,True,3.0,180.0,NEWMA 0.1/0.02,1.0,monday
+Friday,PortScan,11038,False,,,NEWMA 0.1/0.02,1.0,monday
+Friday,PortScan,9025,False,,,NEWMA 0.1/0.02,1.0,monday
+Tuesday,FTP-Patator,7937,True,13.0,780.0,NEWMA 0.1/0.02,2.0,oracle-test
+Tuesday,SSH-Patator,5897,False,,,NEWMA 0.1/0.02,2.0,oracle-test
+Wednesday,DoS GoldenEye,10293,True,3.0,180.0,NEWMA 0.1/0.02,2.0,oracle-test
+Wednesday,DoS Hulk,230928,True,4.0,240.0,NEWMA 0.1/0.02,2.0,oracle-test
+Wednesday,DoS Hulk,145,False,,,NEWMA 0.1/0.02,2.0,oracle-test
+Wednesday,DoS Slowhttptest,5499,False,,,NEWMA 0.1/0.02,2.0,oracle-test
+Wednesday,DoS slowloris,5790,True,12.0,720.0,NEWMA 0.1/0.02,2.0,oracle-test
+Wednesday,Heartbleed,11,True,0.0,0.0,NEWMA 0.1/0.02,2.0,oracle-test
+Thursday,Infiltration,16,False,,,NEWMA 0.1/0.02,2.0,oracle-test
+Thursday,Infiltration,18,True,4.0,240.0,NEWMA 0.1/0.02,2.0,oracle-test
+Thursday,Web-Brute Force,1507,True,2.0,120.0,NEWMA 0.1/0.02,2.0,oracle-test
+Thursday,Web-Sql Injection,21,False,,,NEWMA 0.1/0.02,2.0,oracle-test
+Thursday,Web-XSS,652,False,,,NEWMA 0.1/0.02,2.0,oracle-test
+Friday,Bot,1964,True,125.0,7500.0,NEWMA 0.1/0.02,2.0,oracle-test
+Friday,DDoS,128027,True,1.0,60.0,NEWMA 0.1/0.02,2.0,oracle-test
+Friday,PortScan,227,False,,,NEWMA 0.1/0.02,2.0,oracle-test
+Friday,PortScan,138,False,,,NEWMA 0.1/0.02,2.0,oracle-test
+Friday,PortScan,138493,True,4.0,240.0,NEWMA 0.1/0.02,2.0,oracle-test
+Friday,PortScan,11038,False,,,NEWMA 0.1/0.02,2.0,oracle-test
+Friday,PortScan,9025,False,,,NEWMA 0.1/0.02,2.0,oracle-test
+Tuesday,FTP-Patator,7937,True,7.0,420.0,NEWMA 0.1/0.02,2.0,monday
+Tuesday,SSH-Patator,5897,True,10.0,600.0,NEWMA 0.1/0.02,2.0,monday
+Wednesday,DoS GoldenEye,10293,True,2.0,120.0,NEWMA 0.1/0.02,2.0,monday
+Wednesday,DoS Hulk,230928,True,2.0,120.0,NEWMA 0.1/0.02,2.0,monday
+Wednesday,DoS Hulk,145,True,6.0,360.0,NEWMA 0.1/0.02,2.0,monday
+Wednesday,DoS Slowhttptest,5499,False,,,NEWMA 0.1/0.02,2.0,monday
+Wednesday,DoS slowloris,5790,True,7.0,420.0,NEWMA 0.1/0.02,2.0,monday
+Wednesday,Heartbleed,11,True,0.0,0.0,NEWMA 0.1/0.02,2.0,monday
+Thursday,Infiltration,16,True,7.0,420.0,NEWMA 0.1/0.02,2.0,monday
+Thursday,Infiltration,18,True,4.0,240.0,NEWMA 0.1/0.02,2.0,monday
+Thursday,Web-Brute Force,1507,True,22.0,1320.0,NEWMA 0.1/0.02,2.0,monday
+Thursday,Web-Sql Injection,21,False,,,NEWMA 0.1/0.02,2.0,monday
+Thursday,Web-XSS,652,False,,,NEWMA 0.1/0.02,2.0,monday
+Friday,Bot,1964,True,14.0,840.0,NEWMA 0.1/0.02,2.0,monday
+Friday,DDoS,128027,True,0.0,0.0,NEWMA 0.1/0.02,2.0,monday
+Friday,PortScan,227,True,8.0,480.0,NEWMA 0.1/0.02,2.0,monday
+Friday,PortScan,138,True,5.0,300.0,NEWMA 0.1/0.02,2.0,monday
+Friday,PortScan,138493,True,2.0,120.0,NEWMA 0.1/0.02,2.0,monday
+Friday,PortScan,11038,True,2.0,120.0,NEWMA 0.1/0.02,2.0,monday
+Friday,PortScan,9025,True,2.0,120.0,NEWMA 0.1/0.02,2.0,monday

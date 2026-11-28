@@ -1,0 +1,24 @@
+===== pcap60 static lodo: folds [('Monday', ['Tuesday', 'Wednesday', 'Thursday', 'Friday']), ('Tuesday', ['Monday', 'Wednesday', 'Thursday', 'Friday']), ('Wednesday', ['Monday', 'Tuesday', 'Thursday', 'Friday']), ('Thursday', ['Monday', 'Tuesday', 'Wednesday', 'Friday']), ('Friday', ['Monday', 'Tuesday', 'Wednesday', 'Thursday'])]
+  fold test=Monday: fit bins 884 benign, cal 394 bins, test 487 bins, 0 episodes
+  fold test=Tuesday: fit bins 1027 benign, cal 393 bins, test 488 bins, 2 episodes
+  fold test=Wednesday: fit bins 1017 benign, cal 389 bins, test 509 bins, 6 episodes
+  fold test=Thursday: fit bins 994 benign, cal 394 bins, test 487 bins, 5 episodes
+  fold test=Friday: fit bins 1134 benign, cal 394 bins, test 484 bins, 7 episodes
+  Shewhart                 seed=None  train-cal@1/h: det 12/20  FA/h 0.80  med delay 60s   (1s)
+  CUSUM                    seed=None  train-cal@1/h: det 13/20  FA/h 1.32  med delay 240s   (1s)
+  CUSUM-Poisson            seed=None  train-cal@1/h: det 4/20  FA/h 1.12  med delay 210s   (0s)
+  GLR-CUSUM                seed=None  train-cal@1/h: det 15/20  FA/h 1.22  med delay 60s   (8s)
+  MV-GLR (GMF)             seed=None  train-cal@1/h: det 14/20  FA/h 1.64  med delay 60s   (4s)
+  Shiryaev-Roberts         seed=None  train-cal@1/h: det 12/20  FA/h 1.32  med delay 270s   (1s)
+  NP-CUSUM (adaptive)      seed=None  train-cal@1/h: det 12/20  FA/h 1.05  med delay 180s   (0s)
+  Binary-CUSUM             seed=None  train-cal@1/h: det 11/20  FA/h 2.41  med delay 300s   (0s)
+  EWMA                     seed=None  train-cal@1/h: det 13/20  FA/h 1.64  med delay 120s   (1s)
+  NEWMA                    seed=None  train-cal@1/h: det 11/20  FA/h 2.20  med delay 180s   (21s)
+  Kernel-CUSUM             seed=None  train-cal@1/h: det 10/20  FA/h 2.16  med delay 300s   (2s)
+  NUNC-Local               seed=None  train-cal@1/h: det 10/20  FA/h 0.98  med delay 510s   (20s)
+  AR-CUSUM                 seed=None  train-cal@1/h: det 14/20  FA/h 0.98  med delay 90s   (3s)
+  AR-Shiryaev-Roberts      seed=None  train-cal@1/h: det 15/20  FA/h 1.12  med delay 60s   (4s)
+  AR-GLR-CUSUM             seed=None  train-cal@1/h: det 14/20  FA/h 0.66  med delay 60s   (13s)
+  AR-Shewhart              seed=None  train-cal@1/h: det 14/20  FA/h 0.94  med delay 60s   (4s)
+  AR-MV-GLR (GMF)          seed=None  train-cal@1/h: det 12/20  FA/h 0.56  med delay 90s   (7s)
+  BOCPD                    seed=None  train-cal@1/h: det 5/20  FA/h 1.43  med delay 60s   (99s)

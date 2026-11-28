@@ -1,0 +1,152 @@
+{
+  "window": 100,
+  "threshold": 7.0,
+  "tau": 2.5,
+  "confirm": 10,
+  "measured_arl0": 2368.556666666667,
+  "events": [
+    {
+      "start": 1,
+      "end": 300,
+      "true_mean": 0.0,
+      "kind": "baseline",
+      "alarms": 0,
+      "detected_at": null,
+      "k_hat": null,
+      "mu_hat": null,
+      "delay": null,
+      "verdict": "none"
+    },
+    {
+      "start": 301,
+      "end": 600,
+      "true_mean": 0.75,
+      "kind": "benign",
+      "alarms": 13,
+      "detected_at": 318,
+      "k_hat": 294,
+      "mu_hat": 0.8187189714285713,
+      "delay": 17,
+      "verdict": "benign surge"
+    },
+    {
+      "start": 601,
+      "end": 900,
+      "true_mean": 0.0,
+      "kind": "baseline",
+      "alarms": 0,
+      "detected_at": null,
+      "k_hat": null,
+      "mu_hat": null,
+      "delay": null,
+      "verdict": "none"
+    },
+    {
+      "start": 901,
+      "end": 1200,
+      "true_mean": 3.0,
+      "kind": "attack",
+      "alarms": 132,
+      "detected_at": 903,
+      "k_hat": 900,
+      "mu_hat": 2.5572092142857143,
+      "delay": 2,
+      "verdict": "attack"
+    },
+    {
+      "start": 1201,
+      "end": 1500,
+      "true_mean": 0.0,
+      "kind": "baseline",
+      "alarms": 0,
+      "detected_at": null,
+      "k_hat": null,
+      "mu_hat": null,
+      "delay": null,
+      "verdict": "none"
+    },
+    {
+      "start": 1501,
+      "end": 1800,
+      "true_mean": 6.0,
+      "kind": "attack",
+      "alarms": 297,
+      "detected_at": 1501,
+      "k_hat": 1501,
+      "mu_hat": 6.191361363636363,
+      "delay": 0,
+      "verdict": "attack"
+    },
+    {
+      "start": 1801,
+      "end": 2100,
+      "true_mean": 0.0,
+      "kind": "baseline",
+      "alarms": 0,
+      "detected_at": null,
+      "k_hat": null,
+      "mu_hat": null,
+      "delay": null,
+      "verdict": "none"
+    },
+    {
+      "start": 2101,
+      "end": 2400,
+      "true_mean": 2.5,
+      "kind": "attack",
+      "alarms": 111,
+      "detected_at": 2102,
+      "k_hat": 2101,
+      "mu_hat": 2.6627457499999996,
+      "delay": 1,
+      "verdict": "attack"
+    }
+  ],
+  "monte_carlo": [
+    {
+      "true_shift": 0.5,
+      "p_called_attack": 0.0
+    },
+    {
+      "true_shift": 0.75,
+      "p_called_attack": 0.0
+    },
+    {
+      "true_shift": 1.0,
+      "p_called_attack": 0.0
+    },
+    {
+      "true_shift": 1.5,
+      "p_called_attack": 0.0
+    },
+    {
+      "true_shift": 2.0,
+      "p_called_attack": 0.06
+    },
+    {
+      "true_shift": 2.5,
+      "p_called_attack": 0.56
+    },
+    {
+      "true_shift": 3.0,
+      "p_called_attack": 0.966
+    },
+    {
+      "true_shift": 3.5,
+      "p_called_attack": 1.0
+    },
+    {
+      "true_shift": 4.0,
+      "p_called_attack": 1.0
+    },
+    {
+      "true_shift": 5.0,
+      "p_called_attack": 1.0
+    },
+    {
+      "true_shift": 6.0,
+      "p_called_attack": 1.0
+    }
+  ],
+  "mc_trials": 500
+}

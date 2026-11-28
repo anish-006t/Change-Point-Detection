@@ -1,0 +1,33 @@
+# ---- dataset (CIC-IDS-2017, ~52 GB) and copies of it ----
+CIC-IDS-2017/
+After Mid Eval/data/raw/
+*.pcap
+*.pcapng
+*.pcap_ISCX.csv
+
+# ---- large derived / cache files (rebuilt by src/data_pcap.py) ----
+After Mid Eval/data/pkts_*.npz
+After Mid Eval/data/_backup_3day/
+# (kept: data/bins_pcap_*.parquet, data/bins_flow_60s.parquet, data/episodes_60s.csv — small, needed to rerun)
+
+# ---- archives (After Mid Eval.zip is 345 MB, over GitHub's 100 MB limit, and duplicates the folder) ----
+*.zip
+
+# ---- text extracted from copyrighted papers / textbooks ----
+After Mid Eval/_ref_text/
+
+# ---- Python environment and caches ----
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# ---- run logs that only matter locally ----
+After Mid Eval/results/cv/*_stderr.txt
+
+# ---- editor / OS ----
+.vscode/
+.idea/
+.DS_Store
+*~

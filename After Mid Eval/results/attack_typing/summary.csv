@@ -1,0 +1,7 @@
+,0
+window_acc_mindist,0.26855123674911663
+window_acc_lda,0.24381625441696114
+episode_acc_mindist,0.4318181818181818
+episode_acc_lda,0.3181818181818182
+n_windows,283.0
+n_episodes,44.0

@@ -1,0 +1,298 @@
+{
+ "lstm": {
+  "Monday|seed0": {
+   "val_nll": 0.25224336981773376,
+   "epochs": 35,
+   "n_train": 489,
+   "n_val": 90,
+   "L": 15,
+   "hidden": 32
+  },
+  "Tuesday|seed0": {
+   "val_nll": 0.2380729764699936,
+   "epochs": 42,
+   "n_train": 637,
+   "n_val": 115,
+   "L": 15,
+   "hidden": 32
+  },
+  "Wednesday|seed0": {
+   "val_nll": 0.12046092003583908,
+   "epochs": 50,
+   "n_train": 705,
+   "n_val": 127,
+   "L": 15,
+   "hidden": 32
+  },
+  "Thursday|seed0": {
+   "val_nll": 0.37915363907814026,
+   "epochs": 20,
+   "n_train": 641,
+   "n_val": 116,
+   "L": 15,
+   "hidden": 32
+  },
+  "Friday|seed0": {
+   "val_nll": 0.22013360261917114,
+   "epochs": 27,
+   "n_train": 776,
+   "n_val": 140,
+   "L": 15,
+   "hidden": 32
+  },
+  "Monday|seed1": {
+   "val_nll": 0.24906779825687408,
+   "epochs": 38,
+   "n_train": 489,
+   "n_val": 90,
+   "L": 15,
+   "hidden": 32
+  },
+  "Tuesday|seed1": {
+   "val_nll": 0.22853229939937592,
+   "epochs": 37,
+   "n_train": 637,
+   "n_val": 115,
+   "L": 15,
+   "hidden": 32
+  },
+  "Wednesday|seed1": {
+   "val_nll": 0.13600213825702667,
+   "epochs": 32,
+   "n_train": 705,
+   "n_val": 127,
+   "L": 15,
+   "hidden": 32
+  },
+  "Thursday|seed1": {
+   "val_nll": 0.3927905261516571,
+   "epochs": 18,
+   "n_train": 641,
+   "n_val": 116,
+   "L": 15,
+   "hidden": 32
+  },
+  "Friday|seed1": {
+   "val_nll": 0.20538729429244995,
+   "epochs": 32,
+   "n_train": 776,
+   "n_val": 140,
+   "L": 15,
+   "hidden": 32
+  },
+  "Monday|seed2": {
+   "val_nll": 0.24274156987667084,
+   "epochs": 39,
+   "n_train": 489,
+   "n_val": 90,
+   "L": 15,
+   "hidden": 32
+  },
+  "Tuesday|seed2": {
+   "val_nll": 0.21422065794467926,
+   "epochs": 46,
+   "n_train": 637,
+   "n_val": 115,
+   "L": 15,
+   "hidden": 32
+  },
+  "Wednesday|seed2": {
+   "val_nll": 0.11678088456392288,
+   "epochs": 37,
+   "n_train": 705,
+   "n_val": 127,
+   "L": 15,
+   "hidden": 32
+  },
+  "Thursday|seed2": {
+   "val_nll": 0.41695597767829895,
+   "epochs": 20,
+   "n_train": 641,
+   "n_val": 116,
+   "L": 15,
+   "hidden": 32
+  },
+  "Friday|seed2": {
+   "val_nll": 0.20577076077461243,
+   "epochs": 29,
+   "n_train": 776,
+   "n_val": 140,
+   "L": 15,
+   "hidden": 32
+  },
+  "Monday|seed3": {
+   "val_nll": 0.29092517495155334,
+   "epochs": 35,
+   "n_train": 489,
+   "n_val": 90,
+   "L": 15,
+   "hidden": 32
+  },
+  "Tuesday|seed3": {
+   "val_nll": 0.24856998026371002,
+   "epochs": 34,
+   "n_train": 637,
+   "n_val": 115,
+   "L": 15,
+   "hidden": 32
+  },
+  "Wednesday|seed3": {
+   "val_nll": 0.13934719562530518,
+   "epochs": 32,
+   "n_train": 705,
+   "n_val": 127,
+   "L": 15,
+   "hidden": 32
+  },
+  "Thursday|seed3": {
+   "val_nll": 0.44946107268333435,
+   "epochs": 19,
+   "n_train": 641,
+   "n_val": 116,
+   "L": 15,
+   "hidden": 32
+  },
+  "Friday|seed3": {
+   "val_nll": 0.2094516009092331,
+   "epochs": 41,
+   "n_train": 776,
+   "n_val": 140,
+   "L": 15,
+   "hidden": 32
+  },
+  "Monday|seed4": {
+   "val_nll": 0.2625415325164795,
+   "epochs": 39,
+   "n_train": 489,
+   "n_val": 90,
+   "L": 15,
+   "hidden": 32
+  },
+  "Tuesday|seed4": {
+   "val_nll": 0.24827979505062103,
+   "epochs": 38,
+   "n_train": 637,
+   "n_val": 115,
+   "L": 15,
+   "hidden": 32
+  },
+  "Wednesday|seed4": {
+   "val_nll": 0.12277667969465256,
+   "epochs": 33,
+   "n_train": 705,
+   "n_val": 127,
+   "L": 15,
+   "hidden": 32
+  },
+  "Thursday|seed4": {
+   "val_nll": 0.4376021921634674,
+   "epochs": 18,
+   "n_train": 641,
+   "n_val": 116,
+   "L": 15,
+   "hidden": 32
+  },
+  "Friday|seed4": {
+   "val_nll": 0.21251410245895386,
+   "epochs": 35,
+   "n_train": 776,
+   "n_val": 140,
+   "L": 15,
+   "hidden": 32
+  }
+ },
+ "causal": {
+  "Shewhart|None": true,
+  "CUSUM|None": true,
+  "CUSUM-Poisson|None": true,
+  "GLR-CUSUM|None": true,
+  "MV-GLR (GMF)|None": true,
+  "Shiryaev-Roberts|None": true,
+  "NP-CUSUM (adaptive)|None": true,
+  "Binary-CUSUM|None": true,
+  "EWMA|None": true,
+  "NEWMA|None": true,
+  "Kernel-CUSUM|None": true,
+  "NUNC-Local|None": true,
+  "AR-CUSUM|None": true,
+  "AR-Shiryaev-Roberts|None": true,
+  "AR-GLR-CUSUM|None": true,
+  "AR-Shewhart|None": true,
+  "AR-MV-GLR (GMF)|None": true,
+  "BOCPD|None": true,
+  "AR-BOCPD|None": true,
+  "AE (unsup.)|None": true,
+  "AE + CUSUM (unsup.)|None": true,
+  "LSTM-CUSUM|0": true,
+  "LSTM-Shiryaev-Roberts|0": true,
+  "LSTM-GLR-CUSUM|0": true,
+  "LSTM-Shewhart|0": true,
+  "LSTM-CUSUM|1": true,
+  "LSTM-Shiryaev-Roberts|1": true,
+  "LSTM-GLR-CUSUM|1": true,
+  "LSTM-Shewhart|1": true,
+  "LSTM-CUSUM|2": true,
+  "LSTM-Shiryaev-Roberts|2": true,
+  "LSTM-GLR-CUSUM|2": true,
+  "LSTM-Shewhart|2": true,
+  "LSTM-CUSUM|3": true,
+  "LSTM-Shiryaev-Roberts|3": true,
+  "LSTM-GLR-CUSUM|3": true,
+  "LSTM-Shewhart|3": true,
+  "LSTM-CUSUM|4": true,
+  "LSTM-Shiryaev-Roberts|4": true,
+  "LSTM-GLR-CUSUM|4": true,
+  "LSTM-Shewhart|4": true
+ },
+ "folds": [
+  [
+   "Monday",
+   [
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday"
+   ]
+  ],
+  [
+   "Tuesday",
+   [
+    "Monday",
+    "Wednesday",
+    "Thursday",
+    "Friday"
+   ]
+  ],
+  [
+   "Wednesday",
+   [
+    "Monday",
+    "Tuesday",
+    "Thursday",
+    "Friday"
+   ]
+  ],
+  [
+   "Thursday",
+   [
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Friday"
+   ]
+  ],
+  [
+   "Friday",
+   [
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday"
+   ]
+  ]
+ ],
+ "cal_frac": 0.2,
+ "embargo_min": 10,
+ "split_checks": "passed",
+ "minutes": 24.9
+}

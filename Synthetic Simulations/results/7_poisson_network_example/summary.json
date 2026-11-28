@@ -1,0 +1,20 @@
+{
+  "seed": 565601,
+  "lambda0": 20.0,
+  "lambda1": 27.0,
+  "threshold": 8.0,
+  "gamma": 501,
+  "alarm": 504,
+  "kind": "detection",
+  "observed_delay": 3,
+  "pre_mean": 19.716,
+  "post_mean": 27.144,
+  "pre_variance": 18.74483366733467,
+  "post_variance": 26.31589579158317,
+  "theoretical_KL": 1.102823996159131,
+  "theoretical_mean_llr_before": -0.9979081509932364,
+  "theoretical_mean_llr_after": 1.102823996159131,
+  "observed_mean_llr_before": -1.0831378552491329,
+  "observed_mean_llr_after": 1.146039057471979,
+  "caveat": "Single uncalibrated illustrative path; not an ARL or delay estimate"
+}

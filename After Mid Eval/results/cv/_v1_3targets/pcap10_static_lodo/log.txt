@@ -1,0 +1,100 @@
+===== pcap10 static lodo: folds [('Monday', ['Tuesday', 'Wednesday', 'Thursday', 'Friday']), ('Tuesday', ['Monday', 'Wednesday', 'Thursday', 'Friday']), ('Wednesday', ['Monday', 'Tuesday', 'Thursday', 'Friday']), ('Thursday', ['Monday', 'Tuesday', 'Wednesday', 'Friday']), ('Friday', ['Monday', 'Tuesday', 'Wednesday', 'Thursday'])]
+  fold test=Monday: fit bins 5285 benign, cal 2357 bins, test 2915 bins, 0 episodes
+  fold test=Tuesday: fit bins 6142 benign, cal 2355 bins, test 2923 bins, 2 episodes
+  fold test=Wednesday: fit bins 6080 benign, cal 2331 bins, test 3046 bins, 6 episodes
+  fold test=Thursday: fit bins 5941 benign, cal 2357 bins, test 2916 bins, 5 episodes
+  fold test=Friday: fit bins 6780 benign, cal 2360 bins, test 2900 bins, 7 episodes
+  Shewhart                 seed=None  train-cal@1/h: det 6/20  FA/h 0.07  med delay 55s   (0s)
+  CUSUM                    seed=None  train-cal@1/h: det 11/20  FA/h 1.92  med delay 340s   (1s)
+  CUSUM-Poisson            seed=None  train-cal@1/h: det 4/20  FA/h 4.09  med delay 260s   (1s)
+  GLR-CUSUM                seed=None  train-cal@1/h: det 7/20  FA/h 1.15  med delay 170s   (11s)
+  MV-GLR (GMF)             seed=None  train-cal@1/h: det 11/20  FA/h 0.98  med delay 230s   (6s)
+  Shiryaev-Roberts         seed=None  train-cal@1/h: det 12/20  FA/h 2.03  med delay 430s   (1s)
+  NP-CUSUM (adaptive)      seed=None  train-cal@1/h: det 11/20  FA/h 1.22  med delay 520s   (1s)
+  Binary-CUSUM             seed=None  train-cal@1/h: det 9/20  FA/h 2.76  med delay 320s   (1s)
+  EWMA                     seed=None  train-cal@1/h: det 5/20  FA/h 0.87  med delay 150s   (0s)
+  NEWMA                    seed=None  train-cal@1/h: det 4/20  FA/h 0.31  med delay 90s   (15s)
+  Kernel-CUSUM             seed=None  train-cal@1/h: det 11/20  FA/h 1.68  med delay 350s   (4s)
+  NUNC-Local               seed=None  train-cal@1/h: det 9/20  FA/h 1.15  med delay 450s   (150s)
+  AR-CUSUM                 seed=None  train-cal@1/h: det 9/20  FA/h 0.14  med delay 100s   (5s)
+  AR-Shiryaev-Roberts      seed=None  train-cal@1/h: det 9/20  FA/h 0.17  med delay 100s   (5s)
+  AR-GLR-CUSUM             seed=None  train-cal@1/h: det 9/20  FA/h 0.21  med delay 120s   (16s)
+  AR-Shewhart              seed=None  train-cal@1/h: det 8/20  FA/h 0.63  med delay 385s   (5s)
+  AR-MV-GLR (GMF)          seed=None  train-cal@1/h: det 6/20  FA/h 0.56  med delay 100s   (11s)
+  BOCPD                    seed=None  train-cal@1/h: det 0/20  FA/h 0.00  med delay nans   (703s)
+  AR-BOCPD                 seed=None  train-cal@1/h: det 0/20  FA/h 0.00  med delay nans   (551s)
+  AE (unsup.)              seed=None  train-cal@1/h: det 8/20  FA/h 0.03  med delay 185s   (11s)
+  AE + CUSUM (unsup.)      seed=None  train-cal@1/h: det 11/20  FA/h 0.70  med delay 110s   (11s)
+    LSTM grid L=30 hidden=32: val NLL 0.1136  ({'val_nll': 0.11356455087661743, 'epochs': 17, 'n_train': 3902, 'n_val': 693})
+    LSTM grid L=60 hidden=32: val NLL 0.1130  ({'val_nll': 0.11304493993520737, 'epochs': 26, 'n_train': 3902, 'n_val': 693})
+    LSTM grid L=30 hidden=64: val NLL 0.1096  ({'val_nll': 0.10964741557836533, 'epochs': 21, 'n_train': 3902, 'n_val': 693})
+    LSTM grid L=60 hidden=64: val NLL 0.1104  ({'val_nll': 0.11041634529829025, 'epochs': 21, 'n_train': 3902, 'n_val': 693})
+    fold Monday: selected L=30 hidden=64 (20s)
+    LSTM grid L=30 hidden=32: val NLL 0.1823  ({'val_nll': 0.18234021961688995, 'epochs': 18, 'n_train': 4682, 'n_val': 830})
+    LSTM grid L=60 hidden=32: val NLL 0.1835  ({'val_nll': 0.18346743285655975, 'epochs': 18, 'n_train': 4682, 'n_val': 830})
+    LSTM grid L=30 hidden=64: val NLL 0.1759  ({'val_nll': 0.17590467631816864, 'epochs': 15, 'n_train': 4682, 'n_val': 830})
+    LSTM grid L=60 hidden=64: val NLL 0.1760  ({'val_nll': 0.17599457502365112, 'epochs': 15, 'n_train': 4682, 'n_val': 830})
+    fold Tuesday: selected L=30 hidden=64 (17s)
+    LSTM grid L=30 hidden=32: val NLL 0.1177  ({'val_nll': 0.11766817420721054, 'epochs': 18, 'n_train': 4783, 'n_val': 847})
+    LSTM grid L=60 hidden=32: val NLL 0.1174  ({'val_nll': 0.11740363389253616, 'epochs': 18, 'n_train': 4783, 'n_val': 847})
+    LSTM grid L=30 hidden=64: val NLL 0.1139  ({'val_nll': 0.11386802047491074, 'epochs': 15, 'n_train': 4783, 'n_val': 847})
+    LSTM grid L=60 hidden=64: val NLL 0.1126  ({'val_nll': 0.11255666613578796, 'epochs': 15, 'n_train': 4783, 'n_val': 847})
+    fold Wednesday: selected L=60 hidden=64 (17s)
+    LSTM grid L=30 hidden=32: val NLL 0.1614  ({'val_nll': 0.16137970983982086, 'epochs': 20, 'n_train': 4603, 'n_val': 816})
+    LSTM grid L=60 hidden=32: val NLL 0.1598  ({'val_nll': 0.15980324149131775, 'epochs': 20, 'n_train': 4603, 'n_val': 816})
+    LSTM grid L=30 hidden=64: val NLL 0.1504  ({'val_nll': 0.1503531038761139, 'epochs': 15, 'n_train': 4603, 'n_val': 816})
+    LSTM grid L=60 hidden=64: val NLL 0.1520  ({'val_nll': 0.15201020240783691, 'epochs': 15, 'n_train': 4603, 'n_val': 816})
+    fold Thursday: selected L=30 hidden=64 (17s)
+    LSTM grid L=30 hidden=32: val NLL 0.1401  ({'val_nll': 0.14012962579727173, 'epochs': 19, 'n_train': 5362, 'n_val': 950})
+    LSTM grid L=60 hidden=32: val NLL 0.1420  ({'val_nll': 0.14198951423168182, 'epochs': 19, 'n_train': 5362, 'n_val': 950})
+    LSTM grid L=30 hidden=64: val NLL 0.1306  ({'val_nll': 0.1305800974369049, 'epochs': 18, 'n_train': 5362, 'n_val': 950})
+    LSTM grid L=60 hidden=64: val NLL 0.1297  ({'val_nll': 0.12969554960727692, 'epochs': 18, 'n_train': 5362, 'n_val': 950})
+    fold Friday: selected L=60 hidden=64 (21s)
+  LSTM-CUSUM               seed=0  train-cal@1/h: det 13/20  FA/h 1.22  med delay 100s   (146s)
+  LSTM-Shiryaev-Roberts    seed=0  train-cal@1/h: det 14/20  FA/h 1.15  med delay 100s   (51s)
+  LSTM-GLR-CUSUM           seed=0  train-cal@1/h: det 12/20  FA/h 0.28  med delay 85s   (80s)
+  LSTM-Shewhart            seed=0  train-cal@1/h: det 13/20  FA/h 0.49  med delay 70s   (54s)
+    fold Monday: LSTM seed 1 trained (4s) {'val_nll': 0.10855868458747864, 'epochs': 23, 'n_train': 3902, 'n_val': 693}
+    fold Tuesday: LSTM seed 1 trained (4s) {'val_nll': 0.17429398000240326, 'epochs': 20, 'n_train': 4682, 'n_val': 830}
+    fold Wednesday: LSTM seed 1 trained (9s) {'val_nll': 0.11332820355892181, 'epochs': 18, 'n_train': 4783, 'n_val': 847}
+    fold Thursday: LSTM seed 1 trained (4s) {'val_nll': 0.15068534016609192, 'epochs': 20, 'n_train': 4603, 'n_val': 816}
+    fold Friday: LSTM seed 1 trained (13s) {'val_nll': 0.12920095026493073, 'epochs': 23, 'n_train': 5362, 'n_val': 950}
+  LSTM-CUSUM               seed=1  train-cal@1/h: det 13/20  FA/h 0.91  med delay 110s   (85s)
+  LSTM-Shiryaev-Roberts    seed=1  train-cal@1/h: det 13/20  FA/h 1.01  med delay 110s   (51s)
+  LSTM-GLR-CUSUM           seed=1  train-cal@1/h: det 13/20  FA/h 0.35  med delay 110s   (74s)
+  LSTM-Shewhart            seed=1  train-cal@1/h: det 14/20  FA/h 0.45  med delay 250s   (54s)
+    fold Monday: LSTM seed 2 trained (4s) {'val_nll': 0.1057061180472374, 'epochs': 23, 'n_train': 3902, 'n_val': 693}
+    fold Tuesday: LSTM seed 2 trained (4s) {'val_nll': 0.17650851607322693, 'epochs': 21, 'n_train': 4682, 'n_val': 830}
+    fold Wednesday: LSTM seed 2 trained (10s) {'val_nll': 0.10825653374195099, 'epochs': 21, 'n_train': 4783, 'n_val': 847}
+    fold Thursday: LSTM seed 2 trained (3s) {'val_nll': 0.15230731666088104, 'epochs': 16, 'n_train': 4603, 'n_val': 816}
+    fold Friday: LSTM seed 2 trained (8s) {'val_nll': 0.13820114731788635, 'epochs': 15, 'n_train': 5362, 'n_val': 950}
+  LSTM-CUSUM               seed=2  train-cal@1/h: det 12/20  FA/h 1.29  med delay 90s   (78s)
+  LSTM-Shiryaev-Roberts    seed=2  train-cal@1/h: det 14/20  FA/h 1.29  med delay 100s   (52s)
+  LSTM-GLR-CUSUM           seed=2  train-cal@1/h: det 14/20  FA/h 0.31  med delay 90s   (74s)
+  LSTM-Shewhart            seed=2  train-cal@1/h: det 15/20  FA/h 0.42  med delay 90s   (54s)
+    fold Monday: LSTM seed 3 trained (3s) {'val_nll': 0.10724452883005142, 'epochs': 19, 'n_train': 3902, 'n_val': 693}
+    fold Tuesday: LSTM seed 3 trained (5s) {'val_nll': 0.16935087740421295, 'epochs': 22, 'n_train': 4682, 'n_val': 830}
+    fold Wednesday: LSTM seed 3 trained (7s) {'val_nll': 0.11044220626354218, 'epochs': 15, 'n_train': 4783, 'n_val': 847}
+    fold Thursday: LSTM seed 3 trained (4s) {'val_nll': 0.14691995084285736, 'epochs': 21, 'n_train': 4603, 'n_val': 816}
+    fold Friday: LSTM seed 3 trained (8s) {'val_nll': 0.13137251138687134, 'epochs': 14, 'n_train': 5362, 'n_val': 950}
+  LSTM-CUSUM               seed=3  train-cal@1/h: det 12/20  FA/h 1.26  med delay 95s   (81s)
+  LSTM-Shiryaev-Roberts    seed=3  train-cal@1/h: det 12/20  FA/h 1.33  med delay 90s   (51s)
+  LSTM-GLR-CUSUM           seed=3  train-cal@1/h: det 13/20  FA/h 0.52  med delay 110s   (74s)
+  LSTM-Shewhart            seed=3  train-cal@1/h: det 15/20  FA/h 0.38  med delay 140s   (46s)
+    fold Monday: LSTM seed 4 trained (3s) {'val_nll': 0.10923551023006439, 'epochs': 17, 'n_train': 3902, 'n_val': 693}
+    fold Tuesday: LSTM seed 4 trained (2s) {'val_nll': 0.18306414783000946, 'epochs': 12, 'n_train': 4682, 'n_val': 830}
+    fold Wednesday: LSTM seed 4 trained (8s) {'val_nll': 0.11448852717876434, 'epochs': 19, 'n_train': 4783, 'n_val': 847}
+    fold Thursday: LSTM seed 4 trained (3s) {'val_nll': 0.1544482260942459, 'epochs': 18, 'n_train': 4603, 'n_val': 816}
+    fold Friday: LSTM seed 4 trained (8s) {'val_nll': 0.1342032551765442, 'epochs': 17, 'n_train': 5362, 'n_val': 950}
+  LSTM-CUSUM               seed=4  train-cal@1/h: det 13/20  FA/h 1.54  med delay 100s   (74s)
+  LSTM-Shiryaev-Roberts    seed=4  train-cal@1/h: det 13/20  FA/h 1.61  med delay 100s   (46s)
+  LSTM-GLR-CUSUM           seed=4  train-cal@1/h: det 12/20  FA/h 0.38  med delay 95s   (61s)
+  LSTM-Shewhart            seed=4  train-cal@1/h: det 14/20  FA/h 0.56  med delay 180s   (49s)
+done in 47.4 min
+===== pcap10 static lodo: folds [('Monday', ['Tuesday', 'Wednesday', 'Thursday', 'Friday']), ('Tuesday', ['Monday', 'Wednesday', 'Thursday', 'Friday']), ('Wednesday', ['Monday', 'Tuesday', 'Thursday', 'Friday']), ('Thursday', ['Monday', 'Tuesday', 'Wednesday', 'Friday']), ('Friday', ['Monday', 'Tuesday', 'Wednesday', 'Thursday'])]
+  fold test=Monday: fit bins 5285 benign, cal 2357 bins, test 2915 bins, 0 episodes
+  fold test=Tuesday: fit bins 6142 benign, cal 2355 bins, test 2923 bins, 2 episodes
+  fold test=Wednesday: fit bins 6080 benign, cal 2331 bins, test 3046 bins, 6 episodes
+  fold test=Thursday: fit bins 5941 benign, cal 2357 bins, test 2916 bins, 5 episodes
+  fold test=Friday: fit bins 6780 benign, cal 2360 bins, test 2900 bins, 7 episodes
+  rerunning only ['BOCPD', 'AR-BOCPD']; keeping 117 existing operating-point rows

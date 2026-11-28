@@ -1,0 +1,45 @@
+[Parallel(n_jobs=10)]: Using backend LokyBackend with 10 concurrent workers.
+[Parallel(n_jobs=10)]: Done  52 tasks      | elapsed:  3.7min
+[Parallel(n_jobs=10)]: Done  96 out of  96 | elapsed: 30.1min finished
+scenario             5-dim, shift +1 in 1 channel  AR(1) rho=0.7, mean +1  Poisson 20->26 (log1p)  mean +0.5  mean +1.0  ramp 0->2 over 200  shape (Gauss->bimodal, same mean/var)  variance x2 (sd 1->2)
+method                                                                                                                                                                                                   
+Binary-CUSUM                                513.0                   566.0                   682.0      619.0      545.0               531.0                                  577.0                  571.0
+CUSUM                                       504.0                   504.0                   504.0      504.0      504.0               504.0                                  504.0                  504.0
+CUSUM-Poisson                                 NaN                     NaN                   517.0        NaN        NaN                 NaN                                    NaN                    NaN
+EWMA                                        504.0                   504.0                   504.0      504.0      508.0               504.0                                  504.0                  504.0
+GLR-CUSUM                                   504.0                   504.0                   561.0      504.0      504.0               504.0                                  504.0                  504.0
+Kernel-CUSUM                                508.0                   504.0                   508.0      513.0      508.0               504.0                                  504.0                  508.0
+MV-GLR (GMF)                                504.0                   504.0                   698.0      504.0      504.0               504.0                                  504.0                  504.0
+NEWMA                                       504.0                   504.0                   504.0      504.0      504.0               504.0                                  504.0                  504.0
+NP-CUSUM (adaptive)                         504.0                   504.0                  1132.0      632.0      769.0               556.0                                  508.0                  504.0
+NUNC-Local                                  504.0                   504.0                   504.0      504.0      504.0               504.0                                  504.0                  504.0
+Shewhart                                    504.0                   504.0                  1111.0      504.0      504.0               504.0                                  504.0                  504.0
+Shiryaev-Roberts                            504.0                   504.0                   504.0      504.0      504.0               504.0                                  504.0                  504.0
+scenario             5-dim, shift +1 in 1 channel  AR(1) rho=0.7, mean +1  Poisson 20->26 (log1p)  mean +0.5  mean +1.0  ramp 0->2 over 200  shape (Gauss->bimodal, same mean/var)  variance x2 (sd 1->2)
+method                                                                                                                                                                                                   
+Binary-CUSUM                                 19.8                    52.5                    11.0       71.7       14.6                76.0                                  229.8                   14.0
+CUSUM                                        10.9                    30.6                     7.3       24.5        7.6                62.7                                  263.7                   12.8
+CUSUM-Poisson                                 NaN                     NaN                     5.3        NaN        NaN                 NaN                                    NaN                    NaN
+EWMA                                         14.4                    42.2                     8.1       45.7        9.6                54.0                                  305.6                   14.7
+GLR-CUSUM                                    12.7                    33.7                     8.8       41.1        9.7                58.3                                  251.3                    7.9
+Kernel-CUSUM                                101.9                    31.3                    19.6      133.0       26.4                87.3                                  144.6                   37.0
+MV-GLR (GMF)                                 15.0                    30.0                     8.8       35.1        9.0                56.5                                  261.2                    7.2
+NEWMA                                       103.6                   210.7                    28.8      209.3       54.9               158.2                                  206.4                   53.9
+NP-CUSUM (adaptive)                          80.4                   121.7                    94.3      134.0       69.6                96.5                                  322.4                  138.5
+NUNC-Local                                  147.6                   245.4                    51.7      192.9       89.3               156.9                                  203.8                   88.4
+Shewhart                                    153.7                   102.2                   353.0      157.7       62.2               101.8                                    NaN                    8.4
+Shiryaev-Roberts                             12.3                    34.5                     6.9       31.6        9.0                51.1                                  247.4                   14.1
+scenario             5-dim, shift +1 in 1 channel  AR(1) rho=0.7, mean +1  Poisson 20->26 (log1p)  mean +0.5  mean +1.0  ramp 0->2 over 200  shape (Gauss->bimodal, same mean/var)  variance x2 (sd 1->2)
+method                                                                                                                                                                                                   
+Binary-CUSUM                                 0.00                    0.00                    0.00       0.00       0.00                0.00                                   0.94                   0.00
+CUSUM                                        0.00                    0.00                    0.00       0.00       0.00                0.00                                   0.46                   0.00
+CUSUM-Poisson                                 NaN                     NaN                    0.00        NaN        NaN                 NaN                                    NaN                    NaN
+EWMA                                         0.00                    0.00                    0.00       0.00       0.00                0.00                                   0.59                   0.00
+GLR-CUSUM                                    0.00                    0.00                    0.00       0.00       0.00                0.00                                   0.78                   0.00
+Kernel-CUSUM                                 0.00                    0.00                    0.00       0.01       0.00                0.00                                   0.02                   0.00
+MV-GLR (GMF)                                 0.00                    0.00                    0.00       0.00       0.00                0.00                                   0.77                   0.00
+NEWMA                                        0.27                    0.21                    0.07       0.29       0.11                0.22                                   0.21                   0.01
+NP-CUSUM (adaptive)                          0.00                    0.00                    0.00       0.00       0.00                0.00                                   0.08                   0.00
+NUNC-Local                                   0.24                    0.60                    0.04       0.26       0.25                0.61                                   0.09                   0.01
+Shewhart                                     0.00                    0.01                    0.95       0.05       0.00                0.00                                   1.00                   0.00
+Shiryaev-Roberts                             0.00                    0.00                    0.00       0.00       0.00                0.00                                   0.34                   0.00

@@ -1,0 +1,57 @@
+{
+  "seed": 531203,
+  "threshold": 5.0,
+  "delta": 0.75,
+  "gaussian_KL": 0.28125,
+  "note": "Condition on no false alarm before gamma. This is not an empirical WADD theorem.",
+  "rows": [
+    {
+      "change_start": 1,
+      "total_trials": 3200,
+      "surviving_trials": 3200,
+      "pre_alarm_count": 0,
+      "survival_fraction": 1.0,
+      "conditional_delay_mean": 16.3275,
+      "conditional_delay_ci_low": 16.008868487006996,
+      "conditional_delay_ci_high": 16.646131512993005,
+      "conditional_delay_median": 14.0,
+      "conditional_delay_p90": 29.0
+    },
+    {
+      "change_start": 26,
+      "total_trials": 3200,
+      "surviving_trials": 3164,
+      "pre_alarm_count": 36,
+      "survival_fraction": 0.98875,
+      "conditional_delay_mean": 15.073324905183313,
+      "conditional_delay_ci_low": 14.730181576146535,
+      "conditional_delay_ci_high": 15.41646823422009,
+      "conditional_delay_median": 13.0,
+      "conditional_delay_p90": 27.0
+    },
+    {
+      "change_start": 76,
+      "total_trials": 3200,
+      "surviving_trials": 3032,
+      "pre_alarm_count": 168,
+      "survival_fraction": 0.9475,
+      "conditional_delay_mean": 14.367084432717679,
+      "conditional_delay_ci_low": 14.044255673522825,
+      "conditional_delay_ci_high": 14.689913191912533,
+      "conditional_delay_median": 12.0,
+      "conditional_delay_p90": 26.0
+    },
+    {
+      "change_start": 151,
+      "total_trials": 3200,
+      "surviving_trials": 2856,
+      "pre_alarm_count": 344,
+      "survival_fraction": 0.8925,
+      "conditional_delay_mean": 15.054621848739496,
+      "conditional_delay_ci_low": 14.700909753173924,
+      "conditional_delay_ci_high": 15.408333944305067,
+      "conditional_delay_median": 13.0,
+      "conditional_delay_p90": 28.0
+    }
+  ]
+}

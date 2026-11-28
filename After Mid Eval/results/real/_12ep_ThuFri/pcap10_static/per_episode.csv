@@ -1,0 +1,865 @@
+day,label,flows,detected,delay_bins,delay_s,method,target_fa,calib
+Thursday,Infiltration,16,True,33.0,330.0,Shewhart,0.5,oracle-test
+Thursday,Infiltration,18,True,7.0,70.0,Shewhart,0.5,oracle-test
+Thursday,Web-Brute Force,1507,False,,,Shewhart,0.5,oracle-test
+Thursday,Web-Sql Injection,21,False,,,Shewhart,0.5,oracle-test
+Thursday,Web-XSS,652,False,,,Shewhart,0.5,oracle-test
+Friday,Bot,1964,False,,,Shewhart,0.5,oracle-test
+Friday,DDoS,128027,False,,,Shewhart,0.5,oracle-test
+Friday,PortScan,227,False,,,Shewhart,0.5,oracle-test
+Friday,PortScan,138,False,,,Shewhart,0.5,oracle-test
+Friday,PortScan,138493,True,4.0,40.0,Shewhart,0.5,oracle-test
+Friday,PortScan,11038,True,0.0,0.0,Shewhart,0.5,oracle-test
+Friday,PortScan,9025,True,6.0,60.0,Shewhart,0.5,oracle-test
+Thursday,Infiltration,16,True,33.0,330.0,Shewhart,0.5,monday
+Thursday,Infiltration,18,True,7.0,70.0,Shewhart,0.5,monday
+Thursday,Web-Brute Force,1507,False,,,Shewhart,0.5,monday
+Thursday,Web-Sql Injection,21,False,,,Shewhart,0.5,monday
+Thursday,Web-XSS,652,False,,,Shewhart,0.5,monday
+Friday,Bot,1964,False,,,Shewhart,0.5,monday
+Friday,DDoS,128027,False,,,Shewhart,0.5,monday
+Friday,PortScan,227,False,,,Shewhart,0.5,monday
+Friday,PortScan,138,False,,,Shewhart,0.5,monday
+Friday,PortScan,138493,True,4.0,40.0,Shewhart,0.5,monday
+Friday,PortScan,11038,True,0.0,0.0,Shewhart,0.5,monday
+Friday,PortScan,9025,True,6.0,60.0,Shewhart,0.5,monday
+Thursday,Infiltration,16,True,33.0,330.0,Shewhart,1.0,oracle-test
+Thursday,Infiltration,18,True,7.0,70.0,Shewhart,1.0,oracle-test
+Thursday,Web-Brute Force,1507,False,,,Shewhart,1.0,oracle-test
+Thursday,Web-Sql Injection,21,False,,,Shewhart,1.0,oracle-test
+Thursday,Web-XSS,652,False,,,Shewhart,1.0,oracle-test
+Friday,Bot,1964,False,,,Shewhart,1.0,oracle-test
+Friday,DDoS,128027,False,,,Shewhart,1.0,oracle-test
+Friday,PortScan,227,False,,,Shewhart,1.0,oracle-test
+Friday,PortScan,138,False,,,Shewhart,1.0,oracle-test
+Friday,PortScan,138493,True,4.0,40.0,Shewhart,1.0,oracle-test
+Friday,PortScan,11038,True,0.0,0.0,Shewhart,1.0,oracle-test
+Friday,PortScan,9025,True,6.0,60.0,Shewhart,1.0,oracle-test
+Thursday,Infiltration,16,True,33.0,330.0,Shewhart,1.0,monday
+Thursday,Infiltration,18,True,7.0,70.0,Shewhart,1.0,monday
+Thursday,Web-Brute Force,1507,False,,,Shewhart,1.0,monday
+Thursday,Web-Sql Injection,21,False,,,Shewhart,1.0,monday
+Thursday,Web-XSS,652,False,,,Shewhart,1.0,monday
+Friday,Bot,1964,True,439.0,4390.0,Shewhart,1.0,monday
+Friday,DDoS,128027,False,,,Shewhart,1.0,monday
+Friday,PortScan,227,False,,,Shewhart,1.0,monday
+Friday,PortScan,138,True,0.0,0.0,Shewhart,1.0,monday
+Friday,PortScan,138493,True,4.0,40.0,Shewhart,1.0,monday
+Friday,PortScan,11038,True,0.0,0.0,Shewhart,1.0,monday
+Friday,PortScan,9025,True,6.0,60.0,Shewhart,1.0,monday
+Thursday,Infiltration,16,True,33.0,330.0,Shewhart,2.0,oracle-test
+Thursday,Infiltration,18,True,7.0,70.0,Shewhart,2.0,oracle-test
+Thursday,Web-Brute Force,1507,False,,,Shewhart,2.0,oracle-test
+Thursday,Web-Sql Injection,21,False,,,Shewhart,2.0,oracle-test
+Thursday,Web-XSS,652,False,,,Shewhart,2.0,oracle-test
+Friday,Bot,1964,False,,,Shewhart,2.0,oracle-test
+Friday,DDoS,128027,False,,,Shewhart,2.0,oracle-test
+Friday,PortScan,227,False,,,Shewhart,2.0,oracle-test
+Friday,PortScan,138,False,,,Shewhart,2.0,oracle-test
+Friday,PortScan,138493,True,4.0,40.0,Shewhart,2.0,oracle-test
+Friday,PortScan,11038,True,0.0,0.0,Shewhart,2.0,oracle-test
+Friday,PortScan,9025,True,6.0,60.0,Shewhart,2.0,oracle-test
+Thursday,Infiltration,16,True,33.0,330.0,Shewhart,2.0,monday
+Thursday,Infiltration,18,True,7.0,70.0,Shewhart,2.0,monday
+Thursday,Web-Brute Force,1507,True,251.0,2510.0,Shewhart,2.0,monday
+Thursday,Web-Sql Injection,21,False,,,Shewhart,2.0,monday
+Thursday,Web-XSS,652,False,,,Shewhart,2.0,monday
+Friday,Bot,1964,True,439.0,4390.0,Shewhart,2.0,monday
+Friday,DDoS,128027,False,,,Shewhart,2.0,monday
+Friday,PortScan,227,False,,,Shewhart,2.0,monday
+Friday,PortScan,138,True,0.0,0.0,Shewhart,2.0,monday
+Friday,PortScan,138493,True,4.0,40.0,Shewhart,2.0,monday
+Friday,PortScan,11038,True,0.0,0.0,Shewhart,2.0,monday
+Friday,PortScan,9025,True,6.0,60.0,Shewhart,2.0,monday
+Thursday,Infiltration,16,False,,,CUSUM,0.5,oracle-test
+Thursday,Infiltration,18,True,152.0,1520.0,CUSUM,0.5,oracle-test
+Thursday,Web-Brute Force,1507,True,31.0,310.0,CUSUM,0.5,oracle-test
+Thursday,Web-Sql Injection,21,False,,,CUSUM,0.5,oracle-test
+Thursday,Web-XSS,652,False,,,CUSUM,0.5,oracle-test
+Friday,Bot,1964,True,843.0,8430.0,CUSUM,0.5,oracle-test
+Friday,DDoS,128027,True,46.0,460.0,CUSUM,0.5,oracle-test
+Friday,PortScan,227,False,,,CUSUM,0.5,oracle-test
+Friday,PortScan,138,False,,,CUSUM,0.5,oracle-test
+Friday,PortScan,138493,False,,,CUSUM,0.5,oracle-test
+Friday,PortScan,11038,False,,,CUSUM,0.5,oracle-test
+Friday,PortScan,9025,False,,,CUSUM,0.5,oracle-test
+Thursday,Infiltration,16,False,,,CUSUM,0.5,monday
+Thursday,Infiltration,18,True,94.0,940.0,CUSUM,0.5,monday
+Thursday,Web-Brute Force,1507,True,4.0,40.0,CUSUM,0.5,monday
+Thursday,Web-Sql Injection,21,False,,,CUSUM,0.5,monday
+Thursday,Web-XSS,652,False,,,CUSUM,0.5,monday
+Friday,Bot,1964,True,767.0,7670.0,CUSUM,0.5,monday
+Friday,DDoS,128027,True,28.0,280.0,CUSUM,0.5,monday
+Friday,PortScan,227,False,,,CUSUM,0.5,monday
+Friday,PortScan,138,False,,,CUSUM,0.5,monday
+Friday,PortScan,138493,True,20.0,200.0,CUSUM,0.5,monday
+Friday,PortScan,11038,True,7.0,70.0,CUSUM,0.5,monday
+Friday,PortScan,9025,False,,,CUSUM,0.5,monday
+Thursday,Infiltration,16,False,,,CUSUM,1.0,oracle-test
+Thursday,Infiltration,18,True,134.0,1340.0,CUSUM,1.0,oracle-test
+Thursday,Web-Brute Force,1507,True,21.0,210.0,CUSUM,1.0,oracle-test
+Thursday,Web-Sql Injection,21,False,,,CUSUM,1.0,oracle-test
+Thursday,Web-XSS,652,False,,,CUSUM,1.0,oracle-test
+Friday,Bot,1964,True,823.0,8230.0,CUSUM,1.0,oracle-test
+Friday,DDoS,128027,True,40.0,400.0,CUSUM,1.0,oracle-test
+Friday,PortScan,227,False,,,CUSUM,1.0,oracle-test
+Friday,PortScan,138,False,,,CUSUM,1.0,oracle-test
+Friday,PortScan,138493,True,27.0,270.0,CUSUM,1.0,oracle-test
+Friday,PortScan,11038,False,,,CUSUM,1.0,oracle-test
+Friday,PortScan,9025,False,,,CUSUM,1.0,oracle-test
+Thursday,Infiltration,16,False,,,CUSUM,1.0,monday
+Thursday,Infiltration,18,True,94.0,940.0,CUSUM,1.0,monday
+Thursday,Web-Brute Force,1507,True,4.0,40.0,CUSUM,1.0,monday
+Thursday,Web-Sql Injection,21,False,,,CUSUM,1.0,monday
+Thursday,Web-XSS,652,False,,,CUSUM,1.0,monday
+Friday,Bot,1964,True,767.0,7670.0,CUSUM,1.0,monday
+Friday,DDoS,128027,True,28.0,280.0,CUSUM,1.0,monday
+Friday,PortScan,227,False,,,CUSUM,1.0,monday
+Friday,PortScan,138,False,,,CUSUM,1.0,monday
+Friday,PortScan,138493,True,20.0,200.0,CUSUM,1.0,monday
+Friday,PortScan,11038,True,7.0,70.0,CUSUM,1.0,monday
+Friday,PortScan,9025,False,,,CUSUM,1.0,monday
+Thursday,Infiltration,16,False,,,CUSUM,2.0,oracle-test
+Thursday,Infiltration,18,True,64.0,640.0,CUSUM,2.0,oracle-test
+Thursday,Web-Brute Force,1507,True,0.0,0.0,CUSUM,2.0,oracle-test
+Thursday,Web-Sql Injection,21,False,,,CUSUM,2.0,oracle-test
+Thursday,Web-XSS,652,False,,,CUSUM,2.0,oracle-test
+Friday,Bot,1964,True,582.0,5820.0,CUSUM,2.0,oracle-test
+Friday,DDoS,128027,True,22.0,220.0,CUSUM,2.0,oracle-test
+Friday,PortScan,227,False,,,CUSUM,2.0,oracle-test
+Friday,PortScan,138,False,,,CUSUM,2.0,oracle-test
+Friday,PortScan,138493,True,4.0,40.0,CUSUM,2.0,oracle-test
+Friday,PortScan,11038,False,,,CUSUM,2.0,oracle-test
+Friday,PortScan,9025,True,10.0,100.0,CUSUM,2.0,oracle-test
+Thursday,Infiltration,16,False,,,CUSUM,2.0,monday
+Thursday,Infiltration,18,True,94.0,940.0,CUSUM,2.0,monday
+Thursday,Web-Brute Force,1507,True,4.0,40.0,CUSUM,2.0,monday
+Thursday,Web-Sql Injection,21,False,,,CUSUM,2.0,monday
+Thursday,Web-XSS,652,False,,,CUSUM,2.0,monday
+Friday,Bot,1964,True,767.0,7670.0,CUSUM,2.0,monday
+Friday,DDoS,128027,True,28.0,280.0,CUSUM,2.0,monday
+Friday,PortScan,227,False,,,CUSUM,2.0,monday
+Friday,PortScan,138,False,,,CUSUM,2.0,monday
+Friday,PortScan,138493,True,20.0,200.0,CUSUM,2.0,monday
+Friday,PortScan,11038,True,7.0,70.0,CUSUM,2.0,monday
+Friday,PortScan,9025,False,,,CUSUM,2.0,monday
+Thursday,Infiltration,16,False,,,CUSUM-Poisson,0.5,oracle-test
+Thursday,Infiltration,18,False,,,CUSUM-Poisson,0.5,oracle-test
+Thursday,Web-Brute Force,1507,True,12.0,120.0,CUSUM-Poisson,0.5,oracle-test
+Thursday,Web-Sql Injection,21,False,,,CUSUM-Poisson,0.5,oracle-test
+Thursday,Web-XSS,652,False,,,CUSUM-Poisson,0.5,oracle-test
+Friday,Bot,1964,False,,,CUSUM-Poisson,0.5,oracle-test
+Friday,DDoS,128027,False,,,CUSUM-Poisson,0.5,oracle-test
+Friday,PortScan,227,False,,,CUSUM-Poisson,0.5,oracle-test
+Friday,PortScan,138,False,,,CUSUM-Poisson,0.5,oracle-test
+Friday,PortScan,138493,False,,,CUSUM-Poisson,0.5,oracle-test
+Friday,PortScan,11038,False,,,CUSUM-Poisson,0.5,oracle-test
+Friday,PortScan,9025,False,,,CUSUM-Poisson,0.5,oracle-test
+Thursday,Infiltration,16,False,,,CUSUM-Poisson,0.5,monday
+Thursday,Infiltration,18,False,,,CUSUM-Poisson,0.5,monday
+Thursday,Web-Brute Force,1507,True,0.0,0.0,CUSUM-Poisson,0.5,monday
+Thursday,Web-Sql Injection,21,False,,,CUSUM-Poisson,0.5,monday
+Thursday,Web-XSS,652,False,,,CUSUM-Poisson,0.5,monday
+Friday,Bot,1964,True,79.0,790.0,CUSUM-Poisson,0.5,monday
+Friday,DDoS,128027,True,16.0,160.0,CUSUM-Poisson,0.5,monday
+Friday,PortScan,227,False,,,CUSUM-Poisson,0.5,monday
+Friday,PortScan,138,False,,,CUSUM-Poisson,0.5,monday
+Friday,PortScan,138493,False,,,CUSUM-Poisson,0.5,monday
+Friday,PortScan,11038,False,,,CUSUM-Poisson,0.5,monday
+Friday,PortScan,9025,False,,,CUSUM-Poisson,0.5,monday
+Thursday,Infiltration,16,False,,,CUSUM-Poisson,1.0,oracle-test
+Thursday,Infiltration,18,False,,,CUSUM-Poisson,1.0,oracle-test
+Thursday,Web-Brute Force,1507,True,0.0,0.0,CUSUM-Poisson,1.0,oracle-test
+Thursday,Web-Sql Injection,21,False,,,CUSUM-Poisson,1.0,oracle-test
+Thursday,Web-XSS,652,False,,,CUSUM-Poisson,1.0,oracle-test
+Friday,Bot,1964,False,,,CUSUM-Poisson,1.0,oracle-test
+Friday,DDoS,128027,True,106.0,1060.0,CUSUM-Poisson,1.0,oracle-test
+Friday,PortScan,227,False,,,CUSUM-Poisson,1.0,oracle-test
+Friday,PortScan,138,False,,,CUSUM-Poisson,1.0,oracle-test
+Friday,PortScan,138493,False,,,CUSUM-Poisson,1.0,oracle-test
+Friday,PortScan,11038,False,,,CUSUM-Poisson,1.0,oracle-test
+Friday,PortScan,9025,False,,,CUSUM-Poisson,1.0,oracle-test
+Thursday,Infiltration,16,False,,,CUSUM-Poisson,1.0,monday
+Thursday,Infiltration,18,True,182.0,1820.0,CUSUM-Poisson,1.0,monday
+Thursday,Web-Brute Force,1507,True,0.0,0.0,CUSUM-Poisson,1.0,monday
+Thursday,Web-Sql Injection,21,False,,,CUSUM-Poisson,1.0,monday
+Thursday,Web-XSS,652,True,125.0,1250.0,CUSUM-Poisson,1.0,monday
+Friday,Bot,1964,True,37.0,370.0,CUSUM-Poisson,1.0,monday
+Friday,DDoS,128027,True,7.0,70.0,CUSUM-Poisson,1.0,monday
+Friday,PortScan,227,False,,,CUSUM-Poisson,1.0,monday
+Friday,PortScan,138,False,,,CUSUM-Poisson,1.0,monday
+Friday,PortScan,138493,False,,,CUSUM-Poisson,1.0,monday
+Friday,PortScan,11038,False,,,CUSUM-Poisson,1.0,monday
+Friday,PortScan,9025,False,,,CUSUM-Poisson,1.0,monday
+Thursday,Infiltration,16,False,,,CUSUM-Poisson,2.0,oracle-test
+Thursday,Infiltration,18,False,,,CUSUM-Poisson,2.0,oracle-test
+Thursday,Web-Brute Force,1507,True,0.0,0.0,CUSUM-Poisson,2.0,oracle-test
+Thursday,Web-Sql Injection,21,False,,,CUSUM-Poisson,2.0,oracle-test
+Thursday,Web-XSS,652,False,,,CUSUM-Poisson,2.0,oracle-test
+Friday,Bot,1964,False,,,CUSUM-Poisson,2.0,oracle-test
+Friday,DDoS,128027,True,71.0,710.0,CUSUM-Poisson,2.0,oracle-test
+Friday,PortScan,227,False,,,CUSUM-Poisson,2.0,oracle-test
+Friday,PortScan,138,False,,,CUSUM-Poisson,2.0,oracle-test
+Friday,PortScan,138493,False,,,CUSUM-Poisson,2.0,oracle-test
+Friday,PortScan,11038,False,,,CUSUM-Poisson,2.0,oracle-test
+Friday,PortScan,9025,False,,,CUSUM-Poisson,2.0,oracle-test
+Thursday,Infiltration,16,True,116.0,1160.0,CUSUM-Poisson,2.0,monday
+Thursday,Infiltration,18,True,182.0,1820.0,CUSUM-Poisson,2.0,monday
+Thursday,Web-Brute Force,1507,True,0.0,0.0,CUSUM-Poisson,2.0,monday
+Thursday,Web-Sql Injection,21,False,,,CUSUM-Poisson,2.0,monday
+Thursday,Web-XSS,652,True,125.0,1250.0,CUSUM-Poisson,2.0,monday
+Friday,Bot,1964,True,0.0,0.0,CUSUM-Poisson,2.0,monday
+Friday,DDoS,128027,True,6.0,60.0,CUSUM-Poisson,2.0,monday
+Friday,PortScan,227,False,,,CUSUM-Poisson,2.0,monday
+Friday,PortScan,138,False,,,CUSUM-Poisson,2.0,monday
+Friday,PortScan,138493,False,,,CUSUM-Poisson,2.0,monday
+Friday,PortScan,11038,False,,,CUSUM-Poisson,2.0,monday
+Friday,PortScan,9025,False,,,CUSUM-Poisson,2.0,monday
+Thursday,Infiltration,16,False,,,GLR-CUSUM,0.5,oracle-test
+Thursday,Infiltration,18,True,94.0,940.0,GLR-CUSUM,0.5,oracle-test
+Thursday,Web-Brute Force,1507,True,18.0,180.0,GLR-CUSUM,0.5,oracle-test
+Thursday,Web-Sql Injection,21,False,,,GLR-CUSUM,0.5,oracle-test
+Thursday,Web-XSS,652,False,,,GLR-CUSUM,0.5,oracle-test
+Friday,Bot,1964,True,1014.0,10140.0,GLR-CUSUM,0.5,oracle-test
+Friday,DDoS,128027,True,18.0,180.0,GLR-CUSUM,0.5,oracle-test
+Friday,PortScan,227,False,,,GLR-CUSUM,0.5,oracle-test
+Friday,PortScan,138,False,,,GLR-CUSUM,0.5,oracle-test
+Friday,PortScan,138493,True,8.0,80.0,GLR-CUSUM,0.5,oracle-test
+Friday,PortScan,11038,True,11.0,110.0,GLR-CUSUM,0.5,oracle-test
+Friday,PortScan,9025,True,14.0,140.0,GLR-CUSUM,0.5,oracle-test
+Thursday,Infiltration,16,False,,,GLR-CUSUM,0.5,monday
+Thursday,Infiltration,18,True,38.0,380.0,GLR-CUSUM,0.5,monday
+Thursday,Web-Brute Force,1507,True,5.0,50.0,GLR-CUSUM,0.5,monday
+Thursday,Web-Sql Injection,21,False,,,GLR-CUSUM,0.5,monday
+Thursday,Web-XSS,652,False,,,GLR-CUSUM,0.5,monday
+Friday,Bot,1964,True,153.0,1530.0,GLR-CUSUM,0.5,monday
+Friday,DDoS,128027,True,11.0,110.0,GLR-CUSUM,0.5,monday
+Friday,PortScan,227,False,,,GLR-CUSUM,0.5,monday
+Friday,PortScan,138,False,,,GLR-CUSUM,0.5,monday
+Friday,PortScan,138493,True,6.0,60.0,GLR-CUSUM,0.5,monday
+Friday,PortScan,11038,True,4.0,40.0,GLR-CUSUM,0.5,monday
+Friday,PortScan,9025,True,9.0,90.0,GLR-CUSUM,0.5,monday
+Thursday,Infiltration,16,False,,,GLR-CUSUM,1.0,oracle-test
+Thursday,Infiltration,18,True,94.0,940.0,GLR-CUSUM,1.0,oracle-test
+Thursday,Web-Brute Force,1507,True,18.0,180.0,GLR-CUSUM,1.0,oracle-test
+Thursday,Web-Sql Injection,21,False,,,GLR-CUSUM,1.0,oracle-test
+Thursday,Web-XSS,652,False,,,GLR-CUSUM,1.0,oracle-test
+Friday,Bot,1964,True,1014.0,10140.0,GLR-CUSUM,1.0,oracle-test
+Friday,DDoS,128027,True,18.0,180.0,GLR-CUSUM,1.0,oracle-test
+Friday,PortScan,227,False,,,GLR-CUSUM,1.0,oracle-test
+Friday,PortScan,138,False,,,GLR-CUSUM,1.0,oracle-test
+Friday,PortScan,138493,True,8.0,80.0,GLR-CUSUM,1.0,oracle-test
+Friday,PortScan,11038,True,11.0,110.0,GLR-CUSUM,1.0,oracle-test
+Friday,PortScan,9025,True,14.0,140.0,GLR-CUSUM,1.0,oracle-test
+Thursday,Infiltration,16,False,,,GLR-CUSUM,1.0,monday
+Thursday,Infiltration,18,True,38.0,380.0,GLR-CUSUM,1.0,monday
+Thursday,Web-Brute Force,1507,True,3.0,30.0,GLR-CUSUM,1.0,monday
+Thursday,Web-Sql Injection,21,False,,,GLR-CUSUM,1.0,monday
+Thursday,Web-XSS,652,False,,,GLR-CUSUM,1.0,monday
+Friday,Bot,1964,True,151.0,1510.0,GLR-CUSUM,1.0,monday
+Friday,DDoS,128027,True,11.0,110.0,GLR-CUSUM,1.0,monday
+Friday,PortScan,227,False,,,GLR-CUSUM,1.0,monday
+Friday,PortScan,138,False,,,GLR-CUSUM,1.0,monday
+Friday,PortScan,138493,True,6.0,60.0,GLR-CUSUM,1.0,monday
+Friday,PortScan,11038,True,4.0,40.0,GLR-CUSUM,1.0,monday
+Friday,PortScan,9025,True,8.0,80.0,GLR-CUSUM,1.0,monday
+Thursday,Infiltration,16,False,,,GLR-CUSUM,2.0,oracle-test
+Thursday,Infiltration,18,True,39.0,390.0,GLR-CUSUM,2.0,oracle-test
+Thursday,Web-Brute Force,1507,True,1.0,10.0,GLR-CUSUM,2.0,oracle-test
+Thursday,Web-Sql Injection,21,False,,,GLR-CUSUM,2.0,oracle-test
+Thursday,Web-XSS,652,False,,,GLR-CUSUM,2.0,oracle-test
+Friday,Bot,1964,True,779.0,7790.0,GLR-CUSUM,2.0,oracle-test
+Friday,DDoS,128027,True,13.0,130.0,GLR-CUSUM,2.0,oracle-test
+Friday,PortScan,227,False,,,GLR-CUSUM,2.0,oracle-test
+Friday,PortScan,138,False,,,GLR-CUSUM,2.0,oracle-test
+Friday,PortScan,138493,True,6.0,60.0,GLR-CUSUM,2.0,oracle-test
+Friday,PortScan,11038,True,5.0,50.0,GLR-CUSUM,2.0,oracle-test
+Friday,PortScan,9025,True,10.0,100.0,GLR-CUSUM,2.0,oracle-test
+Thursday,Infiltration,16,False,,,GLR-CUSUM,2.0,monday
+Thursday,Infiltration,18,True,37.0,370.0,GLR-CUSUM,2.0,monday
+Thursday,Web-Brute Force,1507,True,0.0,0.0,GLR-CUSUM,2.0,monday
+Thursday,Web-Sql Injection,21,False,,,GLR-CUSUM,2.0,monday
+Thursday,Web-XSS,652,False,,,GLR-CUSUM,2.0,monday
+Friday,Bot,1964,True,28.0,280.0,GLR-CUSUM,2.0,monday
+Friday,DDoS,128027,True,9.0,90.0,GLR-CUSUM,2.0,monday
+Friday,PortScan,227,False,,,GLR-CUSUM,2.0,monday
+Friday,PortScan,138,False,,,GLR-CUSUM,2.0,monday
+Friday,PortScan,138493,True,5.0,50.0,GLR-CUSUM,2.0,monday
+Friday,PortScan,11038,True,3.0,30.0,GLR-CUSUM,2.0,monday
+Friday,PortScan,9025,True,8.0,80.0,GLR-CUSUM,2.0,monday
+Thursday,Infiltration,16,False,,,MV-GLR (GMF),0.5,oracle-test
+Thursday,Infiltration,18,True,35.0,350.0,MV-GLR (GMF),0.5,oracle-test
+Thursday,Web-Brute Force,1507,False,,,MV-GLR (GMF),0.5,oracle-test
+Thursday,Web-Sql Injection,21,False,,,MV-GLR (GMF),0.5,oracle-test
+Thursday,Web-XSS,652,False,,,MV-GLR (GMF),0.5,oracle-test
+Friday,Bot,1964,True,962.0,9620.0,MV-GLR (GMF),0.5,oracle-test
+Friday,DDoS,128027,True,18.0,180.0,MV-GLR (GMF),0.5,oracle-test
+Friday,PortScan,227,False,,,MV-GLR (GMF),0.5,oracle-test
+Friday,PortScan,138,False,,,MV-GLR (GMF),0.5,oracle-test
+Friday,PortScan,138493,True,5.0,50.0,MV-GLR (GMF),0.5,oracle-test
+Friday,PortScan,11038,True,1.0,10.0,MV-GLR (GMF),0.5,oracle-test
+Friday,PortScan,9025,True,10.0,100.0,MV-GLR (GMF),0.5,oracle-test
+Thursday,Infiltration,16,True,33.0,330.0,MV-GLR (GMF),0.5,monday
+Thursday,Infiltration,18,True,7.0,70.0,MV-GLR (GMF),0.5,monday
+Thursday,Web-Brute Force,1507,True,4.0,40.0,MV-GLR (GMF),0.5,monday
+Thursday,Web-Sql Injection,21,False,,,MV-GLR (GMF),0.5,monday
+Thursday,Web-XSS,652,False,,,MV-GLR (GMF),0.5,monday
+Friday,Bot,1964,True,743.0,7430.0,MV-GLR (GMF),0.5,monday
+Friday,DDoS,128027,True,10.0,100.0,MV-GLR (GMF),0.5,monday
+Friday,PortScan,227,False,,,MV-GLR (GMF),0.5,monday
+Friday,PortScan,138,False,,,MV-GLR (GMF),0.5,monday
+Friday,PortScan,138493,True,4.0,40.0,MV-GLR (GMF),0.5,monday
+Friday,PortScan,11038,True,0.0,0.0,MV-GLR (GMF),0.5,monday
+Friday,PortScan,9025,True,7.0,70.0,MV-GLR (GMF),0.5,monday
+Thursday,Infiltration,16,False,,,MV-GLR (GMF),1.0,oracle-test
+Thursday,Infiltration,18,True,35.0,350.0,MV-GLR (GMF),1.0,oracle-test
+Thursday,Web-Brute Force,1507,False,,,MV-GLR (GMF),1.0,oracle-test
+Thursday,Web-Sql Injection,21,False,,,MV-GLR (GMF),1.0,oracle-test
+Thursday,Web-XSS,652,False,,,MV-GLR (GMF),1.0,oracle-test
+Friday,Bot,1964,True,873.0,8730.0,MV-GLR (GMF),1.0,oracle-test
+Friday,DDoS,128027,True,14.0,140.0,MV-GLR (GMF),1.0,oracle-test
+Friday,PortScan,227,False,,,MV-GLR (GMF),1.0,oracle-test
+Friday,PortScan,138,False,,,MV-GLR (GMF),1.0,oracle-test
+Friday,PortScan,138493,True,4.0,40.0,MV-GLR (GMF),1.0,oracle-test
+Friday,PortScan,11038,True,1.0,10.0,MV-GLR (GMF),1.0,oracle-test
+Friday,PortScan,9025,True,8.0,80.0,MV-GLR (GMF),1.0,oracle-test
+Thursday,Infiltration,16,True,33.0,330.0,MV-GLR (GMF),1.0,monday
+Thursday,Infiltration,18,True,7.0,70.0,MV-GLR (GMF),1.0,monday
+Thursday,Web-Brute Force,1507,True,3.0,30.0,MV-GLR (GMF),1.0,monday
+Thursday,Web-Sql Injection,21,False,,,MV-GLR (GMF),1.0,monday
+Thursday,Web-XSS,652,False,,,MV-GLR (GMF),1.0,monday
+Friday,Bot,1964,True,742.0,7420.0,MV-GLR (GMF),1.0,monday
+Friday,DDoS,128027,True,9.0,90.0,MV-GLR (GMF),1.0,monday
+Friday,PortScan,227,False,,,MV-GLR (GMF),1.0,monday
+Friday,PortScan,138,False,,,MV-GLR (GMF),1.0,monday
+Friday,PortScan,138493,True,4.0,40.0,MV-GLR (GMF),1.0,monday
+Friday,PortScan,11038,True,0.0,0.0,MV-GLR (GMF),1.0,monday
+Friday,PortScan,9025,True,7.0,70.0,MV-GLR (GMF),1.0,monday
+Thursday,Infiltration,16,True,33.0,330.0,MV-GLR (GMF),2.0,oracle-test
+Thursday,Infiltration,18,True,29.0,290.0,MV-GLR (GMF),2.0,oracle-test
+Thursday,Web-Brute Force,1507,True,17.0,170.0,MV-GLR (GMF),2.0,oracle-test
+Thursday,Web-Sql Injection,21,False,,,MV-GLR (GMF),2.0,oracle-test
+Thursday,Web-XSS,652,False,,,MV-GLR (GMF),2.0,oracle-test
+Friday,Bot,1964,True,753.0,7530.0,MV-GLR (GMF),2.0,oracle-test
+Friday,DDoS,128027,True,12.0,120.0,MV-GLR (GMF),2.0,oracle-test
+Friday,PortScan,227,False,,,MV-GLR (GMF),2.0,oracle-test
+Friday,PortScan,138,False,,,MV-GLR (GMF),2.0,oracle-test
+Friday,PortScan,138493,True,4.0,40.0,MV-GLR (GMF),2.0,oracle-test
+Friday,PortScan,11038,True,1.0,10.0,MV-GLR (GMF),2.0,oracle-test
+Friday,PortScan,9025,True,8.0,80.0,MV-GLR (GMF),2.0,oracle-test
+Thursday,Infiltration,16,True,33.0,330.0,MV-GLR (GMF),2.0,monday
+Thursday,Infiltration,18,True,7.0,70.0,MV-GLR (GMF),2.0,monday
+Thursday,Web-Brute Force,1507,True,0.0,0.0,MV-GLR (GMF),2.0,monday
+Thursday,Web-Sql Injection,21,False,,,MV-GLR (GMF),2.0,monday
+Thursday,Web-XSS,652,False,,,MV-GLR (GMF),2.0,monday
+Friday,Bot,1964,True,405.0,4050.0,MV-GLR (GMF),2.0,monday
+Friday,DDoS,128027,True,9.0,90.0,MV-GLR (GMF),2.0,monday
+Friday,PortScan,227,False,,,MV-GLR (GMF),2.0,monday
+Friday,PortScan,138,False,,,MV-GLR (GMF),2.0,monday
+Friday,PortScan,138493,True,4.0,40.0,MV-GLR (GMF),2.0,monday
+Friday,PortScan,11038,True,0.0,0.0,MV-GLR (GMF),2.0,monday
+Friday,PortScan,9025,True,7.0,70.0,MV-GLR (GMF),2.0,monday
+Thursday,Infiltration,16,False,,,Shiryaev-Roberts,0.5,oracle-test
+Thursday,Infiltration,18,True,152.0,1520.0,Shiryaev-Roberts,0.5,oracle-test
+Thursday,Web-Brute Force,1507,True,31.0,310.0,Shiryaev-Roberts,0.5,oracle-test
+Thursday,Web-Sql Injection,21,False,,,Shiryaev-Roberts,0.5,oracle-test
+Thursday,Web-XSS,652,False,,,Shiryaev-Roberts,0.5,oracle-test
+Friday,Bot,1964,True,842.0,8420.0,Shiryaev-Roberts,0.5,oracle-test
+Friday,DDoS,128027,True,46.0,460.0,Shiryaev-Roberts,0.5,oracle-test
+Friday,PortScan,227,False,,,Shiryaev-Roberts,0.5,oracle-test
+Friday,PortScan,138,False,,,Shiryaev-Roberts,0.5,oracle-test
+Friday,PortScan,138493,True,30.0,300.0,Shiryaev-Roberts,0.5,oracle-test
+Friday,PortScan,11038,False,,,Shiryaev-Roberts,0.5,oracle-test
+Friday,PortScan,9025,False,,,Shiryaev-Roberts,0.5,oracle-test
+Thursday,Infiltration,16,False,,,Shiryaev-Roberts,0.5,monday
+Thursday,Infiltration,18,True,94.0,940.0,Shiryaev-Roberts,0.5,monday
+Thursday,Web-Brute Force,1507,True,4.0,40.0,Shiryaev-Roberts,0.5,monday
+Thursday,Web-Sql Injection,21,False,,,Shiryaev-Roberts,0.5,monday
+Thursday,Web-XSS,652,False,,,Shiryaev-Roberts,0.5,monday
+Friday,Bot,1964,True,767.0,7670.0,Shiryaev-Roberts,0.5,monday
+Friday,DDoS,128027,True,28.0,280.0,Shiryaev-Roberts,0.5,monday
+Friday,PortScan,227,False,,,Shiryaev-Roberts,0.5,monday
+Friday,PortScan,138,False,,,Shiryaev-Roberts,0.5,monday
+Friday,PortScan,138493,True,20.0,200.0,Shiryaev-Roberts,0.5,monday
+Friday,PortScan,11038,True,7.0,70.0,Shiryaev-Roberts,0.5,monday
+Friday,PortScan,9025,False,,,Shiryaev-Roberts,0.5,monday
+Thursday,Infiltration,16,False,,,Shiryaev-Roberts,1.0,oracle-test
+Thursday,Infiltration,18,True,120.0,1200.0,Shiryaev-Roberts,1.0,oracle-test
+Thursday,Web-Brute Force,1507,True,21.0,210.0,Shiryaev-Roberts,1.0,oracle-test
+Thursday,Web-Sql Injection,21,False,,,Shiryaev-Roberts,1.0,oracle-test
+Thursday,Web-XSS,652,False,,,Shiryaev-Roberts,1.0,oracle-test
+Friday,Bot,1964,True,820.0,8200.0,Shiryaev-Roberts,1.0,oracle-test
+Friday,DDoS,128027,True,40.0,400.0,Shiryaev-Roberts,1.0,oracle-test
+Friday,PortScan,227,False,,,Shiryaev-Roberts,1.0,oracle-test
+Friday,PortScan,138,False,,,Shiryaev-Roberts,1.0,oracle-test
+Friday,PortScan,138493,True,27.0,270.0,Shiryaev-Roberts,1.0,oracle-test
+Friday,PortScan,11038,False,,,Shiryaev-Roberts,1.0,oracle-test
+Friday,PortScan,9025,False,,,Shiryaev-Roberts,1.0,oracle-test
+Thursday,Infiltration,16,False,,,Shiryaev-Roberts,1.0,monday
+Thursday,Infiltration,18,True,94.0,940.0,Shiryaev-Roberts,1.0,monday
+Thursday,Web-Brute Force,1507,True,4.0,40.0,Shiryaev-Roberts,1.0,monday
+Thursday,Web-Sql Injection,21,False,,,Shiryaev-Roberts,1.0,monday
+Thursday,Web-XSS,652,False,,,Shiryaev-Roberts,1.0,monday
+Friday,Bot,1964,True,767.0,7670.0,Shiryaev-Roberts,1.0,monday
+Friday,DDoS,128027,True,28.0,280.0,Shiryaev-Roberts,1.0,monday
+Friday,PortScan,227,False,,,Shiryaev-Roberts,1.0,monday
+Friday,PortScan,138,False,,,Shiryaev-Roberts,1.0,monday
+Friday,PortScan,138493,True,20.0,200.0,Shiryaev-Roberts,1.0,monday
+Friday,PortScan,11038,True,7.0,70.0,Shiryaev-Roberts,1.0,monday
+Friday,PortScan,9025,False,,,Shiryaev-Roberts,1.0,monday
+Thursday,Infiltration,16,False,,,Shiryaev-Roberts,2.0,oracle-test
+Thursday,Infiltration,18,True,76.0,760.0,Shiryaev-Roberts,2.0,oracle-test
+Thursday,Web-Brute Force,1507,True,0.0,0.0,Shiryaev-Roberts,2.0,oracle-test
+Thursday,Web-Sql Injection,21,False,,,Shiryaev-Roberts,2.0,oracle-test
+Thursday,Web-XSS,652,False,,,Shiryaev-Roberts,2.0,oracle-test
+Friday,Bot,1964,True,757.0,7570.0,Shiryaev-Roberts,2.0,oracle-test
+Friday,DDoS,128027,True,25.0,250.0,Shiryaev-Roberts,2.0,oracle-test
+Friday,PortScan,227,False,,,Shiryaev-Roberts,2.0,oracle-test
+Friday,PortScan,138,False,,,Shiryaev-Roberts,2.0,oracle-test
+Friday,PortScan,138493,True,19.0,190.0,Shiryaev-Roberts,2.0,oracle-test
+Friday,PortScan,11038,True,3.0,30.0,Shiryaev-Roberts,2.0,oracle-test
+Friday,PortScan,9025,False,,,Shiryaev-Roberts,2.0,oracle-test
+Thursday,Infiltration,16,False,,,Shiryaev-Roberts,2.0,monday
+Thursday,Infiltration,18,True,94.0,940.0,Shiryaev-Roberts,2.0,monday
+Thursday,Web-Brute Force,1507,True,4.0,40.0,Shiryaev-Roberts,2.0,monday
+Thursday,Web-Sql Injection,21,False,,,Shiryaev-Roberts,2.0,monday
+Thursday,Web-XSS,652,False,,,Shiryaev-Roberts,2.0,monday
+Friday,Bot,1964,True,767.0,7670.0,Shiryaev-Roberts,2.0,monday
+Friday,DDoS,128027,True,28.0,280.0,Shiryaev-Roberts,2.0,monday
+Friday,PortScan,227,False,,,Shiryaev-Roberts,2.0,monday
+Friday,PortScan,138,False,,,Shiryaev-Roberts,2.0,monday
+Friday,PortScan,138493,True,20.0,200.0,Shiryaev-Roberts,2.0,monday
+Friday,PortScan,11038,True,7.0,70.0,Shiryaev-Roberts,2.0,monday
+Friday,PortScan,9025,False,,,Shiryaev-Roberts,2.0,monday
+Thursday,Infiltration,16,False,,,NP-CUSUM (adaptive),0.5,oracle-test
+Thursday,Infiltration,18,True,205.0,2050.0,NP-CUSUM (adaptive),0.5,oracle-test
+Thursday,Web-Brute Force,1507,True,14.0,140.0,NP-CUSUM (adaptive),0.5,oracle-test
+Thursday,Web-Sql Injection,21,False,,,NP-CUSUM (adaptive),0.5,oracle-test
+Thursday,Web-XSS,652,False,,,NP-CUSUM (adaptive),0.5,oracle-test
+Friday,Bot,1964,True,49.0,490.0,NP-CUSUM (adaptive),0.5,oracle-test
+Friday,DDoS,128027,True,50.0,500.0,NP-CUSUM (adaptive),0.5,oracle-test
+Friday,PortScan,227,False,,,NP-CUSUM (adaptive),0.5,oracle-test
+Friday,PortScan,138,False,,,NP-CUSUM (adaptive),0.5,oracle-test
+Friday,PortScan,138493,False,,,NP-CUSUM (adaptive),0.5,oracle-test
+Friday,PortScan,11038,False,,,NP-CUSUM (adaptive),0.5,oracle-test
+Friday,PortScan,9025,False,,,NP-CUSUM (adaptive),0.5,oracle-test
+Thursday,Infiltration,16,True,100.0,1000.0,NP-CUSUM (adaptive),0.5,monday
+Thursday,Infiltration,18,False,,,NP-CUSUM (adaptive),0.5,monday
+Thursday,Web-Brute Force,1507,False,,,NP-CUSUM (adaptive),0.5,monday
+Thursday,Web-Sql Injection,21,False,,,NP-CUSUM (adaptive),0.5,monday
+Thursday,Web-XSS,652,False,,,NP-CUSUM (adaptive),0.5,monday
+Friday,Bot,1964,False,,,NP-CUSUM (adaptive),0.5,monday
+Friday,DDoS,128027,False,,,NP-CUSUM (adaptive),0.5,monday
+Friday,PortScan,227,False,,,NP-CUSUM (adaptive),0.5,monday
+Friday,PortScan,138,False,,,NP-CUSUM (adaptive),0.5,monday
+Friday,PortScan,138493,False,,,NP-CUSUM (adaptive),0.5,monday
+Friday,PortScan,11038,False,,,NP-CUSUM (adaptive),0.5,monday
+Friday,PortScan,9025,True,18.0,180.0,NP-CUSUM (adaptive),0.5,monday
+Thursday,Infiltration,16,False,,,NP-CUSUM (adaptive),1.0,oracle-test
+Thursday,Infiltration,18,True,40.0,400.0,NP-CUSUM (adaptive),1.0,oracle-test
+Thursday,Web-Brute Force,1507,True,180.0,1800.0,NP-CUSUM (adaptive),1.0,oracle-test
+Thursday,Web-Sql Injection,21,False,,,NP-CUSUM (adaptive),1.0,oracle-test
+Thursday,Web-XSS,652,False,,,NP-CUSUM (adaptive),1.0,oracle-test
+Friday,Bot,1964,True,20.0,200.0,NP-CUSUM (adaptive),1.0,oracle-test
+Friday,DDoS,128027,True,70.0,700.0,NP-CUSUM (adaptive),1.0,oracle-test
+Friday,PortScan,227,False,,,NP-CUSUM (adaptive),1.0,oracle-test
+Friday,PortScan,138,False,,,NP-CUSUM (adaptive),1.0,oracle-test
+Friday,PortScan,138493,True,5.0,50.0,NP-CUSUM (adaptive),1.0,oracle-test
+Friday,PortScan,11038,False,,,NP-CUSUM (adaptive),1.0,oracle-test
+Friday,PortScan,9025,False,,,NP-CUSUM (adaptive),1.0,oracle-test
+Thursday,Infiltration,16,True,100.0,1000.0,NP-CUSUM (adaptive),1.0,monday
+Thursday,Infiltration,18,False,,,NP-CUSUM (adaptive),1.0,monday
+Thursday,Web-Brute Force,1507,False,,,NP-CUSUM (adaptive),1.0,monday
+Thursday,Web-Sql Injection,21,False,,,NP-CUSUM (adaptive),1.0,monday
+Thursday,Web-XSS,652,False,,,NP-CUSUM (adaptive),1.0,monday
+Friday,Bot,1964,False,,,NP-CUSUM (adaptive),1.0,monday
+Friday,DDoS,128027,False,,,NP-CUSUM (adaptive),1.0,monday
+Friday,PortScan,227,False,,,NP-CUSUM (adaptive),1.0,monday
+Friday,PortScan,138,False,,,NP-CUSUM (adaptive),1.0,monday
+Friday,PortScan,138493,False,,,NP-CUSUM (adaptive),1.0,monday
+Friday,PortScan,11038,False,,,NP-CUSUM (adaptive),1.0,monday
+Friday,PortScan,9025,True,18.0,180.0,NP-CUSUM (adaptive),1.0,monday
+Thursday,Infiltration,16,True,40.0,400.0,NP-CUSUM (adaptive),2.0,oracle-test
+Thursday,Infiltration,18,True,91.0,910.0,NP-CUSUM (adaptive),2.0,oracle-test
+Thursday,Web-Brute Force,1507,True,11.0,110.0,NP-CUSUM (adaptive),2.0,oracle-test
+Thursday,Web-Sql Injection,21,False,,,NP-CUSUM (adaptive),2.0,oracle-test
+Thursday,Web-XSS,652,False,,,NP-CUSUM (adaptive),2.0,oracle-test
+Friday,Bot,1964,True,15.0,150.0,NP-CUSUM (adaptive),2.0,oracle-test
+Friday,DDoS,128027,True,24.0,240.0,NP-CUSUM (adaptive),2.0,oracle-test
+Friday,PortScan,227,False,,,NP-CUSUM (adaptive),2.0,oracle-test
+Friday,PortScan,138,True,0.0,0.0,NP-CUSUM (adaptive),2.0,oracle-test
+Friday,PortScan,138493,True,24.0,240.0,NP-CUSUM (adaptive),2.0,oracle-test
+Friday,PortScan,11038,False,,,NP-CUSUM (adaptive),2.0,oracle-test
+Friday,PortScan,9025,True,36.0,360.0,NP-CUSUM (adaptive),2.0,oracle-test
+Thursday,Infiltration,16,True,100.0,1000.0,NP-CUSUM (adaptive),2.0,monday
+Thursday,Infiltration,18,False,,,NP-CUSUM (adaptive),2.0,monday
+Thursday,Web-Brute Force,1507,False,,,NP-CUSUM (adaptive),2.0,monday
+Thursday,Web-Sql Injection,21,False,,,NP-CUSUM (adaptive),2.0,monday
+Thursday,Web-XSS,652,False,,,NP-CUSUM (adaptive),2.0,monday
+Friday,Bot,1964,False,,,NP-CUSUM (adaptive),2.0,monday
+Friday,DDoS,128027,False,,,NP-CUSUM (adaptive),2.0,monday
+Friday,PortScan,227,False,,,NP-CUSUM (adaptive),2.0,monday
+Friday,PortScan,138,False,,,NP-CUSUM (adaptive),2.0,monday
+Friday,PortScan,138493,False,,,NP-CUSUM (adaptive),2.0,monday
+Friday,PortScan,11038,False,,,NP-CUSUM (adaptive),2.0,monday
+Friday,PortScan,9025,True,18.0,180.0,NP-CUSUM (adaptive),2.0,monday
+Thursday,Infiltration,16,False,,,Binary-CUSUM,0.5,oracle-test
+Thursday,Infiltration,18,False,,,Binary-CUSUM,0.5,oracle-test
+Thursday,Web-Brute Force,1507,False,,,Binary-CUSUM,0.5,oracle-test
+Thursday,Web-Sql Injection,21,False,,,Binary-CUSUM,0.5,oracle-test
+Thursday,Web-XSS,652,False,,,Binary-CUSUM,0.5,oracle-test
+Friday,Bot,1964,False,,,Binary-CUSUM,0.5,oracle-test
+Friday,DDoS,128027,True,79.0,790.0,Binary-CUSUM,0.5,oracle-test
+Friday,PortScan,227,False,,,Binary-CUSUM,0.5,oracle-test
+Friday,PortScan,138,False,,,Binary-CUSUM,0.5,oracle-test
+Friday,PortScan,138493,True,48.0,480.0,Binary-CUSUM,0.5,oracle-test
+Friday,PortScan,11038,False,,,Binary-CUSUM,0.5,oracle-test
+Friday,PortScan,9025,False,,,Binary-CUSUM,0.5,oracle-test
+Thursday,Infiltration,16,False,,,Binary-CUSUM,0.5,monday
+Thursday,Infiltration,18,False,,,Binary-CUSUM,0.5,monday
+Thursday,Web-Brute Force,1507,False,,,Binary-CUSUM,0.5,monday
+Thursday,Web-Sql Injection,21,False,,,Binary-CUSUM,0.5,monday
+Thursday,Web-XSS,652,False,,,Binary-CUSUM,0.5,monday
+Friday,Bot,1964,False,,,Binary-CUSUM,0.5,monday
+Friday,DDoS,128027,True,84.0,840.0,Binary-CUSUM,0.5,monday
+Friday,PortScan,227,False,,,Binary-CUSUM,0.5,monday
+Friday,PortScan,138,False,,,Binary-CUSUM,0.5,monday
+Friday,PortScan,138493,False,,,Binary-CUSUM,0.5,monday
+Friday,PortScan,11038,True,8.0,80.0,Binary-CUSUM,0.5,monday
+Friday,PortScan,9025,False,,,Binary-CUSUM,0.5,monday
+Thursday,Infiltration,16,False,,,Binary-CUSUM,1.0,oracle-test
+Thursday,Infiltration,18,False,,,Binary-CUSUM,1.0,oracle-test
+Thursday,Web-Brute Force,1507,False,,,Binary-CUSUM,1.0,oracle-test
+Thursday,Web-Sql Injection,21,False,,,Binary-CUSUM,1.0,oracle-test
+Thursday,Web-XSS,652,False,,,Binary-CUSUM,1.0,oracle-test
+Friday,Bot,1964,True,494.0,4940.0,Binary-CUSUM,1.0,oracle-test
+Friday,DDoS,128027,True,42.0,420.0,Binary-CUSUM,1.0,oracle-test
+Friday,PortScan,227,False,,,Binary-CUSUM,1.0,oracle-test
+Friday,PortScan,138,False,,,Binary-CUSUM,1.0,oracle-test
+Friday,PortScan,138493,True,22.0,220.0,Binary-CUSUM,1.0,oracle-test
+Friday,PortScan,11038,False,,,Binary-CUSUM,1.0,oracle-test
+Friday,PortScan,9025,False,,,Binary-CUSUM,1.0,oracle-test
+Thursday,Infiltration,16,False,,,Binary-CUSUM,1.0,monday
+Thursday,Infiltration,18,False,,,Binary-CUSUM,1.0,monday
+Thursday,Web-Brute Force,1507,False,,,Binary-CUSUM,1.0,monday
+Thursday,Web-Sql Injection,21,False,,,Binary-CUSUM,1.0,monday
+Thursday,Web-XSS,652,False,,,Binary-CUSUM,1.0,monday
+Friday,Bot,1964,False,,,Binary-CUSUM,1.0,monday
+Friday,DDoS,128027,True,84.0,840.0,Binary-CUSUM,1.0,monday
+Friday,PortScan,227,False,,,Binary-CUSUM,1.0,monday
+Friday,PortScan,138,False,,,Binary-CUSUM,1.0,monday
+Friday,PortScan,138493,False,,,Binary-CUSUM,1.0,monday
+Friday,PortScan,11038,True,8.0,80.0,Binary-CUSUM,1.0,monday
+Friday,PortScan,9025,False,,,Binary-CUSUM,1.0,monday
+Thursday,Infiltration,16,False,,,Binary-CUSUM,2.0,oracle-test
+Thursday,Infiltration,18,True,163.0,1630.0,Binary-CUSUM,2.0,oracle-test
+Thursday,Web-Brute Force,1507,True,17.0,170.0,Binary-CUSUM,2.0,oracle-test
+Thursday,Web-Sql Injection,21,False,,,Binary-CUSUM,2.0,oracle-test
+Thursday,Web-XSS,652,False,,,Binary-CUSUM,2.0,oracle-test
+Friday,Bot,1964,True,438.0,4380.0,Binary-CUSUM,2.0,oracle-test
+Friday,DDoS,128027,True,27.0,270.0,Binary-CUSUM,2.0,oracle-test
+Friday,PortScan,227,False,,,Binary-CUSUM,2.0,oracle-test
+Friday,PortScan,138,False,,,Binary-CUSUM,2.0,oracle-test
+Friday,PortScan,138493,True,24.0,240.0,Binary-CUSUM,2.0,oracle-test
+Friday,PortScan,11038,False,,,Binary-CUSUM,2.0,oracle-test
+Friday,PortScan,9025,False,,,Binary-CUSUM,2.0,oracle-test
+Thursday,Infiltration,16,False,,,Binary-CUSUM,2.0,monday
+Thursday,Infiltration,18,False,,,Binary-CUSUM,2.0,monday
+Thursday,Web-Brute Force,1507,False,,,Binary-CUSUM,2.0,monday
+Thursday,Web-Sql Injection,21,False,,,Binary-CUSUM,2.0,monday
+Thursday,Web-XSS,652,False,,,Binary-CUSUM,2.0,monday
+Friday,Bot,1964,False,,,Binary-CUSUM,2.0,monday
+Friday,DDoS,128027,True,84.0,840.0,Binary-CUSUM,2.0,monday
+Friday,PortScan,227,False,,,Binary-CUSUM,2.0,monday
+Friday,PortScan,138,False,,,Binary-CUSUM,2.0,monday
+Friday,PortScan,138493,False,,,Binary-CUSUM,2.0,monday
+Friday,PortScan,11038,True,8.0,80.0,Binary-CUSUM,2.0,monday
+Friday,PortScan,9025,False,,,Binary-CUSUM,2.0,monday
+Thursday,Infiltration,16,False,,,EWMA,0.5,oracle-test
+Thursday,Infiltration,18,True,207.0,2070.0,EWMA,0.5,oracle-test
+Thursday,Web-Brute Force,1507,False,,,EWMA,0.5,oracle-test
+Thursday,Web-Sql Injection,21,False,,,EWMA,0.5,oracle-test
+Thursday,Web-XSS,652,False,,,EWMA,0.5,oracle-test
+Friday,Bot,1964,False,,,EWMA,0.5,oracle-test
+Friday,DDoS,128027,True,22.0,220.0,EWMA,0.5,oracle-test
+Friday,PortScan,227,False,,,EWMA,0.5,oracle-test
+Friday,PortScan,138,False,,,EWMA,0.5,oracle-test
+Friday,PortScan,138493,True,9.0,90.0,EWMA,0.5,oracle-test
+Friday,PortScan,11038,True,12.0,120.0,EWMA,0.5,oracle-test
+Friday,PortScan,9025,True,15.0,150.0,EWMA,0.5,oracle-test
+Thursday,Infiltration,16,False,,,EWMA,0.5,monday
+Thursday,Infiltration,18,True,37.0,370.0,EWMA,0.5,monday
+Thursday,Web-Brute Force,1507,True,0.0,0.0,EWMA,0.5,monday
+Thursday,Web-Sql Injection,21,True,46.0,460.0,EWMA,0.5,monday
+Thursday,Web-XSS,652,False,,,EWMA,0.5,monday
+Friday,Bot,1964,True,750.0,7500.0,EWMA,0.5,monday
+Friday,DDoS,128027,True,13.0,130.0,EWMA,0.5,monday
+Friday,PortScan,227,False,,,EWMA,0.5,monday
+Friday,PortScan,138,False,,,EWMA,0.5,monday
+Friday,PortScan,138493,True,6.0,60.0,EWMA,0.5,monday
+Friday,PortScan,11038,True,4.0,40.0,EWMA,0.5,monday
+Friday,PortScan,9025,True,8.0,80.0,EWMA,0.5,monday
+Thursday,Infiltration,16,False,,,EWMA,1.0,oracle-test
+Thursday,Infiltration,18,True,38.0,380.0,EWMA,1.0,oracle-test
+Thursday,Web-Brute Force,1507,True,0.0,0.0,EWMA,1.0,oracle-test
+Thursday,Web-Sql Injection,21,False,,,EWMA,1.0,oracle-test
+Thursday,Web-XSS,652,False,,,EWMA,1.0,oracle-test
+Friday,Bot,1964,True,1013.0,10130.0,EWMA,1.0,oracle-test
+Friday,DDoS,128027,True,14.0,140.0,EWMA,1.0,oracle-test
+Friday,PortScan,227,False,,,EWMA,1.0,oracle-test
+Friday,PortScan,138,False,,,EWMA,1.0,oracle-test
+Friday,PortScan,138493,True,7.0,70.0,EWMA,1.0,oracle-test
+Friday,PortScan,11038,True,5.0,50.0,EWMA,1.0,oracle-test
+Friday,PortScan,9025,True,9.0,90.0,EWMA,1.0,oracle-test
+Thursday,Infiltration,16,False,,,EWMA,1.0,monday
+Thursday,Infiltration,18,True,37.0,370.0,EWMA,1.0,monday
+Thursday,Web-Brute Force,1507,True,0.0,0.0,EWMA,1.0,monday
+Thursday,Web-Sql Injection,21,True,44.0,440.0,EWMA,1.0,monday
+Thursday,Web-XSS,652,False,,,EWMA,1.0,monday
+Friday,Bot,1964,True,749.0,7490.0,EWMA,1.0,monday
+Friday,DDoS,128027,True,12.0,120.0,EWMA,1.0,monday
+Friday,PortScan,227,False,,,EWMA,1.0,monday
+Friday,PortScan,138,False,,,EWMA,1.0,monday
+Friday,PortScan,138493,True,6.0,60.0,EWMA,1.0,monday
+Friday,PortScan,11038,True,3.0,30.0,EWMA,1.0,monday
+Friday,PortScan,9025,True,8.0,80.0,EWMA,1.0,monday
+Thursday,Infiltration,16,False,,,EWMA,2.0,oracle-test
+Thursday,Infiltration,18,True,38.0,380.0,EWMA,2.0,oracle-test
+Thursday,Web-Brute Force,1507,True,0.0,0.0,EWMA,2.0,oracle-test
+Thursday,Web-Sql Injection,21,False,,,EWMA,2.0,oracle-test
+Thursday,Web-XSS,652,False,,,EWMA,2.0,oracle-test
+Friday,Bot,1964,True,1013.0,10130.0,EWMA,2.0,oracle-test
+Friday,DDoS,128027,True,14.0,140.0,EWMA,2.0,oracle-test
+Friday,PortScan,227,False,,,EWMA,2.0,oracle-test
+Friday,PortScan,138,False,,,EWMA,2.0,oracle-test
+Friday,PortScan,138493,True,7.0,70.0,EWMA,2.0,oracle-test
+Friday,PortScan,11038,True,5.0,50.0,EWMA,2.0,oracle-test
+Friday,PortScan,9025,True,9.0,90.0,EWMA,2.0,oracle-test
+Thursday,Infiltration,16,False,,,EWMA,2.0,monday
+Thursday,Infiltration,18,True,37.0,370.0,EWMA,2.0,monday
+Thursday,Web-Brute Force,1507,True,0.0,0.0,EWMA,2.0,monday
+Thursday,Web-Sql Injection,21,True,43.0,430.0,EWMA,2.0,monday
+Thursday,Web-XSS,652,False,,,EWMA,2.0,monday
+Friday,Bot,1964,True,156.0,1560.0,EWMA,2.0,monday
+Friday,DDoS,128027,True,11.0,110.0,EWMA,2.0,monday
+Friday,PortScan,227,False,,,EWMA,2.0,monday
+Friday,PortScan,138,False,,,EWMA,2.0,monday
+Friday,PortScan,138493,True,5.0,50.0,EWMA,2.0,monday
+Friday,PortScan,11038,True,3.0,30.0,EWMA,2.0,monday
+Friday,PortScan,9025,True,8.0,80.0,EWMA,2.0,monday
+Thursday,Infiltration,16,False,,,NEWMA,0.5,oracle-test
+Thursday,Infiltration,18,False,,,NEWMA,0.5,oracle-test
+Thursday,Web-Brute Force,1507,False,,,NEWMA,0.5,oracle-test
+Thursday,Web-Sql Injection,21,False,,,NEWMA,0.5,oracle-test
+Thursday,Web-XSS,652,False,,,NEWMA,0.5,oracle-test
+Friday,Bot,1964,False,,,NEWMA,0.5,oracle-test
+Friday,DDoS,128027,True,9.0,90.0,NEWMA,0.5,oracle-test
+Friday,PortScan,227,False,,,NEWMA,0.5,oracle-test
+Friday,PortScan,138,False,,,NEWMA,0.5,oracle-test
+Friday,PortScan,138493,True,8.0,80.0,NEWMA,0.5,oracle-test
+Friday,PortScan,11038,True,8.0,80.0,NEWMA,0.5,oracle-test
+Friday,PortScan,9025,False,,,NEWMA,0.5,oracle-test
+Thursday,Infiltration,16,True,31.0,310.0,NEWMA,0.5,monday
+Thursday,Infiltration,18,True,38.0,380.0,NEWMA,0.5,monday
+Thursday,Web-Brute Force,1507,True,3.0,30.0,NEWMA,0.5,monday
+Thursday,Web-Sql Injection,21,False,,,NEWMA,0.5,monday
+Thursday,Web-XSS,652,True,54.0,540.0,NEWMA,0.5,monday
+Friday,Bot,1964,True,369.0,3690.0,NEWMA,0.5,monday
+Friday,DDoS,128027,True,6.0,60.0,NEWMA,0.5,monday
+Friday,PortScan,227,False,,,NEWMA,0.5,monday
+Friday,PortScan,138,False,,,NEWMA,0.5,monday
+Friday,PortScan,138493,True,6.0,60.0,NEWMA,0.5,monday
+Friday,PortScan,11038,True,4.0,40.0,NEWMA,0.5,monday
+Friday,PortScan,9025,True,8.0,80.0,NEWMA,0.5,monday
+Thursday,Infiltration,16,False,,,NEWMA,1.0,oracle-test
+Thursday,Infiltration,18,False,,,NEWMA,1.0,oracle-test
+Thursday,Web-Brute Force,1507,False,,,NEWMA,1.0,oracle-test
+Thursday,Web-Sql Injection,21,False,,,NEWMA,1.0,oracle-test
+Thursday,Web-XSS,652,False,,,NEWMA,1.0,oracle-test
+Friday,Bot,1964,False,,,NEWMA,1.0,oracle-test
+Friday,DDoS,128027,True,9.0,90.0,NEWMA,1.0,oracle-test
+Friday,PortScan,227,False,,,NEWMA,1.0,oracle-test
+Friday,PortScan,138,False,,,NEWMA,1.0,oracle-test
+Friday,PortScan,138493,True,8.0,80.0,NEWMA,1.0,oracle-test
+Friday,PortScan,11038,True,8.0,80.0,NEWMA,1.0,oracle-test
+Friday,PortScan,9025,False,,,NEWMA,1.0,oracle-test
+Thursday,Infiltration,16,True,30.0,300.0,NEWMA,1.0,monday
+Thursday,Infiltration,18,True,38.0,380.0,NEWMA,1.0,monday
+Thursday,Web-Brute Force,1507,True,3.0,30.0,NEWMA,1.0,monday
+Thursday,Web-Sql Injection,21,False,,,NEWMA,1.0,monday
+Thursday,Web-XSS,652,True,53.0,530.0,NEWMA,1.0,monday
+Friday,Bot,1964,True,368.0,3680.0,NEWMA,1.0,monday
+Friday,DDoS,128027,True,6.0,60.0,NEWMA,1.0,monday
+Friday,PortScan,227,True,70.0,700.0,NEWMA,1.0,monday
+Friday,PortScan,138,False,,,NEWMA,1.0,monday
+Friday,PortScan,138493,True,6.0,60.0,NEWMA,1.0,monday
+Friday,PortScan,11038,True,4.0,40.0,NEWMA,1.0,monday
+Friday,PortScan,9025,True,8.0,80.0,NEWMA,1.0,monday
+Thursday,Infiltration,16,False,,,NEWMA,2.0,oracle-test
+Thursday,Infiltration,18,False,,,NEWMA,2.0,oracle-test
+Thursday,Web-Brute Force,1507,False,,,NEWMA,2.0,oracle-test
+Thursday,Web-Sql Injection,21,False,,,NEWMA,2.0,oracle-test
+Thursday,Web-XSS,652,False,,,NEWMA,2.0,oracle-test
+Friday,Bot,1964,False,,,NEWMA,2.0,oracle-test
+Friday,DDoS,128027,True,9.0,90.0,NEWMA,2.0,oracle-test
+Friday,PortScan,227,False,,,NEWMA,2.0,oracle-test
+Friday,PortScan,138,False,,,NEWMA,2.0,oracle-test
+Friday,PortScan,138493,True,8.0,80.0,NEWMA,2.0,oracle-test
+Friday,PortScan,11038,True,8.0,80.0,NEWMA,2.0,oracle-test
+Friday,PortScan,9025,False,,,NEWMA,2.0,oracle-test
+Thursday,Infiltration,16,True,30.0,300.0,NEWMA,2.0,monday
+Thursday,Infiltration,18,True,38.0,380.0,NEWMA,2.0,monday
+Thursday,Web-Brute Force,1507,True,3.0,30.0,NEWMA,2.0,monday
+Thursday,Web-Sql Injection,21,False,,,NEWMA,2.0,monday
+Thursday,Web-XSS,652,True,53.0,530.0,NEWMA,2.0,monday
+Friday,Bot,1964,True,368.0,3680.0,NEWMA,2.0,monday
+Friday,DDoS,128027,True,6.0,60.0,NEWMA,2.0,monday
+Friday,PortScan,227,True,70.0,700.0,NEWMA,2.0,monday
+Friday,PortScan,138,False,,,NEWMA,2.0,monday
+Friday,PortScan,138493,True,6.0,60.0,NEWMA,2.0,monday
+Friday,PortScan,11038,True,4.0,40.0,NEWMA,2.0,monday
+Friday,PortScan,9025,True,8.0,80.0,NEWMA,2.0,monday
+Thursday,Infiltration,16,False,,,Kernel-CUSUM,0.5,oracle-test
+Thursday,Infiltration,18,True,64.0,640.0,Kernel-CUSUM,0.5,oracle-test
+Thursday,Web-Brute Force,1507,False,,,Kernel-CUSUM,0.5,oracle-test
+Thursday,Web-Sql Injection,21,False,,,Kernel-CUSUM,0.5,oracle-test
+Thursday,Web-XSS,652,False,,,Kernel-CUSUM,0.5,oracle-test
+Friday,Bot,1964,True,838.0,8380.0,Kernel-CUSUM,0.5,oracle-test
+Friday,DDoS,128027,True,16.0,160.0,Kernel-CUSUM,0.5,oracle-test
+Friday,PortScan,227,False,,,Kernel-CUSUM,0.5,oracle-test
+Friday,PortScan,138,False,,,Kernel-CUSUM,0.5,oracle-test
+Friday,PortScan,138493,True,26.0,260.0,Kernel-CUSUM,0.5,oracle-test
+Friday,PortScan,11038,False,,,Kernel-CUSUM,0.5,oracle-test
+Friday,PortScan,9025,False,,,Kernel-CUSUM,0.5,oracle-test
+Thursday,Infiltration,16,False,,,Kernel-CUSUM,0.5,monday
+Thursday,Infiltration,18,True,168.0,1680.0,Kernel-CUSUM,0.5,monday
+Thursday,Web-Brute Force,1507,True,26.0,260.0,Kernel-CUSUM,0.5,monday
+Thursday,Web-Sql Injection,21,False,,,Kernel-CUSUM,0.5,monday
+Thursday,Web-XSS,652,False,,,Kernel-CUSUM,0.5,monday
+Friday,Bot,1964,True,756.0,7560.0,Kernel-CUSUM,0.5,monday
+Friday,DDoS,128027,True,2.0,20.0,Kernel-CUSUM,0.5,monday
+Friday,PortScan,227,False,,,Kernel-CUSUM,0.5,monday
+Friday,PortScan,138,False,,,Kernel-CUSUM,0.5,monday
+Friday,PortScan,138493,True,8.0,80.0,Kernel-CUSUM,0.5,monday
+Friday,PortScan,11038,False,,,Kernel-CUSUM,0.5,monday
+Friday,PortScan,9025,True,20.0,200.0,Kernel-CUSUM,0.5,monday
+Thursday,Infiltration,16,False,,,Kernel-CUSUM,1.0,oracle-test
+Thursday,Infiltration,18,False,,,Kernel-CUSUM,1.0,oracle-test
+Thursday,Web-Brute Force,1507,False,,,Kernel-CUSUM,1.0,oracle-test
+Thursday,Web-Sql Injection,21,False,,,Kernel-CUSUM,1.0,oracle-test
+Thursday,Web-XSS,652,True,56.0,560.0,Kernel-CUSUM,1.0,oracle-test
+Friday,Bot,1964,True,838.0,8380.0,Kernel-CUSUM,1.0,oracle-test
+Friday,DDoS,128027,True,12.0,120.0,Kernel-CUSUM,1.0,oracle-test
+Friday,PortScan,227,False,,,Kernel-CUSUM,1.0,oracle-test
+Friday,PortScan,138,False,,,Kernel-CUSUM,1.0,oracle-test
+Friday,PortScan,138493,False,,,Kernel-CUSUM,1.0,oracle-test
+Friday,PortScan,11038,False,,,Kernel-CUSUM,1.0,oracle-test
+Friday,PortScan,9025,True,30.0,300.0,Kernel-CUSUM,1.0,oracle-test
+Thursday,Infiltration,16,False,,,Kernel-CUSUM,1.0,monday
+Thursday,Infiltration,18,True,168.0,1680.0,Kernel-CUSUM,1.0,monday
+Thursday,Web-Brute Force,1507,True,26.0,260.0,Kernel-CUSUM,1.0,monday
+Thursday,Web-Sql Injection,21,False,,,Kernel-CUSUM,1.0,monday
+Thursday,Web-XSS,652,False,,,Kernel-CUSUM,1.0,monday
+Friday,Bot,1964,True,756.0,7560.0,Kernel-CUSUM,1.0,monday
+Friday,DDoS,128027,True,2.0,20.0,Kernel-CUSUM,1.0,monday
+Friday,PortScan,227,False,,,Kernel-CUSUM,1.0,monday
+Friday,PortScan,138,False,,,Kernel-CUSUM,1.0,monday
+Friday,PortScan,138493,True,8.0,80.0,Kernel-CUSUM,1.0,monday
+Friday,PortScan,11038,False,,,Kernel-CUSUM,1.0,monday
+Friday,PortScan,9025,True,20.0,200.0,Kernel-CUSUM,1.0,monday
+Thursday,Infiltration,16,False,,,Kernel-CUSUM,2.0,oracle-test
+Thursday,Infiltration,18,True,160.0,1600.0,Kernel-CUSUM,2.0,oracle-test
+Thursday,Web-Brute Force,1507,False,,,Kernel-CUSUM,2.0,oracle-test
+Thursday,Web-Sql Injection,21,False,,,Kernel-CUSUM,2.0,oracle-test
+Thursday,Web-XSS,652,True,54.0,540.0,Kernel-CUSUM,2.0,oracle-test
+Friday,Bot,1964,True,584.0,5840.0,Kernel-CUSUM,2.0,oracle-test
+Friday,DDoS,128027,True,10.0,100.0,Kernel-CUSUM,2.0,oracle-test
+Friday,PortScan,227,False,,,Kernel-CUSUM,2.0,oracle-test
+Friday,PortScan,138,False,,,Kernel-CUSUM,2.0,oracle-test
+Friday,PortScan,138493,True,26.0,260.0,Kernel-CUSUM,2.0,oracle-test
+Friday,PortScan,11038,False,,,Kernel-CUSUM,2.0,oracle-test
+Friday,PortScan,9025,True,20.0,200.0,Kernel-CUSUM,2.0,oracle-test
+Thursday,Infiltration,16,False,,,Kernel-CUSUM,2.0,monday
+Thursday,Infiltration,18,True,168.0,1680.0,Kernel-CUSUM,2.0,monday
+Thursday,Web-Brute Force,1507,True,26.0,260.0,Kernel-CUSUM,2.0,monday
+Thursday,Web-Sql Injection,21,False,,,Kernel-CUSUM,2.0,monday
+Thursday,Web-XSS,652,False,,,Kernel-CUSUM,2.0,monday
+Friday,Bot,1964,True,756.0,7560.0,Kernel-CUSUM,2.0,monday
+Friday,DDoS,128027,True,2.0,20.0,Kernel-CUSUM,2.0,monday
+Friday,PortScan,227,False,,,Kernel-CUSUM,2.0,monday
+Friday,PortScan,138,False,,,Kernel-CUSUM,2.0,monday
+Friday,PortScan,138493,True,8.0,80.0,Kernel-CUSUM,2.0,monday
+Friday,PortScan,11038,False,,,Kernel-CUSUM,2.0,monday
+Friday,PortScan,9025,True,20.0,200.0,Kernel-CUSUM,2.0,monday
+Thursday,Infiltration,16,False,,,NUNC-Local,0.5,oracle-test
+Thursday,Infiltration,18,False,,,NUNC-Local,0.5,oracle-test
+Thursday,Web-Brute Force,1507,False,,,NUNC-Local,0.5,oracle-test
+Thursday,Web-Sql Injection,21,False,,,NUNC-Local,0.5,oracle-test
+Thursday,Web-XSS,652,False,,,NUNC-Local,0.5,oracle-test
+Friday,Bot,1964,False,,,NUNC-Local,0.5,oracle-test
+Friday,DDoS,128027,True,15.0,150.0,NUNC-Local,0.5,oracle-test
+Friday,PortScan,227,False,,,NUNC-Local,0.5,oracle-test
+Friday,PortScan,138,False,,,NUNC-Local,0.5,oracle-test
+Friday,PortScan,138493,False,,,NUNC-Local,0.5,oracle-test
+Friday,PortScan,11038,False,,,NUNC-Local,0.5,oracle-test
+Friday,PortScan,9025,False,,,NUNC-Local,0.5,oracle-test
+Thursday,Infiltration,16,True,25.0,250.0,NUNC-Local,0.5,monday
+Thursday,Infiltration,18,True,85.0,850.0,NUNC-Local,0.5,monday
+Thursday,Web-Brute Force,1507,True,44.0,440.0,NUNC-Local,0.5,monday
+Thursday,Web-Sql Injection,21,False,,,NUNC-Local,0.5,monday
+Thursday,Web-XSS,652,False,,,NUNC-Local,0.5,monday
+Friday,Bot,1964,True,124.0,1240.0,NUNC-Local,0.5,monday
+Friday,DDoS,128027,True,10.0,100.0,NUNC-Local,0.5,monday
+Friday,PortScan,227,False,,,NUNC-Local,0.5,monday
+Friday,PortScan,138,False,,,NUNC-Local,0.5,monday
+Friday,PortScan,138493,True,12.0,120.0,NUNC-Local,0.5,monday
+Friday,PortScan,11038,False,,,NUNC-Local,0.5,monday
+Friday,PortScan,9025,False,,,NUNC-Local,0.5,monday
+Thursday,Infiltration,16,False,,,NUNC-Local,1.0,oracle-test
+Thursday,Infiltration,18,False,,,NUNC-Local,1.0,oracle-test
+Thursday,Web-Brute Force,1507,True,47.0,470.0,NUNC-Local,1.0,oracle-test
+Thursday,Web-Sql Injection,21,False,,,NUNC-Local,1.0,oracle-test
+Thursday,Web-XSS,652,False,,,NUNC-Local,1.0,oracle-test
+Friday,Bot,1964,True,786.0,7860.0,NUNC-Local,1.0,oracle-test
+Friday,DDoS,128027,True,13.0,130.0,NUNC-Local,1.0,oracle-test
+Friday,PortScan,227,False,,,NUNC-Local,1.0,oracle-test
+Friday,PortScan,138,False,,,NUNC-Local,1.0,oracle-test
+Friday,PortScan,138493,False,,,NUNC-Local,1.0,oracle-test
+Friday,PortScan,11038,False,,,NUNC-Local,1.0,oracle-test
+Friday,PortScan,9025,False,,,NUNC-Local,1.0,oracle-test
+Thursday,Infiltration,16,True,24.0,240.0,NUNC-Local,1.0,monday
+Thursday,Infiltration,18,True,83.0,830.0,NUNC-Local,1.0,monday
+Thursday,Web-Brute Force,1507,True,40.0,400.0,NUNC-Local,1.0,monday
+Thursday,Web-Sql Injection,21,False,,,NUNC-Local,1.0,monday
+Thursday,Web-XSS,652,False,,,NUNC-Local,1.0,monday
+Friday,Bot,1964,True,119.0,1190.0,NUNC-Local,1.0,monday
+Friday,DDoS,128027,True,9.0,90.0,NUNC-Local,1.0,monday
+Friday,PortScan,227,False,,,NUNC-Local,1.0,monday
+Friday,PortScan,138,False,,,NUNC-Local,1.0,monday
+Friday,PortScan,138493,True,11.0,110.0,NUNC-Local,1.0,monday
+Friday,PortScan,11038,False,,,NUNC-Local,1.0,monday
+Friday,PortScan,9025,True,17.0,170.0,NUNC-Local,1.0,monday
+Thursday,Infiltration,16,True,25.0,250.0,NUNC-Local,2.0,oracle-test
+Thursday,Infiltration,18,True,86.0,860.0,NUNC-Local,2.0,oracle-test
+Thursday,Web-Brute Force,1507,True,44.0,440.0,NUNC-Local,2.0,oracle-test
+Thursday,Web-Sql Injection,21,False,,,NUNC-Local,2.0,oracle-test
+Thursday,Web-XSS,652,False,,,NUNC-Local,2.0,oracle-test
+Friday,Bot,1964,True,727.0,7270.0,NUNC-Local,2.0,oracle-test
+Friday,DDoS,128027,True,10.0,100.0,NUNC-Local,2.0,oracle-test
+Friday,PortScan,227,False,,,NUNC-Local,2.0,oracle-test
+Friday,PortScan,138,False,,,NUNC-Local,2.0,oracle-test
+Friday,PortScan,138493,True,12.0,120.0,NUNC-Local,2.0,oracle-test
+Friday,PortScan,11038,False,,,NUNC-Local,2.0,oracle-test
+Friday,PortScan,9025,False,,,NUNC-Local,2.0,oracle-test
+Thursday,Infiltration,16,True,21.0,210.0,NUNC-Local,2.0,monday
+Thursday,Infiltration,18,True,81.0,810.0,NUNC-Local,2.0,monday
+Thursday,Web-Brute Force,1507,True,39.0,390.0,NUNC-Local,2.0,monday
+Thursday,Web-Sql Injection,21,False,,,NUNC-Local,2.0,monday
+Thursday,Web-XSS,652,True,7.0,70.0,NUNC-Local,2.0,monday
+Friday,Bot,1964,True,116.0,1160.0,NUNC-Local,2.0,monday
+Friday,DDoS,128027,True,8.0,80.0,NUNC-Local,2.0,monday
+Friday,PortScan,227,True,78.0,780.0,NUNC-Local,2.0,monday
+Friday,PortScan,138,False,,,NUNC-Local,2.0,monday
+Friday,PortScan,138493,True,10.0,100.0,NUNC-Local,2.0,monday
+Friday,PortScan,11038,False,,,NUNC-Local,2.0,monday
+Friday,PortScan,9025,True,15.0,150.0,NUNC-Local,2.0,monday
