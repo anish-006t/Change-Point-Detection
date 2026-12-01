@@ -31,3 +31,12 @@ After Mid Eval/results/cv/*_stderr.txt
 .idea/
 .DS_Store
 *~
+
+# ---- old local backups of derived data ----
+After Mid Eval/data/_backup_3day/
+
+# ---- LaTeX build files ----
+*.aux
+*.log
+*.out
+*.synctex.gz

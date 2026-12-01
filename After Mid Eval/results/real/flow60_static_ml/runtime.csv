@@ -1,5 +1,0 @@
-method,us_per_sample
-ML: IsolationForest,334.18459582332395
-ML: IsolationForest + CUSUM,58.32872394094529
-ML: Autoencoder,2.097813953490701
-ML: Autoencoder + CUSUM,2.9701067690595977
