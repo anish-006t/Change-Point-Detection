@@ -1,0 +1,8 @@
+2026-11-30 23:22:02 SIGSTOP adaptive_forward(3591939) and pcap1 7a(2740869); static_forward(3571357) runs its AE + CUSUM alone
+2026-11-30 23:23:17 static_forward finished AE + CUSUM -> SIGCONT adaptive_forward
+2026-11-30 23:31:32 adaptive_forward finished AE + CUSUM -> SIGCONT pcap1 7a
+2026-11-30 23:31:32 all running
+2026-11-30 23:53:48 SIGSTOP both forward runs; pcap1 7a runs AE + CUSUM alone
+2026-12-01 00:13:49 pcap1 AE + CUSUM done (or 20-min limit) -> SIGCONT both forward runs
+2026-12-01 01:23:39 SIGSTOP pcap1 7b (334306); pcap60 adaptive runs AE + CUSUM alone
+2026-12-01 01:27:29 pcap60 adaptive AE + CUSUM done (or 20-min limit) -> SIGCONT pcap1 7b

@@ -1,0 +1,1219 @@
+run,method,fragment_id,day,label,flows,detected,delay_s,near_main_episode,target_fa,fa_per_hour,seeds
+pcap10_static_lodo,Shewhart,1,Tuesday,FTP-Patator,1,False,,,5.0,0.7343,1
+pcap10_static_lodo,Shewhart,2,Wednesday,DoS slowloris,1,False,,,5.0,0.7343,1
+pcap10_static_lodo,Shewhart,3,Wednesday,DoS slowloris,5,False,,,5.0,0.7343,1
+pcap10_static_lodo,Shewhart,4,Thursday,Infiltration,2,False,,,5.0,0.7343,1
+pcap10_static_lodo,Shewhart,5,Friday,Bot,2,True,20.0,False,5.0,0.7343,1
+pcap10_static_lodo,Shewhart,6,Friday,PortScan,7,False,,,5.0,0.7343,1
+pcap10_static_lodo,Shewhart,7,Friday,PortScan,2,True,300.0,True,5.0,0.7343,1
+pcap10_static_lodo,CUSUM,1,Tuesday,FTP-Patator,1,False,,,0.5,0.979,1
+pcap10_static_lodo,CUSUM,2,Wednesday,DoS slowloris,1,False,,,0.5,0.979,1
+pcap10_static_lodo,CUSUM,3,Wednesday,DoS slowloris,5,False,,,0.5,0.979,1
+pcap10_static_lodo,CUSUM,4,Thursday,Infiltration,2,False,,,0.5,0.979,1
+pcap10_static_lodo,CUSUM,5,Friday,Bot,2,False,,,0.5,0.979,1
+pcap10_static_lodo,CUSUM,6,Friday,PortScan,7,False,,,0.5,0.979,1
+pcap10_static_lodo,CUSUM,7,Friday,PortScan,2,False,,,0.5,0.979,1
+pcap10_static_lodo,CUSUM-Poisson,1,Tuesday,FTP-Patator,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_static_lodo,CUSUM-Poisson,2,Wednesday,DoS slowloris,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_static_lodo,CUSUM-Poisson,3,Wednesday,DoS slowloris,5,n/r,n/r,n/r,n/r,n/r,
+pcap10_static_lodo,CUSUM-Poisson,4,Thursday,Infiltration,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_static_lodo,CUSUM-Poisson,5,Friday,Bot,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_static_lodo,CUSUM-Poisson,6,Friday,PortScan,7,n/r,n/r,n/r,n/r,n/r,
+pcap10_static_lodo,CUSUM-Poisson,7,Friday,PortScan,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_static_lodo,GLR-CUSUM,1,Tuesday,FTP-Patator,1,False,,,0.5,0.9441,1
+pcap10_static_lodo,GLR-CUSUM,2,Wednesday,DoS slowloris,1,True,50.0,False,0.5,0.9441,1
+pcap10_static_lodo,GLR-CUSUM,3,Wednesday,DoS slowloris,5,False,,,0.5,0.9441,1
+pcap10_static_lodo,GLR-CUSUM,4,Thursday,Infiltration,2,False,,,0.5,0.9441,1
+pcap10_static_lodo,GLR-CUSUM,5,Friday,Bot,2,False,,,0.5,0.9441,1
+pcap10_static_lodo,GLR-CUSUM,6,Friday,PortScan,7,False,,,0.5,0.9441,1
+pcap10_static_lodo,GLR-CUSUM,7,Friday,PortScan,2,False,,,0.5,0.9441,1
+pcap10_static_lodo,MV-GLR (GMF),1,Tuesday,FTP-Patator,1,False,,,0.5,0.9091,1
+pcap10_static_lodo,MV-GLR (GMF),2,Wednesday,DoS slowloris,1,True,50.0,False,0.5,0.9091,1
+pcap10_static_lodo,MV-GLR (GMF),3,Wednesday,DoS slowloris,5,False,,,0.5,0.9091,1
+pcap10_static_lodo,MV-GLR (GMF),4,Thursday,Infiltration,2,False,,,0.5,0.9091,1
+pcap10_static_lodo,MV-GLR (GMF),5,Friday,Bot,2,False,,,0.5,0.9091,1
+pcap10_static_lodo,MV-GLR (GMF),6,Friday,PortScan,7,False,,,0.5,0.9091,1
+pcap10_static_lodo,MV-GLR (GMF),7,Friday,PortScan,2,True,350.0,True,0.5,0.9091,1
+pcap10_static_lodo,Shiryaev-Roberts,1,Tuesday,FTP-Patator,1,False,,,0.5,0.979,1
+pcap10_static_lodo,Shiryaev-Roberts,2,Wednesday,DoS slowloris,1,False,,,0.5,0.979,1
+pcap10_static_lodo,Shiryaev-Roberts,3,Wednesday,DoS slowloris,5,False,,,0.5,0.979,1
+pcap10_static_lodo,Shiryaev-Roberts,4,Thursday,Infiltration,2,False,,,0.5,0.979,1
+pcap10_static_lodo,Shiryaev-Roberts,5,Friday,Bot,2,False,,,0.5,0.979,1
+pcap10_static_lodo,Shiryaev-Roberts,6,Friday,PortScan,7,False,,,0.5,0.979,1
+pcap10_static_lodo,Shiryaev-Roberts,7,Friday,PortScan,2,False,,,0.5,0.979,1
+pcap10_static_lodo,NP-CUSUM (adaptive),1,Tuesday,FTP-Patator,1,False,,,0.7,0.9091,1
+pcap10_static_lodo,NP-CUSUM (adaptive),2,Wednesday,DoS slowloris,1,True,50.0,False,0.7,0.9091,1
+pcap10_static_lodo,NP-CUSUM (adaptive),3,Wednesday,DoS slowloris,5,False,,,0.7,0.9091,1
+pcap10_static_lodo,NP-CUSUM (adaptive),4,Thursday,Infiltration,2,False,,,0.7,0.9091,1
+pcap10_static_lodo,NP-CUSUM (adaptive),5,Friday,Bot,2,False,,,0.7,0.9091,1
+pcap10_static_lodo,NP-CUSUM (adaptive),6,Friday,PortScan,7,False,,,0.7,0.9091,1
+pcap10_static_lodo,NP-CUSUM (adaptive),7,Friday,PortScan,2,False,,,0.7,0.9091,1
+pcap10_static_lodo,Binary-CUSUM,1,Tuesday,FTP-Patator,1,False,,,0.1,0.8042,1
+pcap10_static_lodo,Binary-CUSUM,2,Wednesday,DoS slowloris,1,True,230.0,False,0.1,0.8042,1
+pcap10_static_lodo,Binary-CUSUM,3,Wednesday,DoS slowloris,5,False,,,0.1,0.8042,1
+pcap10_static_lodo,Binary-CUSUM,4,Thursday,Infiltration,2,False,,,0.1,0.8042,1
+pcap10_static_lodo,Binary-CUSUM,5,Friday,Bot,2,False,,,0.1,0.8042,1
+pcap10_static_lodo,Binary-CUSUM,6,Friday,PortScan,7,False,,,0.1,0.8042,1
+pcap10_static_lodo,Binary-CUSUM,7,Friday,PortScan,2,False,,,0.1,0.8042,1
+pcap10_static_lodo,EWMA,1,Tuesday,FTP-Patator,1,False,,,0.3,0.2797,1
+pcap10_static_lodo,EWMA,2,Wednesday,DoS slowloris,1,False,,,0.3,0.2797,1
+pcap10_static_lodo,EWMA,3,Wednesday,DoS slowloris,5,False,,,0.3,0.2797,1
+pcap10_static_lodo,EWMA,4,Thursday,Infiltration,2,False,,,0.3,0.2797,1
+pcap10_static_lodo,EWMA,5,Friday,Bot,2,False,,,0.3,0.2797,1
+pcap10_static_lodo,EWMA,6,Friday,PortScan,7,False,,,0.3,0.2797,1
+pcap10_static_lodo,EWMA,7,Friday,PortScan,2,False,,,0.3,0.2797,1
+pcap10_static_lodo,NEWMA,1,Tuesday,FTP-Patator,1,False,,,0.7,0.9441,1
+pcap10_static_lodo,NEWMA,2,Wednesday,DoS slowloris,1,False,,,0.7,0.9441,1
+pcap10_static_lodo,NEWMA,3,Wednesday,DoS slowloris,5,False,,,0.7,0.9441,1
+pcap10_static_lodo,NEWMA,4,Thursday,Infiltration,2,False,,,0.7,0.9441,1
+pcap10_static_lodo,NEWMA,5,Friday,Bot,2,False,,,0.7,0.9441,1
+pcap10_static_lodo,NEWMA,6,Friday,PortScan,7,False,,,0.7,0.9441,1
+pcap10_static_lodo,NEWMA,7,Friday,PortScan,2,False,,,0.7,0.9441,1
+pcap10_static_lodo,Kernel-CUSUM,1,Tuesday,FTP-Patator,1,False,,,0.1,0.7692,1
+pcap10_static_lodo,Kernel-CUSUM,2,Wednesday,DoS slowloris,1,False,,,0.1,0.7692,1
+pcap10_static_lodo,Kernel-CUSUM,3,Wednesday,DoS slowloris,5,False,,,0.1,0.7692,1
+pcap10_static_lodo,Kernel-CUSUM,4,Thursday,Infiltration,2,False,,,0.1,0.7692,1
+pcap10_static_lodo,Kernel-CUSUM,5,Friday,Bot,2,False,,,0.1,0.7692,1
+pcap10_static_lodo,Kernel-CUSUM,6,Friday,PortScan,7,False,,,0.1,0.7692,1
+pcap10_static_lodo,Kernel-CUSUM,7,Friday,PortScan,2,False,,,0.1,0.7692,1
+pcap10_static_lodo,NUNC-Local,1,Tuesday,FTP-Patator,1,False,,,0.7,0.7692,1
+pcap10_static_lodo,NUNC-Local,2,Wednesday,DoS slowloris,1,True,300.0,False,0.7,0.7692,1
+pcap10_static_lodo,NUNC-Local,3,Wednesday,DoS slowloris,5,False,,,0.7,0.7692,1
+pcap10_static_lodo,NUNC-Local,4,Thursday,Infiltration,2,False,,,0.7,0.7692,1
+pcap10_static_lodo,NUNC-Local,5,Friday,Bot,2,False,,,0.7,0.7692,1
+pcap10_static_lodo,NUNC-Local,6,Friday,PortScan,7,False,,,0.7,0.7692,1
+pcap10_static_lodo,NUNC-Local,7,Friday,PortScan,2,False,,,0.7,0.7692,1
+pcap10_static_lodo,AR-CUSUM,1,Tuesday,FTP-Patator,1,False,,,1.0,0.979,1
+pcap10_static_lodo,AR-CUSUM,2,Wednesday,DoS slowloris,1,True,230.0,False,1.0,0.979,1
+pcap10_static_lodo,AR-CUSUM,3,Wednesday,DoS slowloris,5,False,,,1.0,0.979,1
+pcap10_static_lodo,AR-CUSUM,4,Thursday,Infiltration,2,False,,,1.0,0.979,1
+pcap10_static_lodo,AR-CUSUM,5,Friday,Bot,2,False,,,1.0,0.979,1
+pcap10_static_lodo,AR-CUSUM,6,Friday,PortScan,7,False,,,1.0,0.979,1
+pcap10_static_lodo,AR-CUSUM,7,Friday,PortScan,2,False,,,1.0,0.979,1
+pcap10_static_lodo,AR-Shiryaev-Roberts,1,Tuesday,FTP-Patator,1,False,,,1.0,0.9441,1
+pcap10_static_lodo,AR-Shiryaev-Roberts,2,Wednesday,DoS slowloris,1,True,100.0,False,1.0,0.9441,1
+pcap10_static_lodo,AR-Shiryaev-Roberts,3,Wednesday,DoS slowloris,5,False,,,1.0,0.9441,1
+pcap10_static_lodo,AR-Shiryaev-Roberts,4,Thursday,Infiltration,2,False,,,1.0,0.9441,1
+pcap10_static_lodo,AR-Shiryaev-Roberts,5,Friday,Bot,2,False,,,1.0,0.9441,1
+pcap10_static_lodo,AR-Shiryaev-Roberts,6,Friday,PortScan,7,False,,,1.0,0.9441,1
+pcap10_static_lodo,AR-Shiryaev-Roberts,7,Friday,PortScan,2,True,350.0,True,1.0,0.9441,1
+pcap10_static_lodo,AR-GLR-CUSUM,1,Tuesday,FTP-Patator,1,False,,,1.5,0.6643,1
+pcap10_static_lodo,AR-GLR-CUSUM,2,Wednesday,DoS slowloris,1,False,,,1.5,0.6643,1
+pcap10_static_lodo,AR-GLR-CUSUM,3,Wednesday,DoS slowloris,5,False,,,1.5,0.6643,1
+pcap10_static_lodo,AR-GLR-CUSUM,4,Thursday,Infiltration,2,False,,,1.5,0.6643,1
+pcap10_static_lodo,AR-GLR-CUSUM,5,Friday,Bot,2,True,60.0,False,1.5,0.6643,1
+pcap10_static_lodo,AR-GLR-CUSUM,6,Friday,PortScan,7,False,,,1.5,0.6643,1
+pcap10_static_lodo,AR-GLR-CUSUM,7,Friday,PortScan,2,True,340.0,True,1.5,0.6643,1
+pcap10_static_lodo,AR-Shewhart,1,Tuesday,FTP-Patator,1,False,,,0.7,0.979,1
+pcap10_static_lodo,AR-Shewhart,2,Wednesday,DoS slowloris,1,True,140.0,False,0.7,0.979,1
+pcap10_static_lodo,AR-Shewhart,3,Wednesday,DoS slowloris,5,True,20.0,False,0.7,0.979,1
+pcap10_static_lodo,AR-Shewhart,4,Thursday,Infiltration,2,False,,,0.7,0.979,1
+pcap10_static_lodo,AR-Shewhart,5,Friday,Bot,2,False,,,0.7,0.979,1
+pcap10_static_lodo,AR-Shewhart,6,Friday,PortScan,7,True,0.0,True,0.7,0.979,1
+pcap10_static_lodo,AR-Shewhart,7,Friday,PortScan,2,True,300.0,True,0.7,0.979,1
+pcap10_static_lodo,AR-MV-GLR (GMF),1,Tuesday,FTP-Patator,1,False,,,0.7,0.8741,1
+pcap10_static_lodo,AR-MV-GLR (GMF),2,Wednesday,DoS slowloris,1,False,,,0.7,0.8741,1
+pcap10_static_lodo,AR-MV-GLR (GMF),3,Wednesday,DoS slowloris,5,False,,,0.7,0.8741,1
+pcap10_static_lodo,AR-MV-GLR (GMF),4,Thursday,Infiltration,2,False,,,0.7,0.8741,1
+pcap10_static_lodo,AR-MV-GLR (GMF),5,Friday,Bot,2,False,,,0.7,0.8741,1
+pcap10_static_lodo,AR-MV-GLR (GMF),6,Friday,PortScan,7,False,,,0.7,0.8741,1
+pcap10_static_lodo,AR-MV-GLR (GMF),7,Friday,PortScan,2,True,310.0,True,0.7,0.8741,1
+pcap10_static_lodo,BOCPD,1,Tuesday,FTP-Patator,1,False,,,0.3,0.5944,1
+pcap10_static_lodo,BOCPD,2,Wednesday,DoS slowloris,1,True,60.0,False,0.3,0.5944,1
+pcap10_static_lodo,BOCPD,3,Wednesday,DoS slowloris,5,False,,,0.3,0.5944,1
+pcap10_static_lodo,BOCPD,4,Thursday,Infiltration,2,False,,,0.3,0.5944,1
+pcap10_static_lodo,BOCPD,5,Friday,Bot,2,False,,,0.3,0.5944,1
+pcap10_static_lodo,BOCPD,6,Friday,PortScan,7,False,,,0.3,0.5944,1
+pcap10_static_lodo,BOCPD,7,Friday,PortScan,2,False,,,0.3,0.5944,1
+pcap10_static_lodo,AR-BOCPD,1,Tuesday,FTP-Patator,1,False,,,0.7,0.6993,1
+pcap10_static_lodo,AR-BOCPD,2,Wednesday,DoS slowloris,1,True,250.0,False,0.7,0.6993,1
+pcap10_static_lodo,AR-BOCPD,3,Wednesday,DoS slowloris,5,False,,,0.7,0.6993,1
+pcap10_static_lodo,AR-BOCPD,4,Thursday,Infiltration,2,False,,,0.7,0.6993,1
+pcap10_static_lodo,AR-BOCPD,5,Friday,Bot,2,False,,,0.7,0.6993,1
+pcap10_static_lodo,AR-BOCPD,6,Friday,PortScan,7,True,0.0,True,0.7,0.6993,1
+pcap10_static_lodo,AR-BOCPD,7,Friday,PortScan,2,False,,,0.7,0.6993,1
+pcap10_static_lodo,AE (unsup.),1,Tuesday,FTP-Patator,1,False,,,1.5,0.6643,1
+pcap10_static_lodo,AE (unsup.),2,Wednesday,DoS slowloris,1,True,20.0,False,1.5,0.6643,1
+pcap10_static_lodo,AE (unsup.),3,Wednesday,DoS slowloris,5,False,,,1.5,0.6643,1
+pcap10_static_lodo,AE (unsup.),4,Thursday,Infiltration,2,False,,,1.5,0.6643,1
+pcap10_static_lodo,AE (unsup.),5,Friday,Bot,2,True,30.0,False,1.5,0.6643,1
+pcap10_static_lodo,AE (unsup.),6,Friday,PortScan,7,False,,,1.5,0.6643,1
+pcap10_static_lodo,AE (unsup.),7,Friday,PortScan,2,True,300.0,True,1.5,0.6643,1
+pcap10_static_lodo,AE + CUSUM (unsup.),1,Tuesday,FTP-Patator,1,False,,,0.7,0.7692,1
+pcap10_static_lodo,AE + CUSUM (unsup.),2,Wednesday,DoS slowloris,1,True,0.0,False,0.7,0.7692,1
+pcap10_static_lodo,AE + CUSUM (unsup.),3,Wednesday,DoS slowloris,5,False,,,0.7,0.7692,1
+pcap10_static_lodo,AE + CUSUM (unsup.),4,Thursday,Infiltration,2,False,,,0.7,0.7692,1
+pcap10_static_lodo,AE + CUSUM (unsup.),5,Friday,Bot,2,True,110.0,False,0.7,0.7692,1
+pcap10_static_lodo,AE + CUSUM (unsup.),6,Friday,PortScan,7,True,0.0,True,0.7,0.7692,1
+pcap10_static_lodo,AE + CUSUM (unsup.),7,Friday,PortScan,2,True,330.0,True,0.7,0.7692,1
+pcap10_static_lodo,LSTM-CUSUM,1,Tuesday,FTP-Patator,1,False,,,0.3,0.8881,5
+pcap10_static_lodo,LSTM-CUSUM,2,Wednesday,DoS slowloris,1,False,,,0.3,0.8881,5
+pcap10_static_lodo,LSTM-CUSUM,3,Wednesday,DoS slowloris,5,False,,,0.3,0.8881,5
+pcap10_static_lodo,LSTM-CUSUM,4,Thursday,Infiltration,2,False,,,0.3,0.8881,5
+pcap10_static_lodo,LSTM-CUSUM,5,Friday,Bot,2,False,,,0.3,0.8881,5
+pcap10_static_lodo,LSTM-CUSUM,6,Friday,PortScan,7,False,,,0.3,0.8881,5
+pcap10_static_lodo,LSTM-CUSUM,7,Friday,PortScan,2,False,,,0.3,0.8881,5
+pcap10_static_lodo,LSTM-Shiryaev-Roberts,1,Tuesday,FTP-Patator,1,False,,,0.3,0.8881,5
+pcap10_static_lodo,LSTM-Shiryaev-Roberts,2,Wednesday,DoS slowloris,1,False,,,0.3,0.8881,5
+pcap10_static_lodo,LSTM-Shiryaev-Roberts,3,Wednesday,DoS slowloris,5,False,,,0.3,0.8881,5
+pcap10_static_lodo,LSTM-Shiryaev-Roberts,4,Thursday,Infiltration,2,False,,,0.3,0.8881,5
+pcap10_static_lodo,LSTM-Shiryaev-Roberts,5,Friday,Bot,2,False,,,0.3,0.8881,5
+pcap10_static_lodo,LSTM-Shiryaev-Roberts,6,Friday,PortScan,7,False,,,0.3,0.8881,5
+pcap10_static_lodo,LSTM-Shiryaev-Roberts,7,Friday,PortScan,2,False,,,0.3,0.8881,5
+pcap10_static_lodo,LSTM-GLR-CUSUM,1,Tuesday,FTP-Patator,1,False,,,0.7,0.6713,5
+pcap10_static_lodo,LSTM-GLR-CUSUM,2,Wednesday,DoS slowloris,1,True,260.0,False,0.7,0.6713,5
+pcap10_static_lodo,LSTM-GLR-CUSUM,3,Wednesday,DoS slowloris,5,False,,,0.7,0.6713,5
+pcap10_static_lodo,LSTM-GLR-CUSUM,4,Thursday,Infiltration,2,False,,,0.7,0.6713,5
+pcap10_static_lodo,LSTM-GLR-CUSUM,5,Friday,Bot,2,True,80.0,False,0.7,0.6713,5
+pcap10_static_lodo,LSTM-GLR-CUSUM,6,Friday,PortScan,7,False,,,0.7,0.6713,5
+pcap10_static_lodo,LSTM-GLR-CUSUM,7,Friday,PortScan,2,True,330.0,True,0.7,0.6713,5
+pcap10_static_lodo,LSTM-Shewhart,1,Tuesday,FTP-Patator,1,False,,,1.5,0.8671,5
+pcap10_static_lodo,LSTM-Shewhart,2,Wednesday,DoS slowloris,1,True,250.0,False,1.5,0.8671,5
+pcap10_static_lodo,LSTM-Shewhart,3,Wednesday,DoS slowloris,5,False,,,1.5,0.8671,5
+pcap10_static_lodo,LSTM-Shewhart,4,Thursday,Infiltration,2,False,,,1.5,0.8671,5
+pcap10_static_lodo,LSTM-Shewhart,5,Friday,Bot,2,True,80.0,False,1.5,0.8671,5
+pcap10_static_lodo,LSTM-Shewhart,6,Friday,PortScan,7,False,,,1.5,0.8671,5
+pcap10_static_lodo,LSTM-Shewhart,7,Friday,PortScan,2,True,310.0,True,1.5,0.8671,5
+pcap10_adaptive_lodo,Shewhart,1,Tuesday,FTP-Patator,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_lodo,Shewhart,2,Wednesday,DoS slowloris,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_lodo,Shewhart,3,Wednesday,DoS slowloris,5,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_lodo,Shewhart,4,Thursday,Infiltration,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_lodo,Shewhart,5,Friday,Bot,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_lodo,Shewhart,6,Friday,PortScan,7,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_lodo,Shewhart,7,Friday,PortScan,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_lodo,CUSUM,1,Tuesday,FTP-Patator,1,False,,,0.3,0.7692,1
+pcap10_adaptive_lodo,CUSUM,2,Wednesday,DoS slowloris,1,True,160.0,False,0.3,0.7692,1
+pcap10_adaptive_lodo,CUSUM,3,Wednesday,DoS slowloris,5,False,,,0.3,0.7692,1
+pcap10_adaptive_lodo,CUSUM,4,Thursday,Infiltration,2,False,,,0.3,0.7692,1
+pcap10_adaptive_lodo,CUSUM,5,Friday,Bot,2,False,,,0.3,0.7692,1
+pcap10_adaptive_lodo,CUSUM,6,Friday,PortScan,7,False,,,0.3,0.7692,1
+pcap10_adaptive_lodo,CUSUM,7,Friday,PortScan,2,True,340.0,True,0.3,0.7692,1
+pcap10_adaptive_lodo,CUSUM-Poisson,1,Tuesday,FTP-Patator,1,False,,,0.1,0.9091,1
+pcap10_adaptive_lodo,CUSUM-Poisson,2,Wednesday,DoS slowloris,1,False,,,0.1,0.9091,1
+pcap10_adaptive_lodo,CUSUM-Poisson,3,Wednesday,DoS slowloris,5,False,,,0.1,0.9091,1
+pcap10_adaptive_lodo,CUSUM-Poisson,4,Thursday,Infiltration,2,False,,,0.1,0.9091,1
+pcap10_adaptive_lodo,CUSUM-Poisson,5,Friday,Bot,2,False,,,0.1,0.9091,1
+pcap10_adaptive_lodo,CUSUM-Poisson,6,Friday,PortScan,7,False,,,0.1,0.9091,1
+pcap10_adaptive_lodo,CUSUM-Poisson,7,Friday,PortScan,2,False,,,0.1,0.9091,1
+pcap10_adaptive_lodo,GLR-CUSUM,1,Tuesday,FTP-Patator,1,False,,,0.3,0.8042,1
+pcap10_adaptive_lodo,GLR-CUSUM,2,Wednesday,DoS slowloris,1,True,40.0,False,0.3,0.8042,1
+pcap10_adaptive_lodo,GLR-CUSUM,3,Wednesday,DoS slowloris,5,False,,,0.3,0.8042,1
+pcap10_adaptive_lodo,GLR-CUSUM,4,Thursday,Infiltration,2,False,,,0.3,0.8042,1
+pcap10_adaptive_lodo,GLR-CUSUM,5,Friday,Bot,2,False,,,0.3,0.8042,1
+pcap10_adaptive_lodo,GLR-CUSUM,6,Friday,PortScan,7,False,,,0.3,0.8042,1
+pcap10_adaptive_lodo,GLR-CUSUM,7,Friday,PortScan,2,False,,,0.3,0.8042,1
+pcap10_adaptive_lodo,MV-GLR (GMF),1,Tuesday,FTP-Patator,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_lodo,MV-GLR (GMF),2,Wednesday,DoS slowloris,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_lodo,MV-GLR (GMF),3,Wednesday,DoS slowloris,5,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_lodo,MV-GLR (GMF),4,Thursday,Infiltration,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_lodo,MV-GLR (GMF),5,Friday,Bot,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_lodo,MV-GLR (GMF),6,Friday,PortScan,7,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_lodo,MV-GLR (GMF),7,Friday,PortScan,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_lodo,Shiryaev-Roberts,1,Tuesday,FTP-Patator,1,False,,,0.3,0.7343,1
+pcap10_adaptive_lodo,Shiryaev-Roberts,2,Wednesday,DoS slowloris,1,True,190.0,False,0.3,0.7343,1
+pcap10_adaptive_lodo,Shiryaev-Roberts,3,Wednesday,DoS slowloris,5,False,,,0.3,0.7343,1
+pcap10_adaptive_lodo,Shiryaev-Roberts,4,Thursday,Infiltration,2,False,,,0.3,0.7343,1
+pcap10_adaptive_lodo,Shiryaev-Roberts,5,Friday,Bot,2,False,,,0.3,0.7343,1
+pcap10_adaptive_lodo,Shiryaev-Roberts,6,Friday,PortScan,7,False,,,0.3,0.7343,1
+pcap10_adaptive_lodo,Shiryaev-Roberts,7,Friday,PortScan,2,True,350.0,True,0.3,0.7343,1
+pcap10_adaptive_lodo,NP-CUSUM (adaptive),1,Tuesday,FTP-Patator,1,False,,,0.3,0.8042,1
+pcap10_adaptive_lodo,NP-CUSUM (adaptive),2,Wednesday,DoS slowloris,1,False,,,0.3,0.8042,1
+pcap10_adaptive_lodo,NP-CUSUM (adaptive),3,Wednesday,DoS slowloris,5,False,,,0.3,0.8042,1
+pcap10_adaptive_lodo,NP-CUSUM (adaptive),4,Thursday,Infiltration,2,False,,,0.3,0.8042,1
+pcap10_adaptive_lodo,NP-CUSUM (adaptive),5,Friday,Bot,2,False,,,0.3,0.8042,1
+pcap10_adaptive_lodo,NP-CUSUM (adaptive),6,Friday,PortScan,7,False,,,0.3,0.8042,1
+pcap10_adaptive_lodo,NP-CUSUM (adaptive),7,Friday,PortScan,2,False,,,0.3,0.8042,1
+pcap10_adaptive_lodo,Binary-CUSUM,1,Tuesday,FTP-Patator,1,False,,,0.1,0.5594,1
+pcap10_adaptive_lodo,Binary-CUSUM,2,Wednesday,DoS slowloris,1,True,0.0,False,0.1,0.5594,1
+pcap10_adaptive_lodo,Binary-CUSUM,3,Wednesday,DoS slowloris,5,False,,,0.1,0.5594,1
+pcap10_adaptive_lodo,Binary-CUSUM,4,Thursday,Infiltration,2,False,,,0.1,0.5594,1
+pcap10_adaptive_lodo,Binary-CUSUM,5,Friday,Bot,2,False,,,0.1,0.5594,1
+pcap10_adaptive_lodo,Binary-CUSUM,6,Friday,PortScan,7,False,,,0.1,0.5594,1
+pcap10_adaptive_lodo,Binary-CUSUM,7,Friday,PortScan,2,False,,,0.1,0.5594,1
+pcap10_adaptive_lodo,EWMA,1,Tuesday,FTP-Patator,1,False,,,0.1,0.2797,1
+pcap10_adaptive_lodo,EWMA,2,Wednesday,DoS slowloris,1,True,100.0,False,0.1,0.2797,1
+pcap10_adaptive_lodo,EWMA,3,Wednesday,DoS slowloris,5,False,,,0.1,0.2797,1
+pcap10_adaptive_lodo,EWMA,4,Thursday,Infiltration,2,False,,,0.1,0.2797,1
+pcap10_adaptive_lodo,EWMA,5,Friday,Bot,2,False,,,0.1,0.2797,1
+pcap10_adaptive_lodo,EWMA,6,Friday,PortScan,7,False,,,0.1,0.2797,1
+pcap10_adaptive_lodo,EWMA,7,Friday,PortScan,2,True,350.0,True,0.1,0.2797,1
+pcap10_adaptive_lodo,NEWMA,1,Tuesday,FTP-Patator,1,False,,,0.1,0.6993,1
+pcap10_adaptive_lodo,NEWMA,2,Wednesday,DoS slowloris,1,True,330.0,False,0.1,0.6993,1
+pcap10_adaptive_lodo,NEWMA,3,Wednesday,DoS slowloris,5,False,,,0.1,0.6993,1
+pcap10_adaptive_lodo,NEWMA,4,Thursday,Infiltration,2,False,,,0.1,0.6993,1
+pcap10_adaptive_lodo,NEWMA,5,Friday,Bot,2,True,50.0,False,0.1,0.6993,1
+pcap10_adaptive_lodo,NEWMA,6,Friday,PortScan,7,False,,,0.1,0.6993,1
+pcap10_adaptive_lodo,NEWMA,7,Friday,PortScan,2,True,340.0,True,0.1,0.6993,1
+pcap10_adaptive_lodo,Kernel-CUSUM,1,Tuesday,FTP-Patator,1,False,,,0.1,0.8392,1
+pcap10_adaptive_lodo,Kernel-CUSUM,2,Wednesday,DoS slowloris,1,True,130.0,False,0.1,0.8392,1
+pcap10_adaptive_lodo,Kernel-CUSUM,3,Wednesday,DoS slowloris,5,False,,,0.1,0.8392,1
+pcap10_adaptive_lodo,Kernel-CUSUM,4,Thursday,Infiltration,2,False,,,0.1,0.8392,1
+pcap10_adaptive_lodo,Kernel-CUSUM,5,Friday,Bot,2,False,,,0.1,0.8392,1
+pcap10_adaptive_lodo,Kernel-CUSUM,6,Friday,PortScan,7,False,,,0.1,0.8392,1
+pcap10_adaptive_lodo,Kernel-CUSUM,7,Friday,PortScan,2,False,,,0.1,0.8392,1
+pcap10_adaptive_lodo,NUNC-Local,1,Tuesday,FTP-Patator,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_lodo,NUNC-Local,2,Wednesday,DoS slowloris,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_lodo,NUNC-Local,3,Wednesday,DoS slowloris,5,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_lodo,NUNC-Local,4,Thursday,Infiltration,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_lodo,NUNC-Local,5,Friday,Bot,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_lodo,NUNC-Local,6,Friday,PortScan,7,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_lodo,NUNC-Local,7,Friday,PortScan,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_lodo,AR-CUSUM,1,Tuesday,FTP-Patator,1,False,,,0.3,0.4196,1
+pcap10_adaptive_lodo,AR-CUSUM,2,Wednesday,DoS slowloris,1,False,,,0.3,0.4196,1
+pcap10_adaptive_lodo,AR-CUSUM,3,Wednesday,DoS slowloris,5,False,,,0.3,0.4196,1
+pcap10_adaptive_lodo,AR-CUSUM,4,Thursday,Infiltration,2,False,,,0.3,0.4196,1
+pcap10_adaptive_lodo,AR-CUSUM,5,Friday,Bot,2,True,60.0,False,0.3,0.4196,1
+pcap10_adaptive_lodo,AR-CUSUM,6,Friday,PortScan,7,False,,,0.3,0.4196,1
+pcap10_adaptive_lodo,AR-CUSUM,7,Friday,PortScan,2,True,340.0,True,0.3,0.4196,1
+pcap10_adaptive_lodo,AR-Shiryaev-Roberts,1,Tuesday,FTP-Patator,1,False,,,0.5,0.9441,1
+pcap10_adaptive_lodo,AR-Shiryaev-Roberts,2,Wednesday,DoS slowloris,1,False,,,0.5,0.9441,1
+pcap10_adaptive_lodo,AR-Shiryaev-Roberts,3,Wednesday,DoS slowloris,5,False,,,0.5,0.9441,1
+pcap10_adaptive_lodo,AR-Shiryaev-Roberts,4,Thursday,Infiltration,2,False,,,0.5,0.9441,1
+pcap10_adaptive_lodo,AR-Shiryaev-Roberts,5,Friday,Bot,2,True,40.0,False,0.5,0.9441,1
+pcap10_adaptive_lodo,AR-Shiryaev-Roberts,6,Friday,PortScan,7,True,0.0,True,0.5,0.9441,1
+pcap10_adaptive_lodo,AR-Shiryaev-Roberts,7,Friday,PortScan,2,True,310.0,True,0.5,0.9441,1
+pcap10_adaptive_lodo,AR-GLR-CUSUM,1,Tuesday,FTP-Patator,1,False,,,0.7,0.9091,1
+pcap10_adaptive_lodo,AR-GLR-CUSUM,2,Wednesday,DoS slowloris,1,False,,,0.7,0.9091,1
+pcap10_adaptive_lodo,AR-GLR-CUSUM,3,Wednesday,DoS slowloris,5,False,,,0.7,0.9091,1
+pcap10_adaptive_lodo,AR-GLR-CUSUM,4,Thursday,Infiltration,2,False,,,0.7,0.9091,1
+pcap10_adaptive_lodo,AR-GLR-CUSUM,5,Friday,Bot,2,False,,,0.7,0.9091,1
+pcap10_adaptive_lodo,AR-GLR-CUSUM,6,Friday,PortScan,7,False,,,0.7,0.9091,1
+pcap10_adaptive_lodo,AR-GLR-CUSUM,7,Friday,PortScan,2,True,310.0,True,0.7,0.9091,1
+pcap10_adaptive_lodo,AR-Shewhart,1,Tuesday,FTP-Patator,1,False,,,0.3,0.8741,1
+pcap10_adaptive_lodo,AR-Shewhart,2,Wednesday,DoS slowloris,1,False,,,0.3,0.8741,1
+pcap10_adaptive_lodo,AR-Shewhart,3,Wednesday,DoS slowloris,5,False,,,0.3,0.8741,1
+pcap10_adaptive_lodo,AR-Shewhart,4,Thursday,Infiltration,2,False,,,0.3,0.8741,1
+pcap10_adaptive_lodo,AR-Shewhart,5,Friday,Bot,2,False,,,0.3,0.8741,1
+pcap10_adaptive_lodo,AR-Shewhart,6,Friday,PortScan,7,False,,,0.3,0.8741,1
+pcap10_adaptive_lodo,AR-Shewhart,7,Friday,PortScan,2,False,,,0.3,0.8741,1
+pcap10_adaptive_lodo,AR-MV-GLR (GMF),1,Tuesday,FTP-Patator,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_lodo,AR-MV-GLR (GMF),2,Wednesday,DoS slowloris,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_lodo,AR-MV-GLR (GMF),3,Wednesday,DoS slowloris,5,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_lodo,AR-MV-GLR (GMF),4,Thursday,Infiltration,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_lodo,AR-MV-GLR (GMF),5,Friday,Bot,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_lodo,AR-MV-GLR (GMF),6,Friday,PortScan,7,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_lodo,AR-MV-GLR (GMF),7,Friday,PortScan,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_lodo,BOCPD,1,Tuesday,FTP-Patator,1,False,,,2.0,0.9441,1
+pcap10_adaptive_lodo,BOCPD,2,Wednesday,DoS slowloris,1,True,0.0,False,2.0,0.9441,1
+pcap10_adaptive_lodo,BOCPD,3,Wednesday,DoS slowloris,5,False,,,2.0,0.9441,1
+pcap10_adaptive_lodo,BOCPD,4,Thursday,Infiltration,2,False,,,2.0,0.9441,1
+pcap10_adaptive_lodo,BOCPD,5,Friday,Bot,2,False,,,2.0,0.9441,1
+pcap10_adaptive_lodo,BOCPD,6,Friday,PortScan,7,True,230.0,True,2.0,0.9441,1
+pcap10_adaptive_lodo,BOCPD,7,Friday,PortScan,2,False,,,2.0,0.9441,1
+pcap10_adaptive_lodo,AR-BOCPD,1,Tuesday,FTP-Patator,1,False,,,0.1,0.9441,1
+pcap10_adaptive_lodo,AR-BOCPD,2,Wednesday,DoS slowloris,1,False,,,0.1,0.9441,1
+pcap10_adaptive_lodo,AR-BOCPD,3,Wednesday,DoS slowloris,5,False,,,0.1,0.9441,1
+pcap10_adaptive_lodo,AR-BOCPD,4,Thursday,Infiltration,2,False,,,0.1,0.9441,1
+pcap10_adaptive_lodo,AR-BOCPD,5,Friday,Bot,2,False,,,0.1,0.9441,1
+pcap10_adaptive_lodo,AR-BOCPD,6,Friday,PortScan,7,False,,,0.1,0.9441,1
+pcap10_adaptive_lodo,AR-BOCPD,7,Friday,PortScan,2,False,,,0.1,0.9441,1
+pcap10_adaptive_lodo,AE (unsup.),1,Tuesday,FTP-Patator,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_lodo,AE (unsup.),2,Wednesday,DoS slowloris,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_lodo,AE (unsup.),3,Wednesday,DoS slowloris,5,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_lodo,AE (unsup.),4,Thursday,Infiltration,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_lodo,AE (unsup.),5,Friday,Bot,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_lodo,AE (unsup.),6,Friday,PortScan,7,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_lodo,AE (unsup.),7,Friday,PortScan,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_lodo,AE + CUSUM (unsup.),1,Tuesday,FTP-Patator,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_lodo,AE + CUSUM (unsup.),2,Wednesday,DoS slowloris,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_lodo,AE + CUSUM (unsup.),3,Wednesday,DoS slowloris,5,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_lodo,AE + CUSUM (unsup.),4,Thursday,Infiltration,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_lodo,AE + CUSUM (unsup.),5,Friday,Bot,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_lodo,AE + CUSUM (unsup.),6,Friday,PortScan,7,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_lodo,AE + CUSUM (unsup.),7,Friday,PortScan,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_lodo,LSTM-CUSUM,1,Tuesday,FTP-Patator,1,False,,,0.1,0.6434,5
+pcap10_adaptive_lodo,LSTM-CUSUM,2,Wednesday,DoS slowloris,1,False,,,0.1,0.6434,5
+pcap10_adaptive_lodo,LSTM-CUSUM,3,Wednesday,DoS slowloris,5,False,,,0.1,0.6434,5
+pcap10_adaptive_lodo,LSTM-CUSUM,4,Thursday,Infiltration,2,False,,,0.1,0.6434,5
+pcap10_adaptive_lodo,LSTM-CUSUM,5,Friday,Bot,2,False,,,0.1,0.6434,5
+pcap10_adaptive_lodo,LSTM-CUSUM,6,Friday,PortScan,7,False,,,0.1,0.6434,5
+pcap10_adaptive_lodo,LSTM-CUSUM,7,Friday,PortScan,2,False,,,0.1,0.6434,5
+pcap10_adaptive_lodo,LSTM-Shiryaev-Roberts,1,Tuesday,FTP-Patator,1,False,,,0.1,0.6643,5
+pcap10_adaptive_lodo,LSTM-Shiryaev-Roberts,2,Wednesday,DoS slowloris,1,False,,,0.1,0.6643,5
+pcap10_adaptive_lodo,LSTM-Shiryaev-Roberts,3,Wednesday,DoS slowloris,5,False,,,0.1,0.6643,5
+pcap10_adaptive_lodo,LSTM-Shiryaev-Roberts,4,Thursday,Infiltration,2,False,,,0.1,0.6643,5
+pcap10_adaptive_lodo,LSTM-Shiryaev-Roberts,5,Friday,Bot,2,False,,,0.1,0.6643,5
+pcap10_adaptive_lodo,LSTM-Shiryaev-Roberts,6,Friday,PortScan,7,False,,,0.1,0.6643,5
+pcap10_adaptive_lodo,LSTM-Shiryaev-Roberts,7,Friday,PortScan,2,False,,,0.1,0.6643,5
+pcap10_adaptive_lodo,LSTM-GLR-CUSUM,1,Tuesday,FTP-Patator,1,False,,,0.5,0.9301,5
+pcap10_adaptive_lodo,LSTM-GLR-CUSUM,2,Wednesday,DoS slowloris,1,False,,,0.5,0.9301,5
+pcap10_adaptive_lodo,LSTM-GLR-CUSUM,3,Wednesday,DoS slowloris,5,False,,,0.5,0.9301,5
+pcap10_adaptive_lodo,LSTM-GLR-CUSUM,4,Thursday,Infiltration,2,False,,,0.5,0.9301,5
+pcap10_adaptive_lodo,LSTM-GLR-CUSUM,5,Friday,Bot,2,False,,,0.5,0.9301,5
+pcap10_adaptive_lodo,LSTM-GLR-CUSUM,6,Friday,PortScan,7,False,,,0.5,0.9301,5
+pcap10_adaptive_lodo,LSTM-GLR-CUSUM,7,Friday,PortScan,2,True,340.0,True,0.5,0.9301,5
+pcap10_adaptive_lodo,LSTM-Shewhart,1,Tuesday,FTP-Patator,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_lodo,LSTM-Shewhart,2,Wednesday,DoS slowloris,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_lodo,LSTM-Shewhart,3,Wednesday,DoS slowloris,5,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_lodo,LSTM-Shewhart,4,Thursday,Infiltration,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_lodo,LSTM-Shewhart,5,Friday,Bot,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_lodo,LSTM-Shewhart,6,Friday,PortScan,7,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_lodo,LSTM-Shewhart,7,Friday,PortScan,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_static_forward,Shewhart,1,Tuesday,FTP-Patator,1,False,,,1.5,0.6341,1
+pcap10_static_forward,Shewhart,2,Wednesday,DoS slowloris,1,False,,,1.5,0.6341,1
+pcap10_static_forward,Shewhart,3,Wednesday,DoS slowloris,5,False,,,1.5,0.6341,1
+pcap10_static_forward,Shewhart,4,Thursday,Infiltration,2,False,,,1.5,0.6341,1
+pcap10_static_forward,Shewhart,5,Friday,Bot,2,True,30.0,False,1.5,0.6341,1
+pcap10_static_forward,Shewhart,6,Friday,PortScan,7,False,,,1.5,0.6341,1
+pcap10_static_forward,Shewhart,7,Friday,PortScan,2,True,300.0,True,1.5,0.6341,1
+pcap10_static_forward,CUSUM,1,Tuesday,FTP-Patator,1,False,,,3.0,0.8292,1
+pcap10_static_forward,CUSUM,2,Wednesday,DoS slowloris,1,True,100.0,False,3.0,0.8292,1
+pcap10_static_forward,CUSUM,3,Wednesday,DoS slowloris,5,False,,,3.0,0.8292,1
+pcap10_static_forward,CUSUM,4,Thursday,Infiltration,2,False,,,3.0,0.8292,1
+pcap10_static_forward,CUSUM,5,Friday,Bot,2,False,,,3.0,0.8292,1
+pcap10_static_forward,CUSUM,6,Friday,PortScan,7,False,,,3.0,0.8292,1
+pcap10_static_forward,CUSUM,7,Friday,PortScan,2,False,,,3.0,0.8292,1
+pcap10_static_forward,CUSUM-Poisson,1,Tuesday,FTP-Patator,1,False,,,3.0,0.7804,1
+pcap10_static_forward,CUSUM-Poisson,2,Wednesday,DoS slowloris,1,True,0.0,False,3.0,0.7804,1
+pcap10_static_forward,CUSUM-Poisson,3,Wednesday,DoS slowloris,5,False,,,3.0,0.7804,1
+pcap10_static_forward,CUSUM-Poisson,4,Thursday,Infiltration,2,False,,,3.0,0.7804,1
+pcap10_static_forward,CUSUM-Poisson,5,Friday,Bot,2,True,40.0,False,3.0,0.7804,1
+pcap10_static_forward,CUSUM-Poisson,6,Friday,PortScan,7,False,,,3.0,0.7804,1
+pcap10_static_forward,CUSUM-Poisson,7,Friday,PortScan,2,False,,,3.0,0.7804,1
+pcap10_static_forward,GLR-CUSUM,1,Tuesday,FTP-Patator,1,False,,,3.0,0.9267,1
+pcap10_static_forward,GLR-CUSUM,2,Wednesday,DoS slowloris,1,True,0.0,False,3.0,0.9267,1
+pcap10_static_forward,GLR-CUSUM,3,Wednesday,DoS slowloris,5,False,,,3.0,0.9267,1
+pcap10_static_forward,GLR-CUSUM,4,Thursday,Infiltration,2,False,,,3.0,0.9267,1
+pcap10_static_forward,GLR-CUSUM,5,Friday,Bot,2,False,,,3.0,0.9267,1
+pcap10_static_forward,GLR-CUSUM,6,Friday,PortScan,7,False,,,3.0,0.9267,1
+pcap10_static_forward,GLR-CUSUM,7,Friday,PortScan,2,False,,,3.0,0.9267,1
+pcap10_static_forward,MV-GLR (GMF),1,Tuesday,FTP-Patator,1,False,,,1.5,0.7804,1
+pcap10_static_forward,MV-GLR (GMF),2,Wednesday,DoS slowloris,1,True,0.0,False,1.5,0.7804,1
+pcap10_static_forward,MV-GLR (GMF),3,Wednesday,DoS slowloris,5,False,,,1.5,0.7804,1
+pcap10_static_forward,MV-GLR (GMF),4,Thursday,Infiltration,2,False,,,1.5,0.7804,1
+pcap10_static_forward,MV-GLR (GMF),5,Friday,Bot,2,False,,,1.5,0.7804,1
+pcap10_static_forward,MV-GLR (GMF),6,Friday,PortScan,7,True,0.0,True,1.5,0.7804,1
+pcap10_static_forward,MV-GLR (GMF),7,Friday,PortScan,2,True,310.0,True,1.5,0.7804,1
+pcap10_static_forward,Shiryaev-Roberts,1,Tuesday,FTP-Patator,1,False,,,3.0,0.8779,1
+pcap10_static_forward,Shiryaev-Roberts,2,Wednesday,DoS slowloris,1,True,100.0,False,3.0,0.8779,1
+pcap10_static_forward,Shiryaev-Roberts,3,Wednesday,DoS slowloris,5,False,,,3.0,0.8779,1
+pcap10_static_forward,Shiryaev-Roberts,4,Thursday,Infiltration,2,False,,,3.0,0.8779,1
+pcap10_static_forward,Shiryaev-Roberts,5,Friday,Bot,2,False,,,3.0,0.8779,1
+pcap10_static_forward,Shiryaev-Roberts,6,Friday,PortScan,7,True,0.0,True,3.0,0.8779,1
+pcap10_static_forward,Shiryaev-Roberts,7,Friday,PortScan,2,False,,,3.0,0.8779,1
+pcap10_static_forward,NP-CUSUM (adaptive),1,Tuesday,FTP-Patator,1,False,,,0.7,0.7316,1
+pcap10_static_forward,NP-CUSUM (adaptive),2,Wednesday,DoS slowloris,1,False,,,0.7,0.7316,1
+pcap10_static_forward,NP-CUSUM (adaptive),3,Wednesday,DoS slowloris,5,False,,,0.7,0.7316,1
+pcap10_static_forward,NP-CUSUM (adaptive),4,Thursday,Infiltration,2,False,,,0.7,0.7316,1
+pcap10_static_forward,NP-CUSUM (adaptive),5,Friday,Bot,2,False,,,0.7,0.7316,1
+pcap10_static_forward,NP-CUSUM (adaptive),6,Friday,PortScan,7,False,,,0.7,0.7316,1
+pcap10_static_forward,NP-CUSUM (adaptive),7,Friday,PortScan,2,False,,,0.7,0.7316,1
+pcap10_static_forward,Binary-CUSUM,1,Tuesday,FTP-Patator,1,False,,,2.0,0.6828,1
+pcap10_static_forward,Binary-CUSUM,2,Wednesday,DoS slowloris,1,True,0.0,False,2.0,0.6828,1
+pcap10_static_forward,Binary-CUSUM,3,Wednesday,DoS slowloris,5,False,,,2.0,0.6828,1
+pcap10_static_forward,Binary-CUSUM,4,Thursday,Infiltration,2,False,,,2.0,0.6828,1
+pcap10_static_forward,Binary-CUSUM,5,Friday,Bot,2,False,,,2.0,0.6828,1
+pcap10_static_forward,Binary-CUSUM,6,Friday,PortScan,7,False,,,2.0,0.6828,1
+pcap10_static_forward,Binary-CUSUM,7,Friday,PortScan,2,False,,,2.0,0.6828,1
+pcap10_static_forward,EWMA,1,Tuesday,FTP-Patator,1,False,,,2.0,0.6828,1
+pcap10_static_forward,EWMA,2,Wednesday,DoS slowloris,1,True,50.0,False,2.0,0.6828,1
+pcap10_static_forward,EWMA,3,Wednesday,DoS slowloris,5,False,,,2.0,0.6828,1
+pcap10_static_forward,EWMA,4,Thursday,Infiltration,2,False,,,2.0,0.6828,1
+pcap10_static_forward,EWMA,5,Friday,Bot,2,False,,,2.0,0.6828,1
+pcap10_static_forward,EWMA,6,Friday,PortScan,7,False,,,2.0,0.6828,1
+pcap10_static_forward,EWMA,7,Friday,PortScan,2,False,,,2.0,0.6828,1
+pcap10_static_forward,NEWMA,1,Tuesday,FTP-Patator,1,False,,,2.0,0.9267,1
+pcap10_static_forward,NEWMA,2,Wednesday,DoS slowloris,1,True,0.0,False,2.0,0.9267,1
+pcap10_static_forward,NEWMA,3,Wednesday,DoS slowloris,5,False,,,2.0,0.9267,1
+pcap10_static_forward,NEWMA,4,Thursday,Infiltration,2,False,,,2.0,0.9267,1
+pcap10_static_forward,NEWMA,5,Friday,Bot,2,True,60.0,False,2.0,0.9267,1
+pcap10_static_forward,NEWMA,6,Friday,PortScan,7,False,,,2.0,0.9267,1
+pcap10_static_forward,NEWMA,7,Friday,PortScan,2,False,,,2.0,0.9267,1
+pcap10_static_forward,Kernel-CUSUM,1,Tuesday,FTP-Patator,1,False,,,2.0,0.9267,1
+pcap10_static_forward,Kernel-CUSUM,2,Wednesday,DoS slowloris,1,True,0.0,False,2.0,0.9267,1
+pcap10_static_forward,Kernel-CUSUM,3,Wednesday,DoS slowloris,5,False,,,2.0,0.9267,1
+pcap10_static_forward,Kernel-CUSUM,4,Thursday,Infiltration,2,False,,,2.0,0.9267,1
+pcap10_static_forward,Kernel-CUSUM,5,Friday,Bot,2,False,,,2.0,0.9267,1
+pcap10_static_forward,Kernel-CUSUM,6,Friday,PortScan,7,True,0.0,True,2.0,0.9267,1
+pcap10_static_forward,Kernel-CUSUM,7,Friday,PortScan,2,False,,,2.0,0.9267,1
+pcap10_static_forward,NUNC-Local,1,Tuesday,FTP-Patator,1,False,,,1.0,0.9267,1
+pcap10_static_forward,NUNC-Local,2,Wednesday,DoS slowloris,1,True,300.0,False,1.0,0.9267,1
+pcap10_static_forward,NUNC-Local,3,Wednesday,DoS slowloris,5,False,,,1.0,0.9267,1
+pcap10_static_forward,NUNC-Local,4,Thursday,Infiltration,2,False,,,1.0,0.9267,1
+pcap10_static_forward,NUNC-Local,5,Friday,Bot,2,False,,,1.0,0.9267,1
+pcap10_static_forward,NUNC-Local,6,Friday,PortScan,7,False,,,1.0,0.9267,1
+pcap10_static_forward,NUNC-Local,7,Friday,PortScan,2,False,,,1.0,0.9267,1
+pcap10_static_forward,AR-CUSUM,1,Tuesday,FTP-Patator,1,False,,,2.0,0.8292,1
+pcap10_static_forward,AR-CUSUM,2,Wednesday,DoS slowloris,1,True,80.0,False,2.0,0.8292,1
+pcap10_static_forward,AR-CUSUM,3,Wednesday,DoS slowloris,5,False,,,2.0,0.8292,1
+pcap10_static_forward,AR-CUSUM,4,Thursday,Infiltration,2,False,,,2.0,0.8292,1
+pcap10_static_forward,AR-CUSUM,5,Friday,Bot,2,False,,,2.0,0.8292,1
+pcap10_static_forward,AR-CUSUM,6,Friday,PortScan,7,False,,,2.0,0.8292,1
+pcap10_static_forward,AR-CUSUM,7,Friday,PortScan,2,True,340.0,True,2.0,0.8292,1
+pcap10_static_forward,AR-Shiryaev-Roberts,1,Tuesday,FTP-Patator,1,False,,,2.0,0.7316,1
+pcap10_static_forward,AR-Shiryaev-Roberts,2,Wednesday,DoS slowloris,1,True,0.0,False,2.0,0.7316,1
+pcap10_static_forward,AR-Shiryaev-Roberts,3,Wednesday,DoS slowloris,5,False,,,2.0,0.7316,1
+pcap10_static_forward,AR-Shiryaev-Roberts,4,Thursday,Infiltration,2,False,,,2.0,0.7316,1
+pcap10_static_forward,AR-Shiryaev-Roberts,5,Friday,Bot,2,False,,,2.0,0.7316,1
+pcap10_static_forward,AR-Shiryaev-Roberts,6,Friday,PortScan,7,False,,,2.0,0.7316,1
+pcap10_static_forward,AR-Shiryaev-Roberts,7,Friday,PortScan,2,True,340.0,True,2.0,0.7316,1
+pcap10_static_forward,AR-GLR-CUSUM,1,Tuesday,FTP-Patator,1,False,,,2.0,0.8292,1
+pcap10_static_forward,AR-GLR-CUSUM,2,Wednesday,DoS slowloris,1,True,80.0,False,2.0,0.8292,1
+pcap10_static_forward,AR-GLR-CUSUM,3,Wednesday,DoS slowloris,5,False,,,2.0,0.8292,1
+pcap10_static_forward,AR-GLR-CUSUM,4,Thursday,Infiltration,2,False,,,2.0,0.8292,1
+pcap10_static_forward,AR-GLR-CUSUM,5,Friday,Bot,2,True,50.0,False,2.0,0.8292,1
+pcap10_static_forward,AR-GLR-CUSUM,6,Friday,PortScan,7,True,0.0,True,2.0,0.8292,1
+pcap10_static_forward,AR-GLR-CUSUM,7,Friday,PortScan,2,True,310.0,True,2.0,0.8292,1
+pcap10_static_forward,AR-Shewhart,1,Tuesday,FTP-Patator,1,False,,,0.1,0.9755,1
+pcap10_static_forward,AR-Shewhart,2,Wednesday,DoS slowloris,1,False,,,0.1,0.9755,1
+pcap10_static_forward,AR-Shewhart,3,Wednesday,DoS slowloris,5,False,,,0.1,0.9755,1
+pcap10_static_forward,AR-Shewhart,4,Thursday,Infiltration,2,False,,,0.1,0.9755,1
+pcap10_static_forward,AR-Shewhart,5,Friday,Bot,2,False,,,0.1,0.9755,1
+pcap10_static_forward,AR-Shewhart,6,Friday,PortScan,7,False,,,0.1,0.9755,1
+pcap10_static_forward,AR-Shewhart,7,Friday,PortScan,2,False,,,0.1,0.9755,1
+pcap10_static_forward,AR-MV-GLR (GMF),1,Tuesday,FTP-Patator,1,False,,,1.5,0.9755,1
+pcap10_static_forward,AR-MV-GLR (GMF),2,Wednesday,DoS slowloris,1,True,0.0,False,1.5,0.9755,1
+pcap10_static_forward,AR-MV-GLR (GMF),3,Wednesday,DoS slowloris,5,False,,,1.5,0.9755,1
+pcap10_static_forward,AR-MV-GLR (GMF),4,Thursday,Infiltration,2,False,,,1.5,0.9755,1
+pcap10_static_forward,AR-MV-GLR (GMF),5,Friday,Bot,2,False,,,1.5,0.9755,1
+pcap10_static_forward,AR-MV-GLR (GMF),6,Friday,PortScan,7,True,0.0,True,1.5,0.9755,1
+pcap10_static_forward,AR-MV-GLR (GMF),7,Friday,PortScan,2,True,300.0,True,1.5,0.9755,1
+pcap10_static_forward,BOCPD,1,Tuesday,FTP-Patator,1,False,,,1.0,0.9755,1
+pcap10_static_forward,BOCPD,2,Wednesday,DoS slowloris,1,True,30.0,False,1.0,0.9755,1
+pcap10_static_forward,BOCPD,3,Wednesday,DoS slowloris,5,False,,,1.0,0.9755,1
+pcap10_static_forward,BOCPD,4,Thursday,Infiltration,2,False,,,1.0,0.9755,1
+pcap10_static_forward,BOCPD,5,Friday,Bot,2,False,,,1.0,0.9755,1
+pcap10_static_forward,BOCPD,6,Friday,PortScan,7,True,220.0,True,1.0,0.9755,1
+pcap10_static_forward,BOCPD,7,Friday,PortScan,2,True,0.0,True,1.0,0.9755,1
+pcap10_static_forward,AR-BOCPD,1,Tuesday,FTP-Patator,1,False,,,0.5,0.4877,1
+pcap10_static_forward,AR-BOCPD,2,Wednesday,DoS slowloris,1,True,20.0,False,0.5,0.4877,1
+pcap10_static_forward,AR-BOCPD,3,Wednesday,DoS slowloris,5,False,,,0.5,0.4877,1
+pcap10_static_forward,AR-BOCPD,4,Thursday,Infiltration,2,False,,,0.5,0.4877,1
+pcap10_static_forward,AR-BOCPD,5,Friday,Bot,2,False,,,0.5,0.4877,1
+pcap10_static_forward,AR-BOCPD,6,Friday,PortScan,7,True,170.0,True,0.5,0.4877,1
+pcap10_static_forward,AR-BOCPD,7,Friday,PortScan,2,False,,,0.5,0.4877,1
+pcap10_static_forward,AE (unsup.),1,Tuesday,FTP-Patator,1,False,,,2.0,0.7804,1
+pcap10_static_forward,AE (unsup.),2,Wednesday,DoS slowloris,1,True,0.0,False,2.0,0.7804,1
+pcap10_static_forward,AE (unsup.),3,Wednesday,DoS slowloris,5,False,,,2.0,0.7804,1
+pcap10_static_forward,AE (unsup.),4,Thursday,Infiltration,2,False,,,2.0,0.7804,1
+pcap10_static_forward,AE (unsup.),5,Friday,Bot,2,True,30.0,False,2.0,0.7804,1
+pcap10_static_forward,AE (unsup.),6,Friday,PortScan,7,False,,,2.0,0.7804,1
+pcap10_static_forward,AE (unsup.),7,Friday,PortScan,2,True,300.0,True,2.0,0.7804,1
+pcap10_static_forward,AE + CUSUM (unsup.),1,Tuesday,FTP-Patator,1,False,,,2.0,0.9755,1
+pcap10_static_forward,AE + CUSUM (unsup.),2,Wednesday,DoS slowloris,1,True,0.0,False,2.0,0.9755,1
+pcap10_static_forward,AE + CUSUM (unsup.),3,Wednesday,DoS slowloris,5,False,,,2.0,0.9755,1
+pcap10_static_forward,AE + CUSUM (unsup.),4,Thursday,Infiltration,2,False,,,2.0,0.9755,1
+pcap10_static_forward,AE + CUSUM (unsup.),5,Friday,Bot,2,True,70.0,False,2.0,0.9755,1
+pcap10_static_forward,AE + CUSUM (unsup.),6,Friday,PortScan,7,True,0.0,True,2.0,0.9755,1
+pcap10_static_forward,AE + CUSUM (unsup.),7,Friday,PortScan,2,True,310.0,True,2.0,0.9755,1
+pcap10_static_forward,LSTM-CUSUM,1,Tuesday,FTP-Patator,1,False,,,2.0,0.9169,5
+pcap10_static_forward,LSTM-CUSUM,2,Wednesday,DoS slowloris,1,True,40.0,False,2.0,0.9169,5
+pcap10_static_forward,LSTM-CUSUM,3,Wednesday,DoS slowloris,5,False,,,2.0,0.9169,5
+pcap10_static_forward,LSTM-CUSUM,4,Thursday,Infiltration,2,False,,,2.0,0.9169,5
+pcap10_static_forward,LSTM-CUSUM,5,Friday,Bot,2,True,90.0,False,2.0,0.9169,5
+pcap10_static_forward,LSTM-CUSUM,6,Friday,PortScan,7,False,,,2.0,0.9169,5
+pcap10_static_forward,LSTM-CUSUM,7,Friday,PortScan,2,True,330.0,True,2.0,0.9169,5
+pcap10_static_forward,LSTM-Shiryaev-Roberts,1,Tuesday,FTP-Patator,1,False,,,2.0,0.8877,5
+pcap10_static_forward,LSTM-Shiryaev-Roberts,2,Wednesday,DoS slowloris,1,True,20.0,False,2.0,0.8877,5
+pcap10_static_forward,LSTM-Shiryaev-Roberts,3,Wednesday,DoS slowloris,5,False,,,2.0,0.8877,5
+pcap10_static_forward,LSTM-Shiryaev-Roberts,4,Thursday,Infiltration,2,False,,,2.0,0.8877,5
+pcap10_static_forward,LSTM-Shiryaev-Roberts,5,Friday,Bot,2,True,90.0,False,2.0,0.8877,5
+pcap10_static_forward,LSTM-Shiryaev-Roberts,6,Friday,PortScan,7,False,,,2.0,0.8877,5
+pcap10_static_forward,LSTM-Shiryaev-Roberts,7,Friday,PortScan,2,True,340.0,True,2.0,0.8877,5
+pcap10_static_forward,LSTM-GLR-CUSUM,1,Tuesday,FTP-Patator,1,False,,,2.0,0.8194,5
+pcap10_static_forward,LSTM-GLR-CUSUM,2,Wednesday,DoS slowloris,1,True,60.0,False,2.0,0.8194,5
+pcap10_static_forward,LSTM-GLR-CUSUM,3,Wednesday,DoS slowloris,5,False,,,2.0,0.8194,5
+pcap10_static_forward,LSTM-GLR-CUSUM,4,Thursday,Infiltration,2,False,,,2.0,0.8194,5
+pcap10_static_forward,LSTM-GLR-CUSUM,5,Friday,Bot,2,True,50.0,False,2.0,0.8194,5
+pcap10_static_forward,LSTM-GLR-CUSUM,6,Friday,PortScan,7,False,,,2.0,0.8194,5
+pcap10_static_forward,LSTM-GLR-CUSUM,7,Friday,PortScan,2,True,310.0,True,2.0,0.8194,5
+pcap10_static_forward,LSTM-Shewhart,1,Tuesday,FTP-Patator,1,False,,,2.0,0.6536,5
+pcap10_static_forward,LSTM-Shewhart,2,Wednesday,DoS slowloris,1,False,,,2.0,0.6536,5
+pcap10_static_forward,LSTM-Shewhart,3,Wednesday,DoS slowloris,5,False,,,2.0,0.6536,5
+pcap10_static_forward,LSTM-Shewhart,4,Thursday,Infiltration,2,False,,,2.0,0.6536,5
+pcap10_static_forward,LSTM-Shewhart,5,Friday,Bot,2,True,80.0,False,2.0,0.6536,5
+pcap10_static_forward,LSTM-Shewhart,6,Friday,PortScan,7,False,,,2.0,0.6536,5
+pcap10_static_forward,LSTM-Shewhart,7,Friday,PortScan,2,True,310.0,True,2.0,0.6536,5
+pcap10_adaptive_forward,Shewhart,1,Tuesday,FTP-Patator,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,Shewhart,2,Wednesday,DoS slowloris,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,Shewhart,3,Wednesday,DoS slowloris,5,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,Shewhart,4,Thursday,Infiltration,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,Shewhart,5,Friday,Bot,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,Shewhart,6,Friday,PortScan,7,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,Shewhart,7,Friday,PortScan,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,CUSUM,1,Tuesday,FTP-Patator,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,CUSUM,2,Wednesday,DoS slowloris,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,CUSUM,3,Wednesday,DoS slowloris,5,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,CUSUM,4,Thursday,Infiltration,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,CUSUM,5,Friday,Bot,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,CUSUM,6,Friday,PortScan,7,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,CUSUM,7,Friday,PortScan,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,CUSUM-Poisson,1,Tuesday,FTP-Patator,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,CUSUM-Poisson,2,Wednesday,DoS slowloris,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,CUSUM-Poisson,3,Wednesday,DoS slowloris,5,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,CUSUM-Poisson,4,Thursday,Infiltration,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,CUSUM-Poisson,5,Friday,Bot,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,CUSUM-Poisson,6,Friday,PortScan,7,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,CUSUM-Poisson,7,Friday,PortScan,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,GLR-CUSUM,1,Tuesday,FTP-Patator,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,GLR-CUSUM,2,Wednesday,DoS slowloris,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,GLR-CUSUM,3,Wednesday,DoS slowloris,5,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,GLR-CUSUM,4,Thursday,Infiltration,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,GLR-CUSUM,5,Friday,Bot,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,GLR-CUSUM,6,Friday,PortScan,7,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,GLR-CUSUM,7,Friday,PortScan,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,MV-GLR (GMF),1,Tuesday,FTP-Patator,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,MV-GLR (GMF),2,Wednesday,DoS slowloris,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,MV-GLR (GMF),3,Wednesday,DoS slowloris,5,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,MV-GLR (GMF),4,Thursday,Infiltration,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,MV-GLR (GMF),5,Friday,Bot,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,MV-GLR (GMF),6,Friday,PortScan,7,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,MV-GLR (GMF),7,Friday,PortScan,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,Shiryaev-Roberts,1,Tuesday,FTP-Patator,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,Shiryaev-Roberts,2,Wednesday,DoS slowloris,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,Shiryaev-Roberts,3,Wednesday,DoS slowloris,5,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,Shiryaev-Roberts,4,Thursday,Infiltration,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,Shiryaev-Roberts,5,Friday,Bot,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,Shiryaev-Roberts,6,Friday,PortScan,7,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,Shiryaev-Roberts,7,Friday,PortScan,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,NP-CUSUM (adaptive),1,Tuesday,FTP-Patator,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,NP-CUSUM (adaptive),2,Wednesday,DoS slowloris,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,NP-CUSUM (adaptive),3,Wednesday,DoS slowloris,5,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,NP-CUSUM (adaptive),4,Thursday,Infiltration,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,NP-CUSUM (adaptive),5,Friday,Bot,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,NP-CUSUM (adaptive),6,Friday,PortScan,7,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,NP-CUSUM (adaptive),7,Friday,PortScan,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,Binary-CUSUM,1,Tuesday,FTP-Patator,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,Binary-CUSUM,2,Wednesday,DoS slowloris,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,Binary-CUSUM,3,Wednesday,DoS slowloris,5,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,Binary-CUSUM,4,Thursday,Infiltration,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,Binary-CUSUM,5,Friday,Bot,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,Binary-CUSUM,6,Friday,PortScan,7,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,Binary-CUSUM,7,Friday,PortScan,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,EWMA,1,Tuesday,FTP-Patator,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,EWMA,2,Wednesday,DoS slowloris,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,EWMA,3,Wednesday,DoS slowloris,5,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,EWMA,4,Thursday,Infiltration,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,EWMA,5,Friday,Bot,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,EWMA,6,Friday,PortScan,7,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,EWMA,7,Friday,PortScan,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,NEWMA,1,Tuesday,FTP-Patator,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,NEWMA,2,Wednesday,DoS slowloris,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,NEWMA,3,Wednesday,DoS slowloris,5,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,NEWMA,4,Thursday,Infiltration,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,NEWMA,5,Friday,Bot,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,NEWMA,6,Friday,PortScan,7,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,NEWMA,7,Friday,PortScan,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,Kernel-CUSUM,1,Tuesday,FTP-Patator,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,Kernel-CUSUM,2,Wednesday,DoS slowloris,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,Kernel-CUSUM,3,Wednesday,DoS slowloris,5,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,Kernel-CUSUM,4,Thursday,Infiltration,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,Kernel-CUSUM,5,Friday,Bot,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,Kernel-CUSUM,6,Friday,PortScan,7,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,Kernel-CUSUM,7,Friday,PortScan,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,NUNC-Local,1,Tuesday,FTP-Patator,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,NUNC-Local,2,Wednesday,DoS slowloris,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,NUNC-Local,3,Wednesday,DoS slowloris,5,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,NUNC-Local,4,Thursday,Infiltration,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,NUNC-Local,5,Friday,Bot,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,NUNC-Local,6,Friday,PortScan,7,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,NUNC-Local,7,Friday,PortScan,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,AR-CUSUM,1,Tuesday,FTP-Patator,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,AR-CUSUM,2,Wednesday,DoS slowloris,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,AR-CUSUM,3,Wednesday,DoS slowloris,5,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,AR-CUSUM,4,Thursday,Infiltration,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,AR-CUSUM,5,Friday,Bot,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,AR-CUSUM,6,Friday,PortScan,7,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,AR-CUSUM,7,Friday,PortScan,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,AR-Shiryaev-Roberts,1,Tuesday,FTP-Patator,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,AR-Shiryaev-Roberts,2,Wednesday,DoS slowloris,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,AR-Shiryaev-Roberts,3,Wednesday,DoS slowloris,5,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,AR-Shiryaev-Roberts,4,Thursday,Infiltration,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,AR-Shiryaev-Roberts,5,Friday,Bot,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,AR-Shiryaev-Roberts,6,Friday,PortScan,7,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,AR-Shiryaev-Roberts,7,Friday,PortScan,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,AR-GLR-CUSUM,1,Tuesday,FTP-Patator,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,AR-GLR-CUSUM,2,Wednesday,DoS slowloris,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,AR-GLR-CUSUM,3,Wednesday,DoS slowloris,5,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,AR-GLR-CUSUM,4,Thursday,Infiltration,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,AR-GLR-CUSUM,5,Friday,Bot,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,AR-GLR-CUSUM,6,Friday,PortScan,7,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,AR-GLR-CUSUM,7,Friday,PortScan,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,AR-Shewhart,1,Tuesday,FTP-Patator,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,AR-Shewhart,2,Wednesday,DoS slowloris,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,AR-Shewhart,3,Wednesday,DoS slowloris,5,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,AR-Shewhart,4,Thursday,Infiltration,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,AR-Shewhart,5,Friday,Bot,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,AR-Shewhart,6,Friday,PortScan,7,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,AR-Shewhart,7,Friday,PortScan,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,AR-MV-GLR (GMF),1,Tuesday,FTP-Patator,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,AR-MV-GLR (GMF),2,Wednesday,DoS slowloris,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,AR-MV-GLR (GMF),3,Wednesday,DoS slowloris,5,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,AR-MV-GLR (GMF),4,Thursday,Infiltration,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,AR-MV-GLR (GMF),5,Friday,Bot,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,AR-MV-GLR (GMF),6,Friday,PortScan,7,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,AR-MV-GLR (GMF),7,Friday,PortScan,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,BOCPD,1,Tuesday,FTP-Patator,1,False,,,2.0,0.8292,1
+pcap10_adaptive_forward,BOCPD,2,Wednesday,DoS slowloris,1,True,30.0,False,2.0,0.8292,1
+pcap10_adaptive_forward,BOCPD,3,Wednesday,DoS slowloris,5,False,,,2.0,0.8292,1
+pcap10_adaptive_forward,BOCPD,4,Thursday,Infiltration,2,False,,,2.0,0.8292,1
+pcap10_adaptive_forward,BOCPD,5,Friday,Bot,2,False,,,2.0,0.8292,1
+pcap10_adaptive_forward,BOCPD,6,Friday,PortScan,7,True,230.0,True,2.0,0.8292,1
+pcap10_adaptive_forward,BOCPD,7,Friday,PortScan,2,False,,,2.0,0.8292,1
+pcap10_adaptive_forward,AR-BOCPD,1,Tuesday,FTP-Patator,1,False,,,5.0,0.7316,1
+pcap10_adaptive_forward,AR-BOCPD,2,Wednesday,DoS slowloris,1,True,250.0,False,5.0,0.7316,1
+pcap10_adaptive_forward,AR-BOCPD,3,Wednesday,DoS slowloris,5,False,,,5.0,0.7316,1
+pcap10_adaptive_forward,AR-BOCPD,4,Thursday,Infiltration,2,False,,,5.0,0.7316,1
+pcap10_adaptive_forward,AR-BOCPD,5,Friday,Bot,2,True,90.0,False,5.0,0.7316,1
+pcap10_adaptive_forward,AR-BOCPD,6,Friday,PortScan,7,True,0.0,True,5.0,0.7316,1
+pcap10_adaptive_forward,AR-BOCPD,7,Friday,PortScan,2,True,0.0,True,5.0,0.7316,1
+pcap10_adaptive_forward,AE (unsup.),1,Tuesday,FTP-Patator,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,AE (unsup.),2,Wednesday,DoS slowloris,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,AE (unsup.),3,Wednesday,DoS slowloris,5,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,AE (unsup.),4,Thursday,Infiltration,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,AE (unsup.),5,Friday,Bot,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,AE (unsup.),6,Friday,PortScan,7,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,AE (unsup.),7,Friday,PortScan,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,AE + CUSUM (unsup.),1,Tuesday,FTP-Patator,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,AE + CUSUM (unsup.),2,Wednesday,DoS slowloris,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,AE + CUSUM (unsup.),3,Wednesday,DoS slowloris,5,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,AE + CUSUM (unsup.),4,Thursday,Infiltration,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,AE + CUSUM (unsup.),5,Friday,Bot,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,AE + CUSUM (unsup.),6,Friday,PortScan,7,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,AE + CUSUM (unsup.),7,Friday,PortScan,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,LSTM-CUSUM,1,Tuesday,FTP-Patator,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,LSTM-CUSUM,2,Wednesday,DoS slowloris,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,LSTM-CUSUM,3,Wednesday,DoS slowloris,5,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,LSTM-CUSUM,4,Thursday,Infiltration,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,LSTM-CUSUM,5,Friday,Bot,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,LSTM-CUSUM,6,Friday,PortScan,7,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,LSTM-CUSUM,7,Friday,PortScan,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,LSTM-Shiryaev-Roberts,1,Tuesday,FTP-Patator,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,LSTM-Shiryaev-Roberts,2,Wednesday,DoS slowloris,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,LSTM-Shiryaev-Roberts,3,Wednesday,DoS slowloris,5,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,LSTM-Shiryaev-Roberts,4,Thursday,Infiltration,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,LSTM-Shiryaev-Roberts,5,Friday,Bot,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,LSTM-Shiryaev-Roberts,6,Friday,PortScan,7,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,LSTM-Shiryaev-Roberts,7,Friday,PortScan,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,LSTM-GLR-CUSUM,1,Tuesday,FTP-Patator,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,LSTM-GLR-CUSUM,2,Wednesday,DoS slowloris,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,LSTM-GLR-CUSUM,3,Wednesday,DoS slowloris,5,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,LSTM-GLR-CUSUM,4,Thursday,Infiltration,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,LSTM-GLR-CUSUM,5,Friday,Bot,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,LSTM-GLR-CUSUM,6,Friday,PortScan,7,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,LSTM-GLR-CUSUM,7,Friday,PortScan,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,LSTM-Shewhart,1,Tuesday,FTP-Patator,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,LSTM-Shewhart,2,Wednesday,DoS slowloris,1,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,LSTM-Shewhart,3,Wednesday,DoS slowloris,5,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,LSTM-Shewhart,4,Thursday,Infiltration,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,LSTM-Shewhart,5,Friday,Bot,2,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,LSTM-Shewhart,6,Friday,PortScan,7,n/r,n/r,n/r,n/r,n/r,
+pcap10_adaptive_forward,LSTM-Shewhart,7,Friday,PortScan,2,n/r,n/r,n/r,n/r,n/r,
+pcap60_static_lodo,Shewhart,1,Tuesday,FTP-Patator,1,False,,,1.0,0.8019,1
+pcap60_static_lodo,Shewhart,2,Wednesday,DoS slowloris,1,False,,,1.0,0.8019,1
+pcap60_static_lodo,Shewhart,3,Wednesday,DoS slowloris,5,False,,,1.0,0.8019,1
+pcap60_static_lodo,Shewhart,4,Thursday,Infiltration,2,False,,,1.0,0.8019,1
+pcap60_static_lodo,Shewhart,5,Friday,Bot,2,False,,,1.0,0.8019,1
+pcap60_static_lodo,Shewhart,6,Friday,PortScan,7,True,0.0,True,1.0,0.8019,1
+pcap60_static_lodo,Shewhart,7,Friday,PortScan,2,True,300.0,True,1.0,0.8019,1
+pcap60_static_lodo,CUSUM,1,Tuesday,FTP-Patator,1,False,,,0.5,0.9762,1
+pcap60_static_lodo,CUSUM,2,Wednesday,DoS slowloris,1,False,,,0.5,0.9762,1
+pcap60_static_lodo,CUSUM,3,Wednesday,DoS slowloris,5,False,,,0.5,0.9762,1
+pcap60_static_lodo,CUSUM,4,Thursday,Infiltration,2,False,,,0.5,0.9762,1
+pcap60_static_lodo,CUSUM,5,Friday,Bot,2,False,,,0.5,0.9762,1
+pcap60_static_lodo,CUSUM,6,Friday,PortScan,7,False,,,0.5,0.9762,1
+pcap60_static_lodo,CUSUM,7,Friday,PortScan,2,False,,,0.5,0.9762,1
+pcap60_static_lodo,CUSUM-Poisson,1,Tuesday,FTP-Patator,1,False,,,0.5,0.9413,1
+pcap60_static_lodo,CUSUM-Poisson,2,Wednesday,DoS slowloris,1,True,60.0,False,0.5,0.9413,1
+pcap60_static_lodo,CUSUM-Poisson,3,Wednesday,DoS slowloris,5,False,,,0.5,0.9413,1
+pcap60_static_lodo,CUSUM-Poisson,4,Thursday,Infiltration,2,False,,,0.5,0.9413,1
+pcap60_static_lodo,CUSUM-Poisson,5,Friday,Bot,2,False,,,0.5,0.9413,1
+pcap60_static_lodo,CUSUM-Poisson,6,Friday,PortScan,7,False,,,0.5,0.9413,1
+pcap60_static_lodo,CUSUM-Poisson,7,Friday,PortScan,2,False,,,0.5,0.9413,1
+pcap60_static_lodo,GLR-CUSUM,1,Tuesday,FTP-Patator,1,False,,,0.7,0.9064,1
+pcap60_static_lodo,GLR-CUSUM,2,Wednesday,DoS slowloris,1,True,120.0,False,0.7,0.9064,1
+pcap60_static_lodo,GLR-CUSUM,3,Wednesday,DoS slowloris,5,False,,,0.7,0.9064,1
+pcap60_static_lodo,GLR-CUSUM,4,Thursday,Infiltration,2,False,,,0.7,0.9064,1
+pcap60_static_lodo,GLR-CUSUM,5,Friday,Bot,2,False,,,0.7,0.9064,1
+pcap60_static_lodo,GLR-CUSUM,6,Friday,PortScan,7,True,0.0,True,0.7,0.9064,1
+pcap60_static_lodo,GLR-CUSUM,7,Friday,PortScan,2,False,,,0.7,0.9064,1
+pcap60_static_lodo,MV-GLR (GMF),1,Tuesday,FTP-Patator,1,False,,,0.3,0.767,1
+pcap60_static_lodo,MV-GLR (GMF),2,Wednesday,DoS slowloris,1,False,,,0.3,0.767,1
+pcap60_static_lodo,MV-GLR (GMF),3,Wednesday,DoS slowloris,5,False,,,0.3,0.767,1
+pcap60_static_lodo,MV-GLR (GMF),4,Thursday,Infiltration,2,False,,,0.3,0.767,1
+pcap60_static_lodo,MV-GLR (GMF),5,Friday,Bot,2,False,,,0.3,0.767,1
+pcap60_static_lodo,MV-GLR (GMF),6,Friday,PortScan,7,False,,,0.3,0.767,1
+pcap60_static_lodo,MV-GLR (GMF),7,Friday,PortScan,2,True,300.0,True,0.3,0.767,1
+pcap60_static_lodo,Shiryaev-Roberts,1,Tuesday,FTP-Patator,1,False,,,0.5,0.9762,1
+pcap60_static_lodo,Shiryaev-Roberts,2,Wednesday,DoS slowloris,1,False,,,0.5,0.9762,1
+pcap60_static_lodo,Shiryaev-Roberts,3,Wednesday,DoS slowloris,5,False,,,0.5,0.9762,1
+pcap60_static_lodo,Shiryaev-Roberts,4,Thursday,Infiltration,2,False,,,0.5,0.9762,1
+pcap60_static_lodo,Shiryaev-Roberts,5,Friday,Bot,2,False,,,0.5,0.9762,1
+pcap60_static_lodo,Shiryaev-Roberts,6,Friday,PortScan,7,False,,,0.5,0.9762,1
+pcap60_static_lodo,Shiryaev-Roberts,7,Friday,PortScan,2,False,,,0.5,0.9762,1
+pcap60_static_lodo,NP-CUSUM (adaptive),1,Tuesday,FTP-Patator,1,False,,,0.7,0.9413,1
+pcap60_static_lodo,NP-CUSUM (adaptive),2,Wednesday,DoS slowloris,1,False,,,0.7,0.9413,1
+pcap60_static_lodo,NP-CUSUM (adaptive),3,Wednesday,DoS slowloris,5,False,,,0.7,0.9413,1
+pcap60_static_lodo,NP-CUSUM (adaptive),4,Thursday,Infiltration,2,False,,,0.7,0.9413,1
+pcap60_static_lodo,NP-CUSUM (adaptive),5,Friday,Bot,2,False,,,0.7,0.9413,1
+pcap60_static_lodo,NP-CUSUM (adaptive),6,Friday,PortScan,7,False,,,0.7,0.9413,1
+pcap60_static_lodo,NP-CUSUM (adaptive),7,Friday,PortScan,2,False,,,0.7,0.9413,1
+pcap60_static_lodo,Binary-CUSUM,1,Tuesday,FTP-Patator,1,False,,,0.1,0.6973,1
+pcap60_static_lodo,Binary-CUSUM,2,Wednesday,DoS slowloris,1,False,,,0.1,0.6973,1
+pcap60_static_lodo,Binary-CUSUM,3,Wednesday,DoS slowloris,5,False,,,0.1,0.6973,1
+pcap60_static_lodo,Binary-CUSUM,4,Thursday,Infiltration,2,False,,,0.1,0.6973,1
+pcap60_static_lodo,Binary-CUSUM,5,Friday,Bot,2,False,,,0.1,0.6973,1
+pcap60_static_lodo,Binary-CUSUM,6,Friday,PortScan,7,False,,,0.1,0.6973,1
+pcap60_static_lodo,Binary-CUSUM,7,Friday,PortScan,2,False,,,0.1,0.6973,1
+pcap60_static_lodo,EWMA,1,Tuesday,FTP-Patator,1,False,,,0.5,0.8716,1
+pcap60_static_lodo,EWMA,2,Wednesday,DoS slowloris,1,False,,,0.5,0.8716,1
+pcap60_static_lodo,EWMA,3,Wednesday,DoS slowloris,5,False,,,0.5,0.8716,1
+pcap60_static_lodo,EWMA,4,Thursday,Infiltration,2,False,,,0.5,0.8716,1
+pcap60_static_lodo,EWMA,5,Friday,Bot,2,False,,,0.5,0.8716,1
+pcap60_static_lodo,EWMA,6,Friday,PortScan,7,False,,,0.5,0.8716,1
+pcap60_static_lodo,EWMA,7,Friday,PortScan,2,False,,,0.5,0.8716,1
+pcap60_static_lodo,NEWMA,1,Tuesday,FTP-Patator,1,False,,,0.5,0.4532,1
+pcap60_static_lodo,NEWMA,2,Wednesday,DoS slowloris,1,False,,,0.5,0.4532,1
+pcap60_static_lodo,NEWMA,3,Wednesday,DoS slowloris,5,False,,,0.5,0.4532,1
+pcap60_static_lodo,NEWMA,4,Thursday,Infiltration,2,False,,,0.5,0.4532,1
+pcap60_static_lodo,NEWMA,5,Friday,Bot,2,False,,,0.5,0.4532,1
+pcap60_static_lodo,NEWMA,6,Friday,PortScan,7,False,,,0.5,0.4532,1
+pcap60_static_lodo,NEWMA,7,Friday,PortScan,2,False,,,0.5,0.4532,1
+pcap60_static_lodo,Kernel-CUSUM,1,Tuesday,FTP-Patator,1,n/r,n/r,n/r,n/r,n/r,
+pcap60_static_lodo,Kernel-CUSUM,2,Wednesday,DoS slowloris,1,n/r,n/r,n/r,n/r,n/r,
+pcap60_static_lodo,Kernel-CUSUM,3,Wednesday,DoS slowloris,5,n/r,n/r,n/r,n/r,n/r,
+pcap60_static_lodo,Kernel-CUSUM,4,Thursday,Infiltration,2,n/r,n/r,n/r,n/r,n/r,
+pcap60_static_lodo,Kernel-CUSUM,5,Friday,Bot,2,n/r,n/r,n/r,n/r,n/r,
+pcap60_static_lodo,Kernel-CUSUM,6,Friday,PortScan,7,n/r,n/r,n/r,n/r,n/r,
+pcap60_static_lodo,Kernel-CUSUM,7,Friday,PortScan,2,n/r,n/r,n/r,n/r,n/r,
+pcap60_static_lodo,NUNC-Local,1,Tuesday,FTP-Patator,1,False,,,1.0,0.9762,1
+pcap60_static_lodo,NUNC-Local,2,Wednesday,DoS slowloris,1,False,,,1.0,0.9762,1
+pcap60_static_lodo,NUNC-Local,3,Wednesday,DoS slowloris,5,False,,,1.0,0.9762,1
+pcap60_static_lodo,NUNC-Local,4,Thursday,Infiltration,2,False,,,1.0,0.9762,1
+pcap60_static_lodo,NUNC-Local,5,Friday,Bot,2,False,,,1.0,0.9762,1
+pcap60_static_lodo,NUNC-Local,6,Friday,PortScan,7,False,,,1.0,0.9762,1
+pcap60_static_lodo,NUNC-Local,7,Friday,PortScan,2,False,,,1.0,0.9762,1
+pcap60_static_lodo,AR-CUSUM,1,Tuesday,FTP-Patator,1,False,,,0.7,0.7321,1
+pcap60_static_lodo,AR-CUSUM,2,Wednesday,DoS slowloris,1,True,0.0,False,0.7,0.7321,1
+pcap60_static_lodo,AR-CUSUM,3,Wednesday,DoS slowloris,5,False,,,0.7,0.7321,1
+pcap60_static_lodo,AR-CUSUM,4,Thursday,Infiltration,2,False,,,0.7,0.7321,1
+pcap60_static_lodo,AR-CUSUM,5,Friday,Bot,2,False,,,0.7,0.7321,1
+pcap60_static_lodo,AR-CUSUM,6,Friday,PortScan,7,False,,,0.7,0.7321,1
+pcap60_static_lodo,AR-CUSUM,7,Friday,PortScan,2,False,,,0.7,0.7321,1
+pcap60_static_lodo,AR-Shiryaev-Roberts,1,Tuesday,FTP-Patator,1,False,,,0.7,0.767,1
+pcap60_static_lodo,AR-Shiryaev-Roberts,2,Wednesday,DoS slowloris,1,True,0.0,False,0.7,0.767,1
+pcap60_static_lodo,AR-Shiryaev-Roberts,3,Wednesday,DoS slowloris,5,False,,,0.7,0.767,1
+pcap60_static_lodo,AR-Shiryaev-Roberts,4,Thursday,Infiltration,2,False,,,0.7,0.767,1
+pcap60_static_lodo,AR-Shiryaev-Roberts,5,Friday,Bot,2,False,,,0.7,0.767,1
+pcap60_static_lodo,AR-Shiryaev-Roberts,6,Friday,PortScan,7,False,,,0.7,0.767,1
+pcap60_static_lodo,AR-Shiryaev-Roberts,7,Friday,PortScan,2,False,,,0.7,0.767,1
+pcap60_static_lodo,AR-GLR-CUSUM,1,Tuesday,FTP-Patator,1,False,,,1.5,0.9413,1
+pcap60_static_lodo,AR-GLR-CUSUM,2,Wednesday,DoS slowloris,1,True,180.0,False,1.5,0.9413,1
+pcap60_static_lodo,AR-GLR-CUSUM,3,Wednesday,DoS slowloris,5,False,,,1.5,0.9413,1
+pcap60_static_lodo,AR-GLR-CUSUM,4,Thursday,Infiltration,2,False,,,1.5,0.9413,1
+pcap60_static_lodo,AR-GLR-CUSUM,5,Friday,Bot,2,False,,,1.5,0.9413,1
+pcap60_static_lodo,AR-GLR-CUSUM,6,Friday,PortScan,7,False,,,1.5,0.9413,1
+pcap60_static_lodo,AR-GLR-CUSUM,7,Friday,PortScan,2,True,300.0,True,1.5,0.9413,1
+pcap60_static_lodo,AR-Shewhart,1,Tuesday,FTP-Patator,1,False,,,1.0,0.9413,1
+pcap60_static_lodo,AR-Shewhart,2,Wednesday,DoS slowloris,1,False,,,1.0,0.9413,1
+pcap60_static_lodo,AR-Shewhart,3,Wednesday,DoS slowloris,5,False,,,1.0,0.9413,1
+pcap60_static_lodo,AR-Shewhart,4,Thursday,Infiltration,2,False,,,1.0,0.9413,1
+pcap60_static_lodo,AR-Shewhart,5,Friday,Bot,2,False,,,1.0,0.9413,1
+pcap60_static_lodo,AR-Shewhart,6,Friday,PortScan,7,False,,,1.0,0.9413,1
+pcap60_static_lodo,AR-Shewhart,7,Friday,PortScan,2,True,300.0,True,1.0,0.9413,1
+pcap60_static_lodo,AR-MV-GLR (GMF),1,Tuesday,FTP-Patator,1,False,,,0.7,0.4184,1
+pcap60_static_lodo,AR-MV-GLR (GMF),2,Wednesday,DoS slowloris,1,True,0.0,False,0.7,0.4184,1
+pcap60_static_lodo,AR-MV-GLR (GMF),3,Wednesday,DoS slowloris,5,False,,,0.7,0.4184,1
+pcap60_static_lodo,AR-MV-GLR (GMF),4,Thursday,Infiltration,2,False,,,0.7,0.4184,1
+pcap60_static_lodo,AR-MV-GLR (GMF),5,Friday,Bot,2,False,,,0.7,0.4184,1
+pcap60_static_lodo,AR-MV-GLR (GMF),6,Friday,PortScan,7,False,,,0.7,0.4184,1
+pcap60_static_lodo,AR-MV-GLR (GMF),7,Friday,PortScan,2,True,300.0,True,0.7,0.4184,1
+pcap60_static_lodo,BOCPD,1,Tuesday,FTP-Patator,1,False,,,0.7,0.9413,1
+pcap60_static_lodo,BOCPD,2,Wednesday,DoS slowloris,1,False,,,0.7,0.9413,1
+pcap60_static_lodo,BOCPD,3,Wednesday,DoS slowloris,5,False,,,0.7,0.9413,1
+pcap60_static_lodo,BOCPD,4,Thursday,Infiltration,2,False,,,0.7,0.9413,1
+pcap60_static_lodo,BOCPD,5,Friday,Bot,2,False,,,0.7,0.9413,1
+pcap60_static_lodo,BOCPD,6,Friday,PortScan,7,False,,,0.7,0.9413,1
+pcap60_static_lodo,BOCPD,7,Friday,PortScan,2,False,,,0.7,0.9413,1
+pcap60_static_lodo,AR-BOCPD,1,Tuesday,FTP-Patator,1,False,,,0.5,0.6275,1
+pcap60_static_lodo,AR-BOCPD,2,Wednesday,DoS slowloris,1,True,180.0,False,0.5,0.6275,1
+pcap60_static_lodo,AR-BOCPD,3,Wednesday,DoS slowloris,5,False,,,0.5,0.6275,1
+pcap60_static_lodo,AR-BOCPD,4,Thursday,Infiltration,2,False,,,0.5,0.6275,1
+pcap60_static_lodo,AR-BOCPD,5,Friday,Bot,2,False,,,0.5,0.6275,1
+pcap60_static_lodo,AR-BOCPD,6,Friday,PortScan,7,False,,,0.5,0.6275,1
+pcap60_static_lodo,AR-BOCPD,7,Friday,PortScan,2,False,,,0.5,0.6275,1
+pcap60_static_lodo,AE (unsup.),1,Tuesday,FTP-Patator,1,False,,,1.0,0.9064,1
+pcap60_static_lodo,AE (unsup.),2,Wednesday,DoS slowloris,1,False,,,1.0,0.9064,1
+pcap60_static_lodo,AE (unsup.),3,Wednesday,DoS slowloris,5,False,,,1.0,0.9064,1
+pcap60_static_lodo,AE (unsup.),4,Thursday,Infiltration,2,False,,,1.0,0.9064,1
+pcap60_static_lodo,AE (unsup.),5,Friday,Bot,2,False,,,1.0,0.9064,1
+pcap60_static_lodo,AE (unsup.),6,Friday,PortScan,7,False,,,1.0,0.9064,1
+pcap60_static_lodo,AE (unsup.),7,Friday,PortScan,2,True,300.0,True,1.0,0.9064,1
+pcap60_static_lodo,AE + CUSUM (unsup.),1,Tuesday,FTP-Patator,1,False,,,0.7,0.9064,1
+pcap60_static_lodo,AE + CUSUM (unsup.),2,Wednesday,DoS slowloris,1,True,240.0,False,0.7,0.9064,1
+pcap60_static_lodo,AE + CUSUM (unsup.),3,Wednesday,DoS slowloris,5,False,,,0.7,0.9064,1
+pcap60_static_lodo,AE + CUSUM (unsup.),4,Thursday,Infiltration,2,False,,,0.7,0.9064,1
+pcap60_static_lodo,AE + CUSUM (unsup.),5,Friday,Bot,2,True,60.0,False,0.7,0.9064,1
+pcap60_static_lodo,AE + CUSUM (unsup.),6,Friday,PortScan,7,False,,,0.7,0.9064,1
+pcap60_static_lodo,AE + CUSUM (unsup.),7,Friday,PortScan,2,False,,,0.7,0.9064,1
+pcap60_static_lodo,LSTM-CUSUM,1,Tuesday,FTP-Patator,1,False,,,0.3,0.4951,5
+pcap60_static_lodo,LSTM-CUSUM,2,Wednesday,DoS slowloris,1,False,,,0.3,0.4951,5
+pcap60_static_lodo,LSTM-CUSUM,3,Wednesday,DoS slowloris,5,False,,,0.3,0.4951,5
+pcap60_static_lodo,LSTM-CUSUM,4,Thursday,Infiltration,2,False,,,0.3,0.4951,5
+pcap60_static_lodo,LSTM-CUSUM,5,Friday,Bot,2,False,,,0.3,0.4951,5
+pcap60_static_lodo,LSTM-CUSUM,6,Friday,PortScan,7,False,,,0.3,0.4951,5
+pcap60_static_lodo,LSTM-CUSUM,7,Friday,PortScan,2,False,,,0.3,0.4951,5
+pcap60_static_lodo,LSTM-Shiryaev-Roberts,1,Tuesday,FTP-Patator,1,False,,,0.5,0.9483,5
+pcap60_static_lodo,LSTM-Shiryaev-Roberts,2,Wednesday,DoS slowloris,1,False,,,0.5,0.9483,5
+pcap60_static_lodo,LSTM-Shiryaev-Roberts,3,Wednesday,DoS slowloris,5,False,,,0.5,0.9483,5
+pcap60_static_lodo,LSTM-Shiryaev-Roberts,4,Thursday,Infiltration,2,False,,,0.5,0.9483,5
+pcap60_static_lodo,LSTM-Shiryaev-Roberts,5,Friday,Bot,2,False,,,0.5,0.9483,5
+pcap60_static_lodo,LSTM-Shiryaev-Roberts,6,Friday,PortScan,7,False,,,0.5,0.9483,5
+pcap60_static_lodo,LSTM-Shiryaev-Roberts,7,Friday,PortScan,2,False,,,0.5,0.9483,5
+pcap60_static_lodo,LSTM-GLR-CUSUM,1,Tuesday,FTP-Patator,1,False,,,0.7,0.3974,5
+pcap60_static_lodo,LSTM-GLR-CUSUM,2,Wednesday,DoS slowloris,1,False,,,0.7,0.3974,5
+pcap60_static_lodo,LSTM-GLR-CUSUM,3,Wednesday,DoS slowloris,5,False,,,0.7,0.3974,5
+pcap60_static_lodo,LSTM-GLR-CUSUM,4,Thursday,Infiltration,2,False,,,0.7,0.3974,5
+pcap60_static_lodo,LSTM-GLR-CUSUM,5,Friday,Bot,2,False,,,0.7,0.3974,5
+pcap60_static_lodo,LSTM-GLR-CUSUM,6,Friday,PortScan,7,False,,,0.7,0.3974,5
+pcap60_static_lodo,LSTM-GLR-CUSUM,7,Friday,PortScan,2,True,300.0,True,0.7,0.3974,5
+pcap60_static_lodo,LSTM-Shewhart,1,Tuesday,FTP-Patator,1,False,,,1.5,0.9831,5
+pcap60_static_lodo,LSTM-Shewhart,2,Wednesday,DoS slowloris,1,False,,,1.5,0.9831,5
+pcap60_static_lodo,LSTM-Shewhart,3,Wednesday,DoS slowloris,5,False,,,1.5,0.9831,5
+pcap60_static_lodo,LSTM-Shewhart,4,Thursday,Infiltration,2,False,,,1.5,0.9831,5
+pcap60_static_lodo,LSTM-Shewhart,5,Friday,Bot,2,False,,,1.5,0.9831,5
+pcap60_static_lodo,LSTM-Shewhart,6,Friday,PortScan,7,False,,,1.5,0.9831,5
+pcap60_static_lodo,LSTM-Shewhart,7,Friday,PortScan,2,True,300.0,True,1.5,0.9831,5
+pcap60_adaptive_lodo,Shewhart,1,Tuesday,FTP-Patator,1,False,,,0.3,0.3835,1
+pcap60_adaptive_lodo,Shewhart,2,Wednesday,DoS slowloris,1,False,,,0.3,0.3835,1
+pcap60_adaptive_lodo,Shewhart,3,Wednesday,DoS slowloris,5,False,,,0.3,0.3835,1
+pcap60_adaptive_lodo,Shewhart,4,Thursday,Infiltration,2,False,,,0.3,0.3835,1
+pcap60_adaptive_lodo,Shewhart,5,Friday,Bot,2,False,,,0.3,0.3835,1
+pcap60_adaptive_lodo,Shewhart,6,Friday,PortScan,7,True,0.0,True,0.3,0.3835,1
+pcap60_adaptive_lodo,Shewhart,7,Friday,PortScan,2,True,300.0,True,0.3,0.3835,1
+pcap60_adaptive_lodo,CUSUM,1,Tuesday,FTP-Patator,1,False,,,0.3,0.767,1
+pcap60_adaptive_lodo,CUSUM,2,Wednesday,DoS slowloris,1,True,0.0,False,0.3,0.767,1
+pcap60_adaptive_lodo,CUSUM,3,Wednesday,DoS slowloris,5,False,,,0.3,0.767,1
+pcap60_adaptive_lodo,CUSUM,4,Thursday,Infiltration,2,False,,,0.3,0.767,1
+pcap60_adaptive_lodo,CUSUM,5,Friday,Bot,2,False,,,0.3,0.767,1
+pcap60_adaptive_lodo,CUSUM,6,Friday,PortScan,7,True,0.0,True,0.3,0.767,1
+pcap60_adaptive_lodo,CUSUM,7,Friday,PortScan,2,True,180.0,True,0.3,0.767,1
+pcap60_adaptive_lodo,CUSUM-Poisson,1,Tuesday,FTP-Patator,1,False,,,0.1,0.244,1
+pcap60_adaptive_lodo,CUSUM-Poisson,2,Wednesday,DoS slowloris,1,False,,,0.1,0.244,1
+pcap60_adaptive_lodo,CUSUM-Poisson,3,Wednesday,DoS slowloris,5,False,,,0.1,0.244,1
+pcap60_adaptive_lodo,CUSUM-Poisson,4,Thursday,Infiltration,2,False,,,0.1,0.244,1
+pcap60_adaptive_lodo,CUSUM-Poisson,5,Friday,Bot,2,False,,,0.1,0.244,1
+pcap60_adaptive_lodo,CUSUM-Poisson,6,Friday,PortScan,7,False,,,0.1,0.244,1
+pcap60_adaptive_lodo,CUSUM-Poisson,7,Friday,PortScan,2,False,,,0.1,0.244,1
+pcap60_adaptive_lodo,GLR-CUSUM,1,Tuesday,FTP-Patator,1,False,,,0.3,0.7321,1
+pcap60_adaptive_lodo,GLR-CUSUM,2,Wednesday,DoS slowloris,1,True,0.0,False,0.3,0.7321,1
+pcap60_adaptive_lodo,GLR-CUSUM,3,Wednesday,DoS slowloris,5,False,,,0.3,0.7321,1
+pcap60_adaptive_lodo,GLR-CUSUM,4,Thursday,Infiltration,2,False,,,0.3,0.7321,1
+pcap60_adaptive_lodo,GLR-CUSUM,5,Friday,Bot,2,False,,,0.3,0.7321,1
+pcap60_adaptive_lodo,GLR-CUSUM,6,Friday,PortScan,7,False,,,0.3,0.7321,1
+pcap60_adaptive_lodo,GLR-CUSUM,7,Friday,PortScan,2,False,,,0.3,0.7321,1
+pcap60_adaptive_lodo,MV-GLR (GMF),1,Tuesday,FTP-Patator,1,False,,,0.3,0.8367,1
+pcap60_adaptive_lodo,MV-GLR (GMF),2,Wednesday,DoS slowloris,1,True,0.0,False,0.3,0.8367,1
+pcap60_adaptive_lodo,MV-GLR (GMF),3,Wednesday,DoS slowloris,5,False,,,0.3,0.8367,1
+pcap60_adaptive_lodo,MV-GLR (GMF),4,Thursday,Infiltration,2,False,,,0.3,0.8367,1
+pcap60_adaptive_lodo,MV-GLR (GMF),5,Friday,Bot,2,False,,,0.3,0.8367,1
+pcap60_adaptive_lodo,MV-GLR (GMF),6,Friday,PortScan,7,False,,,0.3,0.8367,1
+pcap60_adaptive_lodo,MV-GLR (GMF),7,Friday,PortScan,2,False,,,0.3,0.8367,1
+pcap60_adaptive_lodo,Shiryaev-Roberts,1,Tuesday,FTP-Patator,1,False,,,0.3,0.6973,1
+pcap60_adaptive_lodo,Shiryaev-Roberts,2,Wednesday,DoS slowloris,1,True,0.0,False,0.3,0.6973,1
+pcap60_adaptive_lodo,Shiryaev-Roberts,3,Wednesday,DoS slowloris,5,False,,,0.3,0.6973,1
+pcap60_adaptive_lodo,Shiryaev-Roberts,4,Thursday,Infiltration,2,False,,,0.3,0.6973,1
+pcap60_adaptive_lodo,Shiryaev-Roberts,5,Friday,Bot,2,True,60.0,False,0.3,0.6973,1
+pcap60_adaptive_lodo,Shiryaev-Roberts,6,Friday,PortScan,7,False,,,0.3,0.6973,1
+pcap60_adaptive_lodo,Shiryaev-Roberts,7,Friday,PortScan,2,True,300.0,True,0.3,0.6973,1
+pcap60_adaptive_lodo,NP-CUSUM (adaptive),1,Tuesday,FTP-Patator,1,False,,,0.3,0.5578,1
+pcap60_adaptive_lodo,NP-CUSUM (adaptive),2,Wednesday,DoS slowloris,1,False,,,0.3,0.5578,1
+pcap60_adaptive_lodo,NP-CUSUM (adaptive),3,Wednesday,DoS slowloris,5,False,,,0.3,0.5578,1
+pcap60_adaptive_lodo,NP-CUSUM (adaptive),4,Thursday,Infiltration,2,False,,,0.3,0.5578,1
+pcap60_adaptive_lodo,NP-CUSUM (adaptive),5,Friday,Bot,2,False,,,0.3,0.5578,1
+pcap60_adaptive_lodo,NP-CUSUM (adaptive),6,Friday,PortScan,7,False,,,0.3,0.5578,1
+pcap60_adaptive_lodo,NP-CUSUM (adaptive),7,Friday,PortScan,2,False,,,0.3,0.5578,1
+pcap60_adaptive_lodo,Binary-CUSUM,1,Tuesday,FTP-Patator,1,n/r,n/r,n/r,n/r,n/r,
+pcap60_adaptive_lodo,Binary-CUSUM,2,Wednesday,DoS slowloris,1,n/r,n/r,n/r,n/r,n/r,
+pcap60_adaptive_lodo,Binary-CUSUM,3,Wednesday,DoS slowloris,5,n/r,n/r,n/r,n/r,n/r,
+pcap60_adaptive_lodo,Binary-CUSUM,4,Thursday,Infiltration,2,n/r,n/r,n/r,n/r,n/r,
+pcap60_adaptive_lodo,Binary-CUSUM,5,Friday,Bot,2,n/r,n/r,n/r,n/r,n/r,
+pcap60_adaptive_lodo,Binary-CUSUM,6,Friday,PortScan,7,n/r,n/r,n/r,n/r,n/r,
+pcap60_adaptive_lodo,Binary-CUSUM,7,Friday,PortScan,2,n/r,n/r,n/r,n/r,n/r,
+pcap60_adaptive_lodo,EWMA,1,Tuesday,FTP-Patator,1,False,,,0.1,0.3486,1
+pcap60_adaptive_lodo,EWMA,2,Wednesday,DoS slowloris,1,True,180.0,False,0.1,0.3486,1
+pcap60_adaptive_lodo,EWMA,3,Wednesday,DoS slowloris,5,False,,,0.1,0.3486,1
+pcap60_adaptive_lodo,EWMA,4,Thursday,Infiltration,2,False,,,0.1,0.3486,1
+pcap60_adaptive_lodo,EWMA,5,Friday,Bot,2,True,60.0,False,0.1,0.3486,1
+pcap60_adaptive_lodo,EWMA,6,Friday,PortScan,7,False,,,0.1,0.3486,1
+pcap60_adaptive_lodo,EWMA,7,Friday,PortScan,2,True,300.0,True,0.1,0.3486,1
+pcap60_adaptive_lodo,NEWMA,1,Tuesday,FTP-Patator,1,False,,,0.5,0.9413,1
+pcap60_adaptive_lodo,NEWMA,2,Wednesday,DoS slowloris,1,True,0.0,False,0.5,0.9413,1
+pcap60_adaptive_lodo,NEWMA,3,Wednesday,DoS slowloris,5,False,,,0.5,0.9413,1
+pcap60_adaptive_lodo,NEWMA,4,Thursday,Infiltration,2,False,,,0.5,0.9413,1
+pcap60_adaptive_lodo,NEWMA,5,Friday,Bot,2,False,,,0.5,0.9413,1
+pcap60_adaptive_lodo,NEWMA,6,Friday,PortScan,7,False,,,0.5,0.9413,1
+pcap60_adaptive_lodo,NEWMA,7,Friday,PortScan,2,False,,,0.5,0.9413,1
+pcap60_adaptive_lodo,Kernel-CUSUM,1,Tuesday,FTP-Patator,1,False,,,0.1,0.6275,1
+pcap60_adaptive_lodo,Kernel-CUSUM,2,Wednesday,DoS slowloris,1,True,120.0,False,0.1,0.6275,1
+pcap60_adaptive_lodo,Kernel-CUSUM,3,Wednesday,DoS slowloris,5,False,,,0.1,0.6275,1
+pcap60_adaptive_lodo,Kernel-CUSUM,4,Thursday,Infiltration,2,False,,,0.1,0.6275,1
+pcap60_adaptive_lodo,Kernel-CUSUM,5,Friday,Bot,2,False,,,0.1,0.6275,1
+pcap60_adaptive_lodo,Kernel-CUSUM,6,Friday,PortScan,7,False,,,0.1,0.6275,1
+pcap60_adaptive_lodo,Kernel-CUSUM,7,Friday,PortScan,2,False,,,0.1,0.6275,1
+pcap60_adaptive_lodo,NUNC-Local,1,Tuesday,FTP-Patator,1,False,,,0.5,0.8367,1
+pcap60_adaptive_lodo,NUNC-Local,2,Wednesday,DoS slowloris,1,False,,,0.5,0.8367,1
+pcap60_adaptive_lodo,NUNC-Local,3,Wednesday,DoS slowloris,5,False,,,0.5,0.8367,1
+pcap60_adaptive_lodo,NUNC-Local,4,Thursday,Infiltration,2,False,,,0.5,0.8367,1
+pcap60_adaptive_lodo,NUNC-Local,5,Friday,Bot,2,False,,,0.5,0.8367,1
+pcap60_adaptive_lodo,NUNC-Local,6,Friday,PortScan,7,True,240.0,True,0.5,0.8367,1
+pcap60_adaptive_lodo,NUNC-Local,7,Friday,PortScan,2,False,,,0.5,0.8367,1
+pcap60_adaptive_lodo,AR-CUSUM,1,Tuesday,FTP-Patator,1,False,,,0.3,0.6624,1
+pcap60_adaptive_lodo,AR-CUSUM,2,Wednesday,DoS slowloris,1,True,60.0,False,0.3,0.6624,1
+pcap60_adaptive_lodo,AR-CUSUM,3,Wednesday,DoS slowloris,5,False,,,0.3,0.6624,1
+pcap60_adaptive_lodo,AR-CUSUM,4,Thursday,Infiltration,2,False,,,0.3,0.6624,1
+pcap60_adaptive_lodo,AR-CUSUM,5,Friday,Bot,2,True,60.0,False,0.3,0.6624,1
+pcap60_adaptive_lodo,AR-CUSUM,6,Friday,PortScan,7,True,0.0,True,0.3,0.6624,1
+pcap60_adaptive_lodo,AR-CUSUM,7,Friday,PortScan,2,False,,,0.3,0.6624,1
+pcap60_adaptive_lodo,AR-Shiryaev-Roberts,1,Tuesday,FTP-Patator,1,False,,,0.3,0.767,1
+pcap60_adaptive_lodo,AR-Shiryaev-Roberts,2,Wednesday,DoS slowloris,1,True,120.0,False,0.3,0.767,1
+pcap60_adaptive_lodo,AR-Shiryaev-Roberts,3,Wednesday,DoS slowloris,5,False,,,0.3,0.767,1
+pcap60_adaptive_lodo,AR-Shiryaev-Roberts,4,Thursday,Infiltration,2,False,,,0.3,0.767,1
+pcap60_adaptive_lodo,AR-Shiryaev-Roberts,5,Friday,Bot,2,True,60.0,False,0.3,0.767,1
+pcap60_adaptive_lodo,AR-Shiryaev-Roberts,6,Friday,PortScan,7,True,0.0,True,0.3,0.767,1
+pcap60_adaptive_lodo,AR-Shiryaev-Roberts,7,Friday,PortScan,2,True,300.0,True,0.3,0.767,1
+pcap60_adaptive_lodo,AR-GLR-CUSUM,1,Tuesday,FTP-Patator,1,False,,,0.3,0.3138,1
+pcap60_adaptive_lodo,AR-GLR-CUSUM,2,Wednesday,DoS slowloris,1,True,0.0,False,0.3,0.3138,1
+pcap60_adaptive_lodo,AR-GLR-CUSUM,3,Wednesday,DoS slowloris,5,False,,,0.3,0.3138,1
+pcap60_adaptive_lodo,AR-GLR-CUSUM,4,Thursday,Infiltration,2,False,,,0.3,0.3138,1
+pcap60_adaptive_lodo,AR-GLR-CUSUM,5,Friday,Bot,2,False,,,0.3,0.3138,1
+pcap60_adaptive_lodo,AR-GLR-CUSUM,6,Friday,PortScan,7,True,0.0,True,0.3,0.3138,1
+pcap60_adaptive_lodo,AR-GLR-CUSUM,7,Friday,PortScan,2,True,300.0,True,0.3,0.3138,1
+pcap60_adaptive_lodo,AR-Shewhart,1,Tuesday,FTP-Patator,1,False,,,0.3,0.8019,1
+pcap60_adaptive_lodo,AR-Shewhart,2,Wednesday,DoS slowloris,1,False,,,0.3,0.8019,1
+pcap60_adaptive_lodo,AR-Shewhart,3,Wednesday,DoS slowloris,5,False,,,0.3,0.8019,1
+pcap60_adaptive_lodo,AR-Shewhart,4,Thursday,Infiltration,2,False,,,0.3,0.8019,1
+pcap60_adaptive_lodo,AR-Shewhart,5,Friday,Bot,2,False,,,0.3,0.8019,1
+pcap60_adaptive_lodo,AR-Shewhart,6,Friday,PortScan,7,False,,,0.3,0.8019,1
+pcap60_adaptive_lodo,AR-Shewhart,7,Friday,PortScan,2,False,,,0.3,0.8019,1
+pcap60_adaptive_lodo,AR-MV-GLR (GMF),1,Tuesday,FTP-Patator,1,False,,,0.1,0.5578,1
+pcap60_adaptive_lodo,AR-MV-GLR (GMF),2,Wednesday,DoS slowloris,1,True,0.0,False,0.1,0.5578,1
+pcap60_adaptive_lodo,AR-MV-GLR (GMF),3,Wednesday,DoS slowloris,5,False,,,0.1,0.5578,1
+pcap60_adaptive_lodo,AR-MV-GLR (GMF),4,Thursday,Infiltration,2,False,,,0.1,0.5578,1
+pcap60_adaptive_lodo,AR-MV-GLR (GMF),5,Friday,Bot,2,False,,,0.1,0.5578,1
+pcap60_adaptive_lodo,AR-MV-GLR (GMF),6,Friday,PortScan,7,False,,,0.1,0.5578,1
+pcap60_adaptive_lodo,AR-MV-GLR (GMF),7,Friday,PortScan,2,True,300.0,True,0.1,0.5578,1
+pcap60_adaptive_lodo,BOCPD,1,Tuesday,FTP-Patator,1,False,,,0.7,0.9064,1
+pcap60_adaptive_lodo,BOCPD,2,Wednesday,DoS slowloris,1,True,120.0,False,0.7,0.9064,1
+pcap60_adaptive_lodo,BOCPD,3,Wednesday,DoS slowloris,5,False,,,0.7,0.9064,1
+pcap60_adaptive_lodo,BOCPD,4,Thursday,Infiltration,2,False,,,0.7,0.9064,1
+pcap60_adaptive_lodo,BOCPD,5,Friday,Bot,2,False,,,0.7,0.9064,1
+pcap60_adaptive_lodo,BOCPD,6,Friday,PortScan,7,False,,,0.7,0.9064,1
+pcap60_adaptive_lodo,BOCPD,7,Friday,PortScan,2,False,,,0.7,0.9064,1
+pcap60_adaptive_lodo,AR-BOCPD,1,Tuesday,FTP-Patator,1,False,,,0.1,0.4881,1
+pcap60_adaptive_lodo,AR-BOCPD,2,Wednesday,DoS slowloris,1,False,,,0.1,0.4881,1
+pcap60_adaptive_lodo,AR-BOCPD,3,Wednesday,DoS slowloris,5,False,,,0.1,0.4881,1
+pcap60_adaptive_lodo,AR-BOCPD,4,Thursday,Infiltration,2,False,,,0.1,0.4881,1
+pcap60_adaptive_lodo,AR-BOCPD,5,Friday,Bot,2,False,,,0.1,0.4881,1
+pcap60_adaptive_lodo,AR-BOCPD,6,Friday,PortScan,7,True,0.0,True,0.1,0.4881,1
+pcap60_adaptive_lodo,AR-BOCPD,7,Friday,PortScan,2,False,,,0.1,0.4881,1
+pcap60_adaptive_lodo,AE (unsup.),1,Tuesday,FTP-Patator,1,False,,,0.3,0.9762,1
+pcap60_adaptive_lodo,AE (unsup.),2,Wednesday,DoS slowloris,1,True,300.0,False,0.3,0.9762,1
+pcap60_adaptive_lodo,AE (unsup.),3,Wednesday,DoS slowloris,5,False,,,0.3,0.9762,1
+pcap60_adaptive_lodo,AE (unsup.),4,Thursday,Infiltration,2,False,,,0.3,0.9762,1
+pcap60_adaptive_lodo,AE (unsup.),5,Friday,Bot,2,False,,,0.3,0.9762,1
+pcap60_adaptive_lodo,AE (unsup.),6,Friday,PortScan,7,False,,,0.3,0.9762,1
+pcap60_adaptive_lodo,AE (unsup.),7,Friday,PortScan,2,True,300.0,True,0.3,0.9762,1
+pcap60_adaptive_lodo,AE + CUSUM (unsup.),1,Tuesday,FTP-Patator,1,False,,,0.1,0.8019,1
+pcap60_adaptive_lodo,AE + CUSUM (unsup.),2,Wednesday,DoS slowloris,1,False,,,0.1,0.8019,1
+pcap60_adaptive_lodo,AE + CUSUM (unsup.),3,Wednesday,DoS slowloris,5,False,,,0.1,0.8019,1
+pcap60_adaptive_lodo,AE + CUSUM (unsup.),4,Thursday,Infiltration,2,False,,,0.1,0.8019,1
+pcap60_adaptive_lodo,AE + CUSUM (unsup.),5,Friday,Bot,2,True,120.0,False,0.1,0.8019,1
+pcap60_adaptive_lodo,AE + CUSUM (unsup.),6,Friday,PortScan,7,False,,,0.1,0.8019,1
+pcap60_adaptive_lodo,AE + CUSUM (unsup.),7,Friday,PortScan,2,False,,,0.1,0.8019,1
+pcap60_adaptive_lodo,LSTM-CUSUM,1,Tuesday,FTP-Patator,1,False,,,0.3,0.9343,5
+pcap60_adaptive_lodo,LSTM-CUSUM,2,Wednesday,DoS slowloris,1,True,0.0,False,0.3,0.9343,5
+pcap60_adaptive_lodo,LSTM-CUSUM,3,Wednesday,DoS slowloris,5,False,,,0.3,0.9343,5
+pcap60_adaptive_lodo,LSTM-CUSUM,4,Thursday,Infiltration,2,False,,,0.3,0.9343,5
+pcap60_adaptive_lodo,LSTM-CUSUM,5,Friday,Bot,2,False,,,0.3,0.9343,5
+pcap60_adaptive_lodo,LSTM-CUSUM,6,Friday,PortScan,7,False,,,0.3,0.9343,5
+pcap60_adaptive_lodo,LSTM-CUSUM,7,Friday,PortScan,2,True,300.0,True,0.3,0.9343,5
+pcap60_adaptive_lodo,LSTM-Shiryaev-Roberts,1,Tuesday,FTP-Patator,1,False,,,0.3,0.8855,5
+pcap60_adaptive_lodo,LSTM-Shiryaev-Roberts,2,Wednesday,DoS slowloris,1,True,0.0,False,0.3,0.8855,5
+pcap60_adaptive_lodo,LSTM-Shiryaev-Roberts,3,Wednesday,DoS slowloris,5,False,,,0.3,0.8855,5
+pcap60_adaptive_lodo,LSTM-Shiryaev-Roberts,4,Thursday,Infiltration,2,False,,,0.3,0.8855,5
+pcap60_adaptive_lodo,LSTM-Shiryaev-Roberts,5,Friday,Bot,2,False,,,0.3,0.8855,5
+pcap60_adaptive_lodo,LSTM-Shiryaev-Roberts,6,Friday,PortScan,7,False,,,0.3,0.8855,5
+pcap60_adaptive_lodo,LSTM-Shiryaev-Roberts,7,Friday,PortScan,2,True,300.0,True,0.3,0.8855,5
+pcap60_adaptive_lodo,LSTM-GLR-CUSUM,1,Tuesday,FTP-Patator,1,False,,,0.5,0.6694,5
+pcap60_adaptive_lodo,LSTM-GLR-CUSUM,2,Wednesday,DoS slowloris,1,True,0.0,False,0.5,0.6694,5
+pcap60_adaptive_lodo,LSTM-GLR-CUSUM,3,Wednesday,DoS slowloris,5,False,,,0.5,0.6694,5
+pcap60_adaptive_lodo,LSTM-GLR-CUSUM,4,Thursday,Infiltration,2,False,,,0.5,0.6694,5
+pcap60_adaptive_lodo,LSTM-GLR-CUSUM,5,Friday,Bot,2,False,,,0.5,0.6694,5
+pcap60_adaptive_lodo,LSTM-GLR-CUSUM,6,Friday,PortScan,7,False,,,0.5,0.6694,5
+pcap60_adaptive_lodo,LSTM-GLR-CUSUM,7,Friday,PortScan,2,True,300.0,True,0.5,0.6694,5
+pcap60_adaptive_lodo,LSTM-Shewhart,1,Tuesday,FTP-Patator,1,False,,,0.7,0.8088,5
+pcap60_adaptive_lodo,LSTM-Shewhart,2,Wednesday,DoS slowloris,1,False,,,0.7,0.8088,5
+pcap60_adaptive_lodo,LSTM-Shewhart,3,Wednesday,DoS slowloris,5,False,,,0.7,0.8088,5
+pcap60_adaptive_lodo,LSTM-Shewhart,4,Thursday,Infiltration,2,False,,,0.7,0.8088,5
+pcap60_adaptive_lodo,LSTM-Shewhart,5,Friday,Bot,2,True,0.0,False,0.7,0.8088,5
+pcap60_adaptive_lodo,LSTM-Shewhart,6,Friday,PortScan,7,False,,,0.7,0.8088,5
+pcap60_adaptive_lodo,LSTM-Shewhart,7,Friday,PortScan,2,True,300.0,True,0.7,0.8088,5
+pcap1_static_lodo,Shewhart,1,Tuesday,FTP-Patator,1,False,,,1.0,0.6997,1
+pcap1_static_lodo,Shewhart,2,Wednesday,DoS slowloris,1,False,,,1.0,0.6997,1
+pcap1_static_lodo,Shewhart,3,Wednesday,DoS slowloris,5,False,,,1.0,0.6997,1
+pcap1_static_lodo,Shewhart,4,Thursday,Infiltration,2,False,,,1.0,0.6997,1
+pcap1_static_lodo,Shewhart,5,Friday,Bot,2,False,,,1.0,0.6997,1
+pcap1_static_lodo,Shewhart,6,Friday,PortScan,7,False,,,1.0,0.6997,1
+pcap1_static_lodo,Shewhart,7,Friday,PortScan,2,True,301.0,True,1.0,0.6997,1
+pcap1_static_lodo,CUSUM,1,Tuesday,FTP-Patator,1,False,,,0.5,0.9446,1
+pcap1_static_lodo,CUSUM,2,Wednesday,DoS slowloris,1,False,,,0.5,0.9446,1
+pcap1_static_lodo,CUSUM,3,Wednesday,DoS slowloris,5,False,,,0.5,0.9446,1
+pcap1_static_lodo,CUSUM,4,Thursday,Infiltration,2,False,,,0.5,0.9446,1
+pcap1_static_lodo,CUSUM,5,Friday,Bot,2,False,,,0.5,0.9446,1
+pcap1_static_lodo,CUSUM,6,Friday,PortScan,7,False,,,0.5,0.9446,1
+pcap1_static_lodo,CUSUM,7,Friday,PortScan,2,False,,,0.5,0.9446,1
+pcap1_static_lodo,CUSUM-Poisson,1,Tuesday,FTP-Patator,1,n/r,n/r,n/r,n/r,n/r,
+pcap1_static_lodo,CUSUM-Poisson,2,Wednesday,DoS slowloris,1,n/r,n/r,n/r,n/r,n/r,
+pcap1_static_lodo,CUSUM-Poisson,3,Wednesday,DoS slowloris,5,n/r,n/r,n/r,n/r,n/r,
+pcap1_static_lodo,CUSUM-Poisson,4,Thursday,Infiltration,2,n/r,n/r,n/r,n/r,n/r,
+pcap1_static_lodo,CUSUM-Poisson,5,Friday,Bot,2,n/r,n/r,n/r,n/r,n/r,
+pcap1_static_lodo,CUSUM-Poisson,6,Friday,PortScan,7,n/r,n/r,n/r,n/r,n/r,
+pcap1_static_lodo,CUSUM-Poisson,7,Friday,PortScan,2,n/r,n/r,n/r,n/r,n/r,
+pcap1_static_lodo,GLR-CUSUM,1,Tuesday,FTP-Patator,1,False,,,1.5,0.8046,1
+pcap1_static_lodo,GLR-CUSUM,2,Wednesday,DoS slowloris,1,False,,,1.5,0.8046,1
+pcap1_static_lodo,GLR-CUSUM,3,Wednesday,DoS slowloris,5,False,,,1.5,0.8046,1
+pcap1_static_lodo,GLR-CUSUM,4,Thursday,Infiltration,2,False,,,1.5,0.8046,1
+pcap1_static_lodo,GLR-CUSUM,5,Friday,Bot,2,False,,,1.5,0.8046,1
+pcap1_static_lodo,GLR-CUSUM,6,Friday,PortScan,7,False,,,1.5,0.8046,1
+pcap1_static_lodo,GLR-CUSUM,7,Friday,PortScan,2,False,,,1.5,0.8046,1
+pcap1_static_lodo,MV-GLR (GMF),1,Tuesday,FTP-Patator,1,False,,,1.0,0.8396,1
+pcap1_static_lodo,MV-GLR (GMF),2,Wednesday,DoS slowloris,1,True,0.0,False,1.0,0.8396,1
+pcap1_static_lodo,MV-GLR (GMF),3,Wednesday,DoS slowloris,5,False,,,1.0,0.8396,1
+pcap1_static_lodo,MV-GLR (GMF),4,Thursday,Infiltration,2,False,,,1.0,0.8396,1
+pcap1_static_lodo,MV-GLR (GMF),5,Friday,Bot,2,False,,,1.0,0.8396,1
+pcap1_static_lodo,MV-GLR (GMF),6,Friday,PortScan,7,False,,,1.0,0.8396,1
+pcap1_static_lodo,MV-GLR (GMF),7,Friday,PortScan,2,False,,,1.0,0.8396,1
+pcap1_static_lodo,Shiryaev-Roberts,1,Tuesday,FTP-Patator,1,False,,,0.7,0.9446,1
+pcap1_static_lodo,Shiryaev-Roberts,2,Wednesday,DoS slowloris,1,False,,,0.7,0.9446,1
+pcap1_static_lodo,Shiryaev-Roberts,3,Wednesday,DoS slowloris,5,False,,,0.7,0.9446,1
+pcap1_static_lodo,Shiryaev-Roberts,4,Thursday,Infiltration,2,False,,,0.7,0.9446,1
+pcap1_static_lodo,Shiryaev-Roberts,5,Friday,Bot,2,False,,,0.7,0.9446,1
+pcap1_static_lodo,Shiryaev-Roberts,6,Friday,PortScan,7,False,,,0.7,0.9446,1
+pcap1_static_lodo,Shiryaev-Roberts,7,Friday,PortScan,2,False,,,0.7,0.9446,1
+pcap1_static_lodo,NP-CUSUM (adaptive),1,Tuesday,FTP-Patator,1,False,,,0.7,0.8046,1
+pcap1_static_lodo,NP-CUSUM (adaptive),2,Wednesday,DoS slowloris,1,True,263.0,False,0.7,0.8046,1
+pcap1_static_lodo,NP-CUSUM (adaptive),3,Wednesday,DoS slowloris,5,False,,,0.7,0.8046,1
+pcap1_static_lodo,NP-CUSUM (adaptive),4,Thursday,Infiltration,2,False,,,0.7,0.8046,1
+pcap1_static_lodo,NP-CUSUM (adaptive),5,Friday,Bot,2,False,,,0.7,0.8046,1
+pcap1_static_lodo,NP-CUSUM (adaptive),6,Friday,PortScan,7,False,,,0.7,0.8046,1
+pcap1_static_lodo,NP-CUSUM (adaptive),7,Friday,PortScan,2,True,90.0,True,0.7,0.8046,1
+pcap1_static_lodo,Binary-CUSUM,1,Tuesday,FTP-Patator,1,False,,,0.3,0.8746,1
+pcap1_static_lodo,Binary-CUSUM,2,Wednesday,DoS slowloris,1,True,180.0,False,0.3,0.8746,1
+pcap1_static_lodo,Binary-CUSUM,3,Wednesday,DoS slowloris,5,False,,,0.3,0.8746,1
+pcap1_static_lodo,Binary-CUSUM,4,Thursday,Infiltration,2,False,,,0.3,0.8746,1
+pcap1_static_lodo,Binary-CUSUM,5,Friday,Bot,2,False,,,0.3,0.8746,1
+pcap1_static_lodo,Binary-CUSUM,6,Friday,PortScan,7,False,,,0.3,0.8746,1
+pcap1_static_lodo,Binary-CUSUM,7,Friday,PortScan,2,False,,,0.3,0.8746,1
+pcap1_static_lodo,EWMA,1,Tuesday,FTP-Patator,1,False,,,2.0,0.8746,1
+pcap1_static_lodo,EWMA,2,Wednesday,DoS slowloris,1,False,,,2.0,0.8746,1
+pcap1_static_lodo,EWMA,3,Wednesday,DoS slowloris,5,False,,,2.0,0.8746,1
+pcap1_static_lodo,EWMA,4,Thursday,Infiltration,2,False,,,2.0,0.8746,1
+pcap1_static_lodo,EWMA,5,Friday,Bot,2,True,67.0,False,2.0,0.8746,1
+pcap1_static_lodo,EWMA,6,Friday,PortScan,7,False,,,2.0,0.8746,1
+pcap1_static_lodo,EWMA,7,Friday,PortScan,2,False,,,2.0,0.8746,1
+pcap1_static_lodo,NEWMA,1,Tuesday,FTP-Patator,1,False,,,2.0,0.6997,1
+pcap1_static_lodo,NEWMA,2,Wednesday,DoS slowloris,1,False,,,2.0,0.6997,1
+pcap1_static_lodo,NEWMA,3,Wednesday,DoS slowloris,5,False,,,2.0,0.6997,1
+pcap1_static_lodo,NEWMA,4,Thursday,Infiltration,2,False,,,2.0,0.6997,1
+pcap1_static_lodo,NEWMA,5,Friday,Bot,2,True,33.0,False,2.0,0.6997,1
+pcap1_static_lodo,NEWMA,6,Friday,PortScan,7,False,,,2.0,0.6997,1
+pcap1_static_lodo,NEWMA,7,Friday,PortScan,2,False,,,2.0,0.6997,1
+pcap1_static_lodo,Kernel-CUSUM,1,Tuesday,FTP-Patator,1,False,,,0.5,0.6297,1
+pcap1_static_lodo,Kernel-CUSUM,2,Wednesday,DoS slowloris,1,True,0.0,False,0.5,0.6297,1
+pcap1_static_lodo,Kernel-CUSUM,3,Wednesday,DoS slowloris,5,False,,,0.5,0.6297,1
+pcap1_static_lodo,Kernel-CUSUM,4,Thursday,Infiltration,2,False,,,0.5,0.6297,1
+pcap1_static_lodo,Kernel-CUSUM,5,Friday,Bot,2,False,,,0.5,0.6297,1
+pcap1_static_lodo,Kernel-CUSUM,6,Friday,PortScan,7,False,,,0.5,0.6297,1
+pcap1_static_lodo,Kernel-CUSUM,7,Friday,PortScan,2,False,,,0.5,0.6297,1
+pcap1_static_lodo,AR-CUSUM,1,Tuesday,FTP-Patator,1,False,,,1.5,0.9446,1
+pcap1_static_lodo,AR-CUSUM,2,Wednesday,DoS slowloris,1,False,,,1.5,0.9446,1
+pcap1_static_lodo,AR-CUSUM,3,Wednesday,DoS slowloris,5,False,,,1.5,0.9446,1
+pcap1_static_lodo,AR-CUSUM,4,Thursday,Infiltration,2,False,,,1.5,0.9446,1
+pcap1_static_lodo,AR-CUSUM,5,Friday,Bot,2,True,56.0,False,1.5,0.9446,1
+pcap1_static_lodo,AR-CUSUM,6,Friday,PortScan,7,False,,,1.5,0.9446,1
+pcap1_static_lodo,AR-CUSUM,7,Friday,PortScan,2,False,,,1.5,0.9446,1
+pcap1_static_lodo,AR-Shiryaev-Roberts,1,Tuesday,FTP-Patator,1,False,,,1.5,0.8396,1
+pcap1_static_lodo,AR-Shiryaev-Roberts,2,Wednesday,DoS slowloris,1,False,,,1.5,0.8396,1
+pcap1_static_lodo,AR-Shiryaev-Roberts,3,Wednesday,DoS slowloris,5,False,,,1.5,0.8396,1
+pcap1_static_lodo,AR-Shiryaev-Roberts,4,Thursday,Infiltration,2,False,,,1.5,0.8396,1
+pcap1_static_lodo,AR-Shiryaev-Roberts,5,Friday,Bot,2,True,56.0,False,1.5,0.8396,1
+pcap1_static_lodo,AR-Shiryaev-Roberts,6,Friday,PortScan,7,False,,,1.5,0.8396,1
+pcap1_static_lodo,AR-Shiryaev-Roberts,7,Friday,PortScan,2,False,,,1.5,0.8396,1
+pcap1_static_lodo,AR-GLR-CUSUM,1,Tuesday,FTP-Patator,1,False,,,1.5,0.9096,1
+pcap1_static_lodo,AR-GLR-CUSUM,2,Wednesday,DoS slowloris,1,False,,,1.5,0.9096,1
+pcap1_static_lodo,AR-GLR-CUSUM,3,Wednesday,DoS slowloris,5,False,,,1.5,0.9096,1
+pcap1_static_lodo,AR-GLR-CUSUM,4,Thursday,Infiltration,2,False,,,1.5,0.9096,1
+pcap1_static_lodo,AR-GLR-CUSUM,5,Friday,Bot,2,False,,,1.5,0.9096,1
+pcap1_static_lodo,AR-GLR-CUSUM,6,Friday,PortScan,7,False,,,1.5,0.9096,1
+pcap1_static_lodo,AR-GLR-CUSUM,7,Friday,PortScan,2,True,301.0,True,1.5,0.9096,1
+pcap1_static_lodo,AR-Shewhart,1,Tuesday,FTP-Patator,1,False,,,5.0,0.4548,1
+pcap1_static_lodo,AR-Shewhart,2,Wednesday,DoS slowloris,1,False,,,5.0,0.4548,1
+pcap1_static_lodo,AR-Shewhart,3,Wednesday,DoS slowloris,5,False,,,5.0,0.4548,1
+pcap1_static_lodo,AR-Shewhart,4,Thursday,Infiltration,2,False,,,5.0,0.4548,1
+pcap1_static_lodo,AR-Shewhart,5,Friday,Bot,2,False,,,5.0,0.4548,1
+pcap1_static_lodo,AR-Shewhart,6,Friday,PortScan,7,False,,,5.0,0.4548,1
+pcap1_static_lodo,AR-Shewhart,7,Friday,PortScan,2,True,301.0,True,5.0,0.4548,1
+pcap1_static_lodo,AR-MV-GLR (GMF),1,Tuesday,FTP-Patator,1,False,,,1.0,0.9795,1
+pcap1_static_lodo,AR-MV-GLR (GMF),2,Wednesday,DoS slowloris,1,False,,,1.0,0.9795,1
+pcap1_static_lodo,AR-MV-GLR (GMF),3,Wednesday,DoS slowloris,5,False,,,1.0,0.9795,1
+pcap1_static_lodo,AR-MV-GLR (GMF),4,Thursday,Infiltration,2,False,,,1.0,0.9795,1
+pcap1_static_lodo,AR-MV-GLR (GMF),5,Friday,Bot,2,False,,,1.0,0.9795,1
+pcap1_static_lodo,AR-MV-GLR (GMF),6,Friday,PortScan,7,False,,,1.0,0.9795,1
+pcap1_static_lodo,AR-MV-GLR (GMF),7,Friday,PortScan,2,True,301.0,True,1.0,0.9795,1
+pcap1_static_lodo,BOCPD,1,Tuesday,FTP-Patator,1,False,,,0.3,0.5947,1
+pcap1_static_lodo,BOCPD,2,Wednesday,DoS slowloris,1,False,,,0.3,0.5947,1
+pcap1_static_lodo,BOCPD,3,Wednesday,DoS slowloris,5,False,,,0.3,0.5947,1
+pcap1_static_lodo,BOCPD,4,Thursday,Infiltration,2,False,,,0.3,0.5947,1
+pcap1_static_lodo,BOCPD,5,Friday,Bot,2,False,,,0.3,0.5947,1
+pcap1_static_lodo,BOCPD,6,Friday,PortScan,7,True,0.0,True,0.3,0.5947,1
+pcap1_static_lodo,BOCPD,7,Friday,PortScan,2,False,,,0.3,0.5947,1
+pcap1_static_lodo,AR-BOCPD,1,Tuesday,FTP-Patator,1,False,,,1.0,0.9096,1
+pcap1_static_lodo,AR-BOCPD,2,Wednesday,DoS slowloris,1,False,,,1.0,0.9096,1
+pcap1_static_lodo,AR-BOCPD,3,Wednesday,DoS slowloris,5,False,,,1.0,0.9096,1
+pcap1_static_lodo,AR-BOCPD,4,Thursday,Infiltration,2,False,,,1.0,0.9096,1
+pcap1_static_lodo,AR-BOCPD,5,Friday,Bot,2,False,,,1.0,0.9096,1
+pcap1_static_lodo,AR-BOCPD,6,Friday,PortScan,7,True,0.0,True,1.0,0.9096,1
+pcap1_static_lodo,AR-BOCPD,7,Friday,PortScan,2,False,,,1.0,0.9096,1
+pcap1_static_lodo,AE (unsup.),1,Tuesday,FTP-Patator,1,False,,,3.0,0.5597,1
+pcap1_static_lodo,AE (unsup.),2,Wednesday,DoS slowloris,1,False,,,3.0,0.5597,1
+pcap1_static_lodo,AE (unsup.),3,Wednesday,DoS slowloris,5,False,,,3.0,0.5597,1
+pcap1_static_lodo,AE (unsup.),4,Thursday,Infiltration,2,False,,,3.0,0.5597,1
+pcap1_static_lodo,AE (unsup.),5,Friday,Bot,2,False,,,3.0,0.5597,1
+pcap1_static_lodo,AE (unsup.),6,Friday,PortScan,7,False,,,3.0,0.5597,1
+pcap1_static_lodo,AE (unsup.),7,Friday,PortScan,2,True,301.0,True,3.0,0.5597,1
+pcap1_static_lodo,AE + CUSUM (unsup.),1,Tuesday,FTP-Patator,1,False,,,5.0,0.8746,1
+pcap1_static_lodo,AE + CUSUM (unsup.),2,Wednesday,DoS slowloris,1,False,,,5.0,0.8746,1
+pcap1_static_lodo,AE + CUSUM (unsup.),3,Wednesday,DoS slowloris,5,False,,,5.0,0.8746,1
+pcap1_static_lodo,AE + CUSUM (unsup.),4,Thursday,Infiltration,2,False,,,5.0,0.8746,1
+pcap1_static_lodo,AE + CUSUM (unsup.),5,Friday,Bot,2,False,,,5.0,0.8746,1
+pcap1_static_lodo,AE + CUSUM (unsup.),6,Friday,PortScan,7,False,,,5.0,0.8746,1
+pcap1_static_lodo,AE + CUSUM (unsup.),7,Friday,PortScan,2,True,302.0,True,5.0,0.8746,1
+pcap1_static_lodo,LSTM-CUSUM,1,Tuesday,FTP-Patator,1,False,,,0.5,0.9621,2
+pcap1_static_lodo,LSTM-CUSUM,2,Wednesday,DoS slowloris,1,True,108.0,False,0.5,0.9621,2
+pcap1_static_lodo,LSTM-CUSUM,3,Wednesday,DoS slowloris,5,False,,,0.5,0.9621,2
+pcap1_static_lodo,LSTM-CUSUM,4,Thursday,Infiltration,2,False,,,0.5,0.9621,2
+pcap1_static_lodo,LSTM-CUSUM,5,Friday,Bot,2,True,67.0,False,0.5,0.9621,2
+pcap1_static_lodo,LSTM-CUSUM,6,Friday,PortScan,7,False,,,0.5,0.9621,2
+pcap1_static_lodo,LSTM-CUSUM,7,Friday,PortScan,2,False,,,0.5,0.9621,2
+pcap1_static_lodo,LSTM-Shiryaev-Roberts,1,Tuesday,FTP-Patator,1,False,,,0.5,0.9621,2
+pcap1_static_lodo,LSTM-Shiryaev-Roberts,2,Wednesday,DoS slowloris,1,True,105.0,False,0.5,0.9621,2
+pcap1_static_lodo,LSTM-Shiryaev-Roberts,3,Wednesday,DoS slowloris,5,False,,,0.5,0.9621,2
+pcap1_static_lodo,LSTM-Shiryaev-Roberts,4,Thursday,Infiltration,2,False,,,0.5,0.9621,2
+pcap1_static_lodo,LSTM-Shiryaev-Roberts,5,Friday,Bot,2,True,70.0,False,0.5,0.9621,2
+pcap1_static_lodo,LSTM-Shiryaev-Roberts,6,Friday,PortScan,7,False,,,0.5,0.9621,2
+pcap1_static_lodo,LSTM-Shiryaev-Roberts,7,Friday,PortScan,2,False,,,0.5,0.9621,2
+pcap1_static_lodo,LSTM-GLR-CUSUM,1,Tuesday,FTP-Patator,1,False,,,1.0,0.997,2
+pcap1_static_lodo,LSTM-GLR-CUSUM,2,Wednesday,DoS slowloris,1,True,250.0,False,1.0,0.997,2
+pcap1_static_lodo,LSTM-GLR-CUSUM,3,Wednesday,DoS slowloris,5,False,,,1.0,0.997,2
+pcap1_static_lodo,LSTM-GLR-CUSUM,4,Thursday,Infiltration,2,False,,,1.0,0.997,2
+pcap1_static_lodo,LSTM-GLR-CUSUM,5,Friday,Bot,2,True,80.0,False,1.0,0.997,2
+pcap1_static_lodo,LSTM-GLR-CUSUM,6,Friday,PortScan,7,False,,,1.0,0.997,2
+pcap1_static_lodo,LSTM-GLR-CUSUM,7,Friday,PortScan,2,False,,,1.0,0.997,2
+pcap1_static_lodo,LSTM-Shewhart,1,Tuesday,FTP-Patator,1,False,,,1.0,0.6472,2
+pcap1_static_lodo,LSTM-Shewhart,2,Wednesday,DoS slowloris,1,True,250.0,False,1.0,0.6472,2
+pcap1_static_lodo,LSTM-Shewhart,3,Wednesday,DoS slowloris,5,False,,,1.0,0.6472,2
+pcap1_static_lodo,LSTM-Shewhart,4,Thursday,Infiltration,2,False,,,1.0,0.6472,2
+pcap1_static_lodo,LSTM-Shewhart,5,Friday,Bot,2,True,80.0,False,1.0,0.6472,2
+pcap1_static_lodo,LSTM-Shewhart,6,Friday,PortScan,7,False,,,1.0,0.6472,2
+pcap1_static_lodo,LSTM-Shewhart,7,Friday,PortScan,2,True,301.0,True,1.0,0.6472,2

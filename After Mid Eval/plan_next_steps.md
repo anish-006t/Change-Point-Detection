@@ -329,3 +329,9 @@ mostly linear; the learned model adds cost, not information".
   mark unreachable FA/h points as n/r (no optimistic extrapolation), lower bounds as ≥, and paired
   tests at matched FA/h ≤ 1. Final write-up: `FINAL_SUMMARY.md`. Open: H1 synthetic
   LSTM test, BOCPD sweep, frozen-input variant, PPT (N7).
+- 2026-12-01: 27-episode rescoring (`PROMPT_rescore_27_episodes.md`, branch `cv27-all-episodes`, not
+  committed): all 7 CV runs rerun with `run_cv.py --episodes all --outdir cv27` (2026-11-30 17:48 →
+  2026-12-01 01:49), scoring all 27 labelled episodes (20 main + 7 fragments); oracle included.
+  Every run reproduces the 20-episode reference (deterministic methods identical, torch within
+  tolerance). Outputs: `results/cv27/` (guide: `results/cv27/README_cv27.md`; change log:
+  `CHANGES_cv27.md`).

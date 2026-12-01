@@ -70,22 +70,54 @@ def interp(fa, det, x):
     return float(fit.predict([np.log(max(x, FLOOR))])[0])
 
 
+def select_episodes(ops, per, fr, episodes=20):
+    """Pick the episode set to summarise.
+    20: the 20 main episodes.  Result folders written with --episodes all (they have a `main`
+        column) are filtered to main rows; their original n_detected / n_episodes / median_delay_s
+        columns already hold the 20-episode values.  Key day|label|flows, as in the original
+        summaries (keeps the episode order, hence the bootstrap resamples, identical).
+    27: every labelled episode (needs a folder written with --episodes all); key day|label|s."""
+    per = per.copy()
+    if episodes == 20:
+        if "main" in per.columns:
+            per = per[per["main"].astype(str) == "True"].copy()
+        per["key"] = per.day + "|" + per.label + "|" + per.flows.astype(str)
+        return ops, per, fr
+    if "n_detected_27" not in ops.columns:
+        raise SystemExit("--episodes 27 needs a run written with run_cv.py --episodes all")
+    per["key"] = per.day + "|" + per.label + "|" + per.s.astype(int).astype(str)
+    ops = ops.assign(n_detected=ops.n_detected_27, n_episodes=ops.n_episodes_27,
+                     median_delay_s=ops.median_delay_s_27)
+    fr = fr.assign(n_detected=fr.n_detected_27, median_delay_s=fr.median_delay_s_27)
+    return ops, per, fr
+
+
 def det_matrix(per, method):
     """episodes x targets boolean matrix (majority vote over seeds), index = episode key."""
     P = per[(per.method == method) & (per.calib == "train-cal")].copy()
-    P["key"] = P.day + "|" + P.label + "|" + P.flows.astype(str)
+    if "key" not in P.columns:
+        P["key"] = P.day + "|" + P.label + "|" + P.flows.astype(str)
     M = P.groupby(["key", "target_fa"]).detected.mean().unstack("target_fa") >= 0.5
     D = P.groupby(["key", "target_fa"]).delay_s.median().unstack("target_fa")
     return M.sort_index(), D.sort_index()
 
 
-def summarise(run):
-    d = os.path.join(RES, "cv", run)
+def root_dir(root):
+    """--root: a folder name under results/ or an absolute path."""
+    return root if os.path.isabs(root) else os.path.join(RES, root)
+
+
+def summarise(run, root="cv", episodes=20):
+    base = root_dir(root)
+    sfx = "" if (root == "cv" and episodes == 20) else f"_{episodes}"   # default names unchanged
+    d = os.path.join(base, run)
     ops = pd.read_csv(os.path.join(d, "operating_points.csv"))
     per = pd.read_csv(os.path.join(d, "per_episode.csv"))
     fr = pd.read_csv(os.path.join(d, "frontier.csv"))
     rt = pd.read_csv(os.path.join(d, "runtime.csv"))
     info = json.load(open(os.path.join(d, "info.json"))) if os.path.exists(os.path.join(d, "info.json")) else {}
+    ops, per, fr = select_episodes(ops, per, fr, episodes)
+    frag = set(per.loc[per["main"].astype(str) == "False", "key"]) if (episodes == 27) else set()
     rng = np.random.default_rng(0)
     n_ep = int(ops.n_episodes.max())
     boot_idx = [rng.integers(0, n_ep, n_ep) for _ in range(2000)]
@@ -156,8 +188,12 @@ def summarise(run):
         if v is None:
             G.append(dict(method=m, **{gname: "n/r" for gname in GROUP_ORDER}, FA="n/r")); continue
         lab = v.index.str.split("|").str[1].map(GROUPS)
+        fcol = {}
+        if frag:                          # 27 mode: fragments stay in their label's group, plus this column
+            isf = v.index.isin(list(frag))
+            fcol = {f"fragments ({len(frag)})": f"{int(v[isf].sum())}/{int(isf.sum())}"}
         G.append(dict(method=m, **{gname: f"{int(v[lab == gname].sum())}/{int((lab == gname).sum())}"
-                                   for gname in GROUP_ORDER}, total=int(v.sum()), FA=round(fa, 2)))
+                                   for gname in GROUP_ORDER}, **fcol, total=int(v.sum()), FA=round(fa, 2)))
     G = pd.DataFrame(G)
     # figure: train-calibrated curves
     fig, ax = plt.subplots(figsize=(7.8, 4.8))
@@ -175,13 +211,13 @@ def summarise(run):
     ax.set_ylabel(f"episodes detected (of {n_ep})")
     ax.set_title(f"{run}: train-calibrated trade-off (each point = one FA/h target)")
     ax.legend(fontsize=7, frameon=False, ncol=2); fig.tight_layout()
-    fig.savefig(os.path.join(d, "tradeoff_traincal.png"), dpi=150); plt.close(fig)
+    fig.savefig(os.path.join(d, f"tradeoff_traincal{sfx}.png"), dpi=150); plt.close(fig)
     md = [f"# Day-wise CV: `{run}`\n",
           f"Folds (test ← train): {[(a, b) for a, b in info.get('folds', [])]}  \n"
           f"Calibration: {info.get('cal_frac')} of each training day (rotating chunk), embargo "
           f"{info.get('embargo_min')} min · split checks: **{info.get('split_checks')}** · causality checks: "
           f"**{'all passed' if all(info.get('causal', {}).values()) else 'FAILED'}** · run time {info.get('minutes')} min\n",
-          "**det @ x FA/h** = episodes detected (of 20) at a *measured* false-alarm rate of x per benign test "
+          f"**det @ x FA/h** = episodes detected (of {n_ep}) at a *measured* false-alarm rate of x per benign test "
           "hour, read off each method's train-calibrated curve (thresholds from training days only). "
           "**train-cal@1** = calibrated for 1 FA/h on training days, applied blind to the test day. "
           "**oracle** = best single threshold on the pooled test days (reference only). "
@@ -195,12 +231,18 @@ def summarise(run):
         L = pd.DataFrame(info["lstm"]).T
         md += ["\n## LSTM models (one per fold × seed; selected by validation NLL on training data)\n",
                L.to_markdown()]
-    open(os.path.join(RES, "cv", f"summary_{run}.md"), "w").write("\n".join(md))
-    T.to_csv(os.path.join(d, "summary_table.csv"), index=False)
+    open(os.path.join(base, f"summary_{run}{sfx}.md"), "w").write("\n".join(md))
+    T.to_csv(os.path.join(d, f"summary_table{sfx}.csv"), index=False)
     print("\n".join(md[:5]))
     return T
 
 
 if __name__ == "__main__":
-    for r in sys.argv[1:] or ["pcap10_static_lodo"]:
-        summarise(r)
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("runs", nargs="*")
+    ap.add_argument("--root", default="cv", help="folder under results/ or an absolute path (default cv)")
+    ap.add_argument("--episodes", type=int, choices=[20, 27], default=20)
+    a = ap.parse_args()
+    for r in a.runs or ["pcap10_static_lodo"]:
+        summarise(r, a.root, a.episodes)

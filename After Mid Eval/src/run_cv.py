@@ -104,18 +104,36 @@ def check_split(test_day, idx, X):
 # ---------------------------------------------------------------------------------------------
 # scoring (same rules as common.evaluate)
 # ---------------------------------------------------------------------------------------------
-def score(A, n, E, cfg):
+def score(A, n, E, cfg, episodes="main"):
+    """episodes='main': detection rows for the 20 main episodes only (original behaviour).
+    episodes='all' : a detection row for EVERY episode with s >= 0 (the 7 fragments too); each row
+                     then also carries the episode's start bin `s` and `main` (the safe key is
+                     day|label|s).  The false-alarm count is identical in both modes: all episode
+                     windows are excluded from it, as before."""
     mask = np.ones(n, bool)
     rows = []
     for _, e in E.iterrows():
         lo, hi = max(0, e.s - cfg["pre_tol"]), min(n, e.e + cfg["grace"] + 1)
         mask[lo:hi] = False
-        if e.main and e.s >= 0:
+        if (e.main or episodes == "all") and e.s >= 0:
             hit = A[(A >= lo) & (A < hi)]
-            rows.append(dict(day=e.day, label=e.label, flows=e.flows, detected=len(hit) > 0,
-                             delay_bins=(max(0, hit[0] - e.s) if len(hit) else np.nan)))
+            row = dict(day=e.day, label=e.label, flows=e.flows, detected=len(hit) > 0,
+                       delay_bins=(max(0, hit[0] - e.s) if len(hit) else np.nan))
+            if episodes == "all":
+                row.update(s=int(e.s), main=bool(e.main))
+            rows.append(row)
     fa = int(mask[A].sum()) if len(A) else 0
     return fa, int(mask.sum()), rows
+
+
+def episode_counts(P, sec):
+    """20- and 27-episode detection columns from the rows of score(..., episodes='all')."""
+    out = {}
+    for tag, Q in (("20", P[P["main"]]), ("27", P)):
+        out[f"n_detected_{tag}"] = int(Q.detected.sum())
+        out[f"n_episodes_{tag}"] = len(Q)
+        out[f"median_delay_s_{tag}"] = (Q.delay_bins * sec).median()
+    return out
 
 
 def calibrate(det, cal, cfg, n_grid=60):
@@ -198,11 +216,23 @@ def lstm_select(fit, sec, threads, log):
 # ---------------------------------------------------------------------------------------------
 # main loop
 # ---------------------------------------------------------------------------------------------
-def run(scale, variant, split, seeds=5, use_lstm=True, only=None, threads=8, n_h=60, skip=None):
+def _versions():
+    import numba, scipy, sklearn, torch
+    return dict(python=sys.version.split()[0], numpy=np.__version__, pandas=pd.__version__,
+                numba=numba.__version__, torch=torch.__version__, scipy=scipy.__version__,
+                sklearn=sklearn.__version__)
+
+
+def run(scale, variant, split, seeds=5, use_lstm=True, only=None, threads=8, n_h=60, skip=None,
+        episodes="main", outdir="cv", cores=None):
+    """episodes / outdir / cores: see the command-line help.  With the defaults ('main', 'cv') the
+    behaviour and every output file are exactly as before."""
     t_all = time.time()
     days, cfg, eps, X = prepare(scale, variant)
     sec = cfg["sec"]
-    out = os.path.join(RES, "cv", f"{scale}_{variant}_{split}"); os.makedirs(out, exist_ok=True)
+    out = os.path.join(RES, outdir, f"{scale}_{variant}_{split}"); os.makedirs(out, exist_ok=True)
+    allmode = episodes == "all"
+    artefacts = outdir != "cv"          # save models / alarms / statistic paths (new result folders only)
     logf = open(os.path.join(out, "log.txt"), "a")
 
     def log(msg):
@@ -228,6 +258,16 @@ def run(scale, variant, split, seeds=5, use_lstm=True, only=None, threads=8, n_h
     contest = [(n, None, None) for n in facs]
     lstm_cache = {}
 
+    def save_model(fi, seed):
+        """models/<test_day>_seed<k>.pt: state_dict + input standardisation + architecture."""
+        import torch
+        wh = lstm_cache[(fi, seed)]
+        net, mu, sd = wh.models["all"]
+        os.makedirs(os.path.join(out, "models"), exist_ok=True)
+        torch.save(dict(state_dict=net.state_dict(), mu=mu, sd=sd, L=wh.L, hidden=wh.hidden,
+                        d=int(len(mu)), info=wh.info["all"]),
+                   os.path.join(out, "models", f"{F[fi]['test']}_seed{seed}.pt"))
+
     def lstm_whitener(fi, seed):
         key = (fi, seed)
         if key not in lstm_cache:
@@ -237,6 +277,8 @@ def run(scale, variant, split, seeds=5, use_lstm=True, only=None, threads=8, n_h
                 v, L, hdim, wh0 = lstm_select(f["fit"], sec, threads, log)
                 f["sel"] = (L, hdim)
                 lstm_cache[(fi, 0)] = wh0
+                if artefacts:
+                    save_model(fi, 0)
                 log(f"    fold {f['test']}: selected L={L} hidden={hdim} ({time.time() - t0:.0f}s)")
             if key not in lstm_cache:
                 L, hdim = f["sel"]
@@ -244,6 +286,8 @@ def run(scale, variant, split, seeds=5, use_lstm=True, only=None, threads=8, n_h
                 lstm_cache[key] = LSTMWhitener(f["fit"], regime="all", L=L, hidden=hdim, seed=seed,
                                                threads=threads,
                                                L_mask=max(l for l, _ in LSTM_GRID[sec])).fit(None)
+                if artefacts:
+                    save_model(fi, seed)
                 log(f"    fold {f['test']}: LSTM seed {seed} trained ({time.time() - t0:.0f}s) {lstm_cache[key].info['all']}")
         return lstm_cache[key]
 
@@ -273,6 +317,17 @@ def run(scale, variant, split, seeds=5, use_lstm=True, only=None, threads=8, n_h
         if fn in keep:
             new = pd.concat([keep[fn], new], ignore_index=True)
         new.to_csv(os.path.join(out, fn + ".csv"), index=False)
+
+    # artefacts (new result folders only): alarm indices and test-day statistic paths; an --only rerun
+    # keeps the entries of every method it does not rerun
+    stores = {}
+    if artefacts:
+        for fn in ("alarms", "stats"):
+            p = os.path.join(out, fn + ".npz")
+            stores[fn] = {}
+            if only and os.path.exists(p):
+                with np.load(p) as z:
+                    stores[fn] = {k: z[k] for k in z.files if k.split("|")[0] not in only}
     for name, seed, fac in contest:
         t0 = time.time()
         fitted, raw = [], []
@@ -290,6 +345,8 @@ def run(scale, variant, split, seeds=5, use_lstm=True, only=None, threads=8, n_h
             S = det.statistic(X[f["test"]])
             us = (time.perf_counter() - t1) / len(S) * 1e6
             fitted.append(det); raw.append(S)
+            if artefacts:
+                stores["stats"][f"{name}|{seed}|{f['test']}"] = np.asarray(S, np.float32)
             thr.append(dict(method=name, seed=seed, test_day=f["test"], cal_hours=cal_hours,
                             **{f"h@{t:g}": h for t, h in h_cal.items()}))
             f.setdefault("h", {})[(name, seed)] = h_cal
@@ -303,13 +360,17 @@ def run(scale, variant, split, seeds=5, use_lstm=True, only=None, threads=8, n_h
             for f, det in zip(F, fitted):
                 d = f["test"]
                 A = alarms_with_reset(det, X[d], f["h"][(name, seed)][tgt])
-                fa, bb, r = score(A, len(X[d]), eps[eps.day == d], cfg)
+                if artefacts:
+                    stores["alarms"][f"{name}|{seed}|{d}|{tgt:g}"] = np.asarray(A, np.int64)
+                fa, bb, r = score(A, len(X[d]), eps[eps.day == d], cfg, episodes=episodes)
                 FA += fa; BB += bb; rows += r
             P = pd.DataFrame(rows); P["delay_s"] = P.delay_bins * sec
             per.append(P.assign(method=name, seed=seed, target_fa=tgt, calib="train-cal"))
+            P20 = P[P["main"]] if allmode else P        # original columns = 20 main episodes
             ops.append(dict(method=name, seed=seed, target_fa=tgt, calib="train-cal",
-                            fa_per_hour=FA / (BB * sec / 3600), n_detected=int(P.detected.sum()),
-                            n_episodes=len(P), median_delay_s=P.delay_s.median(), mean_delay_s=P.delay_s.mean()))
+                            fa_per_hour=FA / (BB * sec / 3600), n_detected=int(P20.detected.sum()),
+                            n_episodes=len(P20), median_delay_s=P20.delay_s.median(), mean_delay_s=P20.delay_s.mean(),
+                            **(episode_counts(P, sec) if allmode else {})))
         # ---- oracle frontier on the pooled test days (upper bound, same as run_real 'oracle-test')
         allS = np.concatenate(raw); allS = allS[np.isfinite(allS)]
         pos = allS[allS > 0]
@@ -323,42 +384,57 @@ def run(scale, variant, split, seeds=5, use_lstm=True, only=None, threads=8, n_h
                 A = alarms_with_reset(det, X[d], h, max_alarms=int(12 * test_hours))
                 if A is None:
                     bad = True; break
-                fa, bb, r = score(A, len(X[d]), eps[eps.day == d], cfg)
+                fa, bb, r = score(A, len(X[d]), eps[eps.day == d], cfg, episodes=episodes)
                 FA += fa; BB += bb; rows += r
             if bad:
                 continue
             P = pd.DataFrame(rows)
+            P20 = P[P["main"]] if allmode else P
             frontier.append(dict(method=name, seed=seed, h=h, fa_per_hour=FA / (BB * sec / 3600),
-                                 n_detected=int(P.detected.sum()),
-                                 median_delay_s=(P.delay_bins * sec).median()))
+                                 n_detected=int(P20.detected.sum()),
+                                 median_delay_s=(P20.delay_bins * sec).median(),
+                                 **(episode_counts(P, sec) if allmode else {})))
         o = [x for x in ops if x["method"] == name and x["seed"] == seed and x["target_fa"] == 1.0][0]
         log(f"  {name:24s} seed={seed}  train-cal@1/h: det {o['n_detected']}/{o['n_episodes']}  "
             f"FA/h {o['fa_per_hour']:.2f}  med delay {o['median_delay_s']:.0f}s   ({time.time() - t0:.0f}s)")
         # write as we go (a crash keeps everything finished so far)
         _w(ops, "operating_points"); _w(per, "per_episode", concat=True); _w(frontier, "frontier")
         _w(thr, "thresholds"); _w(runtime, "runtime")
+        for fn, st in stores.items():
+            np.savez_compressed(os.path.join(out, fn + ".npz"), **st)
 
-    info = {f"{F[fi]['test']}|seed{s}": {**wh.info["all"], "L": wh.L, "hidden": wh.hidden}
+    info ={f"{F[fi]['test']}|seed{s}": {**wh.info["all"], "L": wh.L, "hidden": wh.hidden}
             for (fi, s), wh in lstm_cache.items()}
     old = {}
     if only and os.path.exists(os.path.join(out, "info.json")):
         old = json.load(open(os.path.join(out, "info.json")))
         info = {**old.get("lstm", {}), **info}
         causal_ok = {**{tuple(k.split("|")): v for k, v in old.get("causal", {}).items()}, **causal_ok}
+    extra = {}
+    if allmode or artefacts:             # new keys only for the new result folders (default output unchanged)
+        extra = dict(episodes_mode=episodes, threads=threads,
+                     cores=sorted(os.sched_getaffinity(0)) if hasattr(os, "sched_getaffinity") else None,
+                     versions=_versions())
+        if only:
+            extra["runs"] = old.get("runs", []) + [dict(only=only, threads=threads, minutes=round((time.time() - t_all) / 60, 1))]
     json.dump(dict(lstm=info, causal={f"{k[0]}|{k[1]}": v for k, v in causal_ok.items()},
                    folds=[(f["test"], f["train"]) for f in F], cal_frac=CAL_FRAC, embargo_min=EMBARGO_MIN,
-                   split_checks="passed", minutes=round((time.time() - t_all) / 60, 1) + old.get("minutes", 0)),
+                   split_checks="passed", minutes=round((time.time() - t_all) / 60, 1) + old.get("minutes", 0),
+                   **extra),
               open(os.path.join(out, "info.json"), "w"), indent=1, default=str)
     log(f"done in {(time.time() - t_all) / 60:.1f} min")
 
 
+def parse_cores(s):
+    """'0-11' or '0,2,4-7' -> set of CPU ids."""
+    out = set()
+    for part in s.split(","):
+        a, _, b = part.partition("-")
+        out |= set(range(int(a), int(b or a) + 1))
+    return out
+
+
 if __name__ == "__main__":
-    # keep off the slow low-power cores 12 and 13 of this laptop (Core Ultra 5 225H: 2.5 GHz max);
-    # set before torch/numba start their thread pools, which inherit the affinity
-    try:
-        os.sched_setaffinity(0, set(range(12)) & os.sched_getaffinity(0))
-    except (AttributeError, OSError):
-        pass
     ap = argparse.ArgumentParser()
     ap.add_argument("scale"); ap.add_argument("variant"); ap.add_argument("split")
     ap.add_argument("--seeds", type=int, default=5)
@@ -367,7 +443,18 @@ if __name__ == "__main__":
     ap.add_argument("--threads", type=int, default=8)
     ap.add_argument("--n_h", type=int, default=60)
     ap.add_argument("--skip", default=None)
+    ap.add_argument("--episodes", choices=["main", "all"], default="main",
+                    help="main: score the 20 main episodes (original); all: also the 7 fragments (27)")
+    ap.add_argument("--outdir", default="cv", help="results go to results/<outdir>/<run>/ (default cv)")
+    ap.add_argument("--cores", default="0-11",
+                    help="CPU cores to run on, e.g. 0-11 or 0,2,4-7 (default 0-11, the original setting)")
     a = ap.parse_args()
+    # keep off the slow low-power cores (original laptop, Core Ultra 5 225H: cores 12-13);
+    # set before torch/numba start their thread pools, which inherit the affinity
+    try:
+        os.sched_setaffinity(0, parse_cores(a.cores) & os.sched_getaffinity(0))
+    except (AttributeError, OSError):
+        pass
     # one-time start delay: if results/cv/.delay_next_start exists, wait that many seconds, then remove it
     flag = os.path.join(RES, "cv", ".delay_next_start")
     if os.path.exists(flag):
@@ -377,4 +464,4 @@ if __name__ == "__main__":
         time.sleep(sec)
     run(a.scale, a.variant, a.split, seeds=a.seeds, use_lstm=not a.no_lstm,
         only=a.only.split(",") if a.only else None, threads=a.threads, n_h=a.n_h,
-        skip=a.skip.split(",") if a.skip else None)
+        skip=a.skip.split(",") if a.skip else None, episodes=a.episodes, outdir=a.outdir, cores=a.cores)

@@ -1,0 +1,26 @@
+method,family,seeds,_eq0.5,det @ 0.5 FA/h,_eq1,det @ 1 FA/h,_eq2,det @ 2 FA/h,_eq5,det @ 5 FA/h,95% CI @1,train-cal@1: det,train-cal@1: FA/h,train-cal@1: median delay s,oracle 1-threshold det@1,µs/sample
+AR-BOCPD,classical: AR-whitened,1,6.437769649635986,6.4,7.0,≥7.0,7.0,≥7.0,7.0,≥7.0,"[3, 11]",1,0.0,1230.0,9.0,190.4
+BOCPD,classical: Bayesian,1,-1.0,n/r (min 0.8),5.453265186159915,5.5,12.0,≥12.0,12.0,≥12.0,"[2, 9]",4,0.83,135.0,2.0,187.0
+AE (unsup.),ML: autoencoder,1,-1.0,n/r (min 23.4),-1.0,n/r (min 23.4),-1.0,n/r (min 23.4),-1.0,n/r (min 23.4),n/r,13,27.17,40.0,11.0,75.0
+AE + CUSUM (unsup.),ML: autoencoder,1,-1.0,n/r (min 24.9),-1.0,n/r (min 24.9),-1.0,n/r (min 24.9),-1.0,n/r (min 24.9),n/r,15,29.07,40.0,13.0,49.4
+AR-CUSUM,classical: AR-whitened,1,-1.0,n/r (min 5.8),-1.0,n/r (min 5.8),-1.0,n/r (min 5.8),-1.0,n/r (min 5.8),n/r,15,12.83,50.0,10.0,0.5
+AR-GLR-CUSUM,classical: AR-whitened,1,-1.0,n/r (min 10.5),-1.0,n/r (min 10.5),-1.0,n/r (min 10.5),-1.0,n/r (min 10.5),n/r,14,12.49,55.0,10.0,3.6
+AR-MV-GLR (GMF),classical: AR-whitened,1,-1.0,n/r (min 31.7),-1.0,n/r (min 31.7),-1.0,n/r (min 31.7),-1.0,n/r (min 31.7),n/r,15,47.75,40.0,4.0,2.5
+AR-Shewhart,classical: AR-whitened,1,-1.0,n/r (min 15.9),-1.0,n/r (min 15.9),-1.0,n/r (min 15.9),-1.0,n/r (min 15.9),n/r,14,20.0,260.0,5.0,0.5
+AR-Shiryaev-Roberts,classical: AR-whitened,1,-1.0,n/r (min 3.9),-1.0,n/r (min 3.9),-1.0,n/r (min 3.9),10.77384465197521,10.8,n/r,14,8.83,50.0,10.0,0.8
+Binary-CUSUM,classical: non-parametric,1,-1.0,n/r (min 4.4),-1.0,n/r (min 4.4),-1.0,n/r (min 4.4),15.021399617699341,15.0,n/r,17,11.22,60.0,10.0,0.2
+CUSUM,classical: IID,1,-1.0,n/r (min 2.9),-1.0,n/r (min 2.9),-1.0,n/r (min 2.9),17.0,17.0,n/r,17,6.83,40.0,17.0,0.2
+CUSUM-Poisson,classical: IID,1,-1.0,n/r (min 4.2),-1.0,n/r (min 4.2),-1.0,n/r (min 4.2),11.0,11.0,n/r,12,6.78,105.0,12.0,0.2
+EWMA,classical: IID,1,-1.0,n/r (min 4.2),-1.0,n/r (min 4.2),-1.0,n/r (min 4.2),15.0,15.0,n/r,15,8.97,30.0,7.0,0.1
+GLR-CUSUM,classical: IID,1,-1.0,n/r (min 4.4),-1.0,n/r (min 4.4),-1.0,n/r (min 4.4),15.857634409384008,15.9,n/r,16,9.02,70.0,12.0,2.4
+Kernel-CUSUM,classical: non-parametric,1,-1.0,n/r (min 8.1),-1.0,n/r (min 8.1),-1.0,n/r (min 8.1),-1.0,n/r (min 8.1),n/r,15,13.75,80.0,7.0,1.6
+LSTM-CUSUM,ML: LSTM forecaster,5,-1.0,n/r (min 0.8),-1.0,n/r (min 0.8),15.241168919989997,15.2 ± 0.3,15.998193890921977,16.0 ± 0.0,n/r,16.0,5.21,52.0,13.2,26.2
+LSTM-GLR-CUSUM,ML: LSTM forecaster,5,-1.0,n/r (min 0.8),-1.0,n/r (min 0.8),14.447891684409626,14.4 ± 1.2,15.548842764296865,15.5 ± 0.5,n/r,16.2,6.65,35.0,13.2,29.0
+LSTM-Shewhart,ML: LSTM forecaster,5,-1.0,n/r (min 3.0),-1.0,n/r (min 3.0),-1.0,n/r (min 3.0),-1.0,n/r (min 3.0),n/r,16.4,10.94,66.0,11.6,31.5
+LSTM-Shiryaev-Roberts,ML: LSTM forecaster,5,-1.0,n/r (min 0.7),-1.0,n/r (min 0.7),15.427038347331536,15.4 ± 0.3,15.808228556291823,15.8 ± 0.4,n/r,16.0,4.69,58.0,13.4,24.6
+MV-GLR (GMF),classical: IID,1,-1.0,n/r (min 14.7),-1.0,n/r (min 14.7),-1.0,n/r (min 14.7),-1.0,n/r (min 14.7),n/r,15,26.05,40.0,5.0,2.0
+NEWMA,classical: non-parametric,1,-1.0,n/r (min 12.2),-1.0,n/r (min 12.2),-1.0,n/r (min 12.2),-1.0,n/r (min 12.2),n/r,15,17.95,50.0,7.0,25.2
+NP-CUSUM (adaptive),classical: non-parametric,1,-1.0,n/r (min 1.8),-1.0,n/r (min 1.8),8.0,8.0,16.65479886655694,16.7,n/r,15,4.58,130.0,9.0,0.1
+NUNC-Local,classical: non-parametric,1,-1.0,n/r (min 2.0),-1.0,n/r (min 2.0),12.0,12.0,14.691527262637704,14.7,n/r,14,4.93,215.0,8.0,192.0
+Shewhart,classical: IID,1,-1.0,n/r (min 8.9),-1.0,n/r (min 8.9),-1.0,n/r (min 8.9),-1.0,n/r (min 8.9),n/r,14,12.63,60.0,5.0,0.0
+Shiryaev-Roberts,classical: IID,1,-1.0,n/r (min 3.0),-1.0,n/r (min 3.0),-1.0,n/r (min 3.0),17.0,17.0,n/r,18,6.39,70.0,15.0,0.3

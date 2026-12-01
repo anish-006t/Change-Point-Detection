@@ -1,0 +1,30 @@
+=== check cv27/pcap10_static_forward vs cv/pcap10_static_forward
+               method          kind result  max_rel_thr_diff thresholds fa_per_hour n_detected_20 per_episode frontier  max_abs_d_mean_det20  max_abs_d_mean_fa
+             Shewhart deterministic   PASS          0.000000       True        True          True        True     True                   NaN                NaN
+                CUSUM deterministic   PASS          0.000000       True        True          True        True     True                   NaN                NaN
+        CUSUM-Poisson deterministic   PASS          0.000000       True        True          True        True     True                   NaN                NaN
+            GLR-CUSUM deterministic   PASS          0.000000       True        True          True        True     True                   NaN                NaN
+         MV-GLR (GMF) deterministic   PASS          0.000000       True        True          True        True     True                   NaN                NaN
+     Shiryaev-Roberts deterministic   PASS          0.000000       True        True          True        True     True                   NaN                NaN
+  NP-CUSUM (adaptive) deterministic   PASS          0.000000       True        True          True        True     True                   NaN                NaN
+         Binary-CUSUM deterministic   PASS          0.000000       True        True          True        True     True                   NaN                NaN
+                 EWMA deterministic   PASS          0.000000       True        True          True        True     True                   NaN                NaN
+                NEWMA deterministic   PASS          0.000000       True        True          True        True     True                   NaN                NaN
+         Kernel-CUSUM deterministic   PASS          0.000000       True        True          True        True     True                   NaN                NaN
+           NUNC-Local deterministic   PASS          0.000000       True        True          True        True     True                   NaN                NaN
+             AR-CUSUM deterministic   PASS          0.000000       True        True          True        True     True                   NaN                NaN
+  AR-Shiryaev-Roberts deterministic   PASS          0.000000       True        True          True        True     True                   NaN                NaN
+         AR-GLR-CUSUM deterministic   PASS          0.000000       True        True          True        True     True                   NaN                NaN
+          AR-Shewhart deterministic   PASS          0.000000       True        True          True        True     True                   NaN                NaN
+      AR-MV-GLR (GMF) deterministic   PASS          0.000000       True        True          True        True     True                   NaN                NaN
+                BOCPD deterministic   PASS          0.000000       True        True          True        True     True                   NaN                NaN
+             AR-BOCPD deterministic   PASS          0.000000       True        True          True        True     True                   NaN                NaN
+          AE (unsup.)         torch   PASS          0.000000        NaN         NaN           NaN         NaN      NaN                   0.0           0.000000
+  AE + CUSUM (unsup.)         torch   PASS          0.000000        NaN         NaN           NaN         NaN      NaN                   0.0           0.000000
+           LSTM-CUSUM         torch   PASS          0.144958        NaN         NaN           NaN         NaN      NaN                   0.2           0.039019
+LSTM-Shiryaev-Roberts         torch   PASS          0.055179        NaN         NaN           NaN         NaN      NaN                   0.0           0.009755
+       LSTM-GLR-CUSUM         torch   PASS          0.009275        NaN         NaN           NaN         NaN      NaN                   0.0           0.000000
+        LSTM-Shewhart         torch   PASS          0.001361        NaN         NaN           NaN         NaN      NaN                   0.0           0.000000
+DETERMINISTIC: PASS
+TORCH: PASS
+
